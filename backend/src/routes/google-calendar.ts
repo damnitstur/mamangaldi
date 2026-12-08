@@ -356,13 +356,16 @@ googleCalendarApp.post('/sync/:idOrSlug', authMiddleware, async (c) => {
 
 // ─── 6. WEBHOOK RECEIVER GOOGLE PUSH NOTIFICATIONS ───────────────────────────
 // Google POST ke sini setiap ada perubahan kalender yang di-watch.
-// Verifikasi via x-goog-channel-token (GOOGLE_WEBHOOK_TOKEN). Selalu jawab 200
-// setelah mencoba sync — notifikasi berikutnya akan menutup gap bila gagal.
+// Verifikasi via x-goog-channel-token (GOOGLE_WEBHOOK_TOKEN). Jawab 200 segera
+// lalu jalankan syncEventsFromGoogle di background agar Google tidak timeout.
 googleCalendarApp.post('/webhook', async (c) => {
   try {
-    const channelId = c.req.header('x-goog-channel-id');
-    const resourceState = c.req.header('x-goog-resource-state');
+    const channelId = c.req.header('x-goog-channel-id') || '';
+    const resourceState = c.req.header('x-goog-resource-state') || '';
     const channelToken = c.req.header('x-goog-channel-token') || '';
+    const messageNumber = c.req.header('x-goog-message-number') || '';
+
+    console.log(`📩 [GCalWebhook] Incoming: state=${resourceState} channel=${channelId} msg=${messageNumber}`);
 
     // Notifikasi sync awal saat watch baru didaftarkan — cukup ack.
     if (resourceState === 'sync') {
@@ -383,14 +386,16 @@ googleCalendarApp.post('/webhook', async (c) => {
         .then((r) => r[0]);
 
       if (conn) {
-        try {
-          await GoogleCalendarService.syncEventsFromGoogle(conn.propertyId);
-          console.log(`🔔 [GCalWebhook] Sync dari push villa ${conn.propertyId} (state=${resourceState})`);
-        } catch (syncErr: any) {
-          // lastSyncError sudah dicatat syncEventsFromGoogle; tetap 200 agar
-          // tidak retry-storm — perubahan berikutnya memicu notifikasi baru.
-          console.warn(`[GCalWebhook] Sync villa ${conn.propertyId} gagal:`, syncErr?.message || syncErr);
-        }
+        // Jalankan sync di background agar Google langsung menerima 200 OK (< 100ms)
+        void GoogleCalendarService.syncEventsFromGoogle(conn.propertyId)
+          .then((res) => {
+            console.log(
+              `🔔 [GCalWebhook] Sync dari push villa ${conn.propertyId} selesai (state=${resourceState}, +${res.importedCount}/-${res.deletedCount})`
+            );
+          })
+          .catch((syncErr: any) => {
+            console.warn(`[GCalWebhook] Sync villa ${conn.propertyId} gagal:`, syncErr?.message || syncErr);
+          });
       } else {
         console.warn(`[GCalWebhook] Channel tidak dikenal: ${channelId} (state=${resourceState})`);
       }

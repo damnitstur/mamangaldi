@@ -1146,12 +1146,13 @@ export class JsonGeneratorService {
     }
     // P3: satu target saja (localhost). NEXTJS_SITE_URL menunjuk ke domain publik
     // yang lewat Cloudflare lalu kembali ke VPS ini — instance Next.js yang sama
-    // dengan 127.0.0.1:3005. localhost langsung = tanpa roundtrip CF + secret
+    // dengan 127.0.0.1:3007. localhost langsung = tanpa roundtrip CF + secret
     // tidak keluar ke internet. Kalau Next pindah off-box, kembalikan URL publik.
     const secret = process.env.REVALIDATE_SECRET || '459c8e75876fc9dad887f8069b7aa4ddfac82b0fde4d1d8c';
+    const nextjsLocalUrl = process.env.NEXTJS_LOCAL_URL || 'http://127.0.0.1:3007';
 
     const urlsToCall = [
-      'http://127.0.0.1:3005/api/admin/revalidate',
+      `${nextjsLocalUrl}/api/admin/revalidate`,
     ];
     const uniqueUrls = Array.from(new Set(urlsToCall));
 

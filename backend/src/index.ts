@@ -161,20 +161,43 @@ app.route('/api/v1/admin/tasks', tasksApp);
 app.route('/api/telegram', telegramWebhookApp);
 setupBot();
 
-// ─── GOOGLE CALENDAR PUSH WEBHOOK (pengganti polling) ───────────────────────
+// ─── GOOGLE CALENDAR PUSH WEBHOOK + FALLBACK AUTO-SYNC ───────────────────────
 // Perubahan kalender didorong Google via watch channel ke
 // POST /api/v1/google-calendar/webhook. ensureWatches() mendaftarkan watch
-// baru + memperbarui yang kedaluwarsa (< 3 hari), serta pull sekali untuk
-// menutup gap. Interval 30 detik DIHAPUS — tidak ada lagi pull rutin.
+// baru + memperbarui yang kedaluwarsa (< 3 hari).
+// Sebagai jaring pengaman (karena Google kadang menjatuhkan push notification
+// atau Cloudflare men-challenge POST webhook), jalankan fallback sync ringan
+// tiap 1 menit (single-flight; hanya tulis DB/R2 bila ada perubahan).
 import { GoogleCalendarService } from './services/google-calendar';
+
+let gcalAutoSyncRunning = false;
+async function runGcalFallbackSync() {
+  if (gcalAutoSyncRunning) return;
+  gcalAutoSyncRunning = true;
+  try {
+    const res = await GoogleCalendarService.syncAllVillas();
+    if (res.totalImported > 0 || res.details.some((d: any) => (d.deletedCount || 0) > 0)) {
+      console.log(`🔄 [GCalAutoSync] Perubahan terdeteksi & disinkronkan (imported=${res.totalImported})`);
+    }
+  } catch (err: any) {
+    console.warn('⚠️ [GCalAutoSync] gagal:', err?.message || err);
+  } finally {
+    gcalAutoSyncRunning = false;
+  }
+}
 
 setTimeout(async () => {
   try {
     await GoogleCalendarService.ensureWatches();
+    await runGcalFallbackSync();
   } catch {
     // silent catch in background
   }
 }, 10000);
+
+setInterval(() => {
+  void runGcalFallbackSync();
+}, 60 * 1000);
 
 setInterval(async () => {
   try {

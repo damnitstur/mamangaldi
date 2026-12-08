@@ -212,7 +212,7 @@ syncApp.post('/purge', authMiddleware, async (c) => {
 syncApp.post('/algolia', authMiddleware, async (c) => {
   const startTime = Date.now();
   const secret = process.env.REVALIDATE_SECRET || '459c8e75876fc9dad887f8069b7aa4ddfac82b0fde4d1d8c';
-  const nextjsHost = 'http://127.0.0.1:3005';
+  const nextjsHost = process.env.NEXTJS_LOCAL_URL || 'http://127.0.0.1:3007';
 
   let indexOk = false;
   let indexDetail = 'Pending';
