@@ -1,6 +1,6 @@
 {
-  "name": "Villa Elhafz Admin",
-  "short_name": "Elhafz Admin",
+  "name": "Mamang Aldi Admin",
+  "short_name": "Mamang Aldi",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
@@ -13,7 +13,7 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#ffffff",
+  "theme_color": "#132210",
   "background_color": "#ffffff",
   "display": "standalone"
 }
