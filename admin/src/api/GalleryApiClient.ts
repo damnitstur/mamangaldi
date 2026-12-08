@@ -154,6 +154,7 @@ class GalleryApiClient {
         `${this.apiPath}/${villaId}/gallery/upload`,
         formData,
         {
+          timeout: 180000,
           headers: {
             'Content-Type': 'multipart/form-data',
           },
@@ -176,6 +177,7 @@ class GalleryApiClient {
         `${this.apiPath}/${villaId}/gallery/upload`,
         formData,
         {
+          timeout: 180000,
           headers: {
             'Content-Type': 'multipart/form-data',
           },
@@ -197,6 +199,7 @@ class GalleryApiClient {
         `${this.apiPath}/${villaId}/gallery/batch-upload`,
         formData,
         {
+          timeout: 180000,
           headers: {
             'Content-Type': 'multipart/form-data',
           },

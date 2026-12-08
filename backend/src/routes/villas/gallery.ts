@@ -198,33 +198,23 @@ galleryApp.post('/:id/gallery/upload', authMiddleware, async (c) => {
     const baseKey = `villas/${prop.slug}/${cleanCategory}`;
     const sizesUrls: Record<string, string> = {};
 
-    if (thumbnailFile) {
-      const key = `${baseKey}/thumbnail/${fileName}`;
-      const buf = Buffer.from(await thumbnailFile.arrayBuffer());
-      await storage.put(key, buf, 'image/webp');
-      sizesUrls.thumbnail = `${r2PublicUrl}/${key}`;
-    }
+    const uploadTasks: Array<Promise<void>> = [];
+    const queuePut = (sizeKey: string, file: File | null) => {
+      if (!file) return;
+      const key = `${baseKey}/${sizeKey}/${fileName}`;
+      uploadTasks.push(
+        file.arrayBuffer().then(async (ab) => {
+          await storage.put(key, Buffer.from(ab), 'image/webp');
+          sizesUrls[sizeKey] = `${r2PublicUrl}/${key}`;
+        })
+      );
+    };
 
-    if (mediumFile) {
-      const key = `${baseKey}/medium/${fileName}`;
-      const buf = Buffer.from(await mediumFile.arrayBuffer());
-      await storage.put(key, buf, 'image/webp');
-      sizesUrls.medium = `${r2PublicUrl}/${key}`;
-    }
-
-    if (highFile) {
-      const key = `${baseKey}/high/${fileName}`;
-      const buf = Buffer.from(await highFile.arrayBuffer());
-      await storage.put(key, buf, 'image/webp');
-      sizesUrls.high = `${r2PublicUrl}/${key}`;
-    }
-
-    if (originalFile) {
-      const key = `${baseKey}/original/${fileName}`;
-      const buf = Buffer.from(await originalFile.arrayBuffer());
-      await storage.put(key, buf, 'image/webp');
-      sizesUrls.original = `${r2PublicUrl}/${key}`;
-    }
+    queuePut('thumbnail', thumbnailFile);
+    queuePut('medium', mediumFile);
+    queuePut('high', highFile);
+    queuePut('original', originalFile);
+    await Promise.all(uploadTasks);
 
     if (fallbackFile && Object.keys(sizesUrls).length === 0) {
       const key = `${baseKey}/original/${fileName}`;
@@ -270,9 +260,11 @@ galleryApp.post('/:id/gallery/upload', authMiddleware, async (c) => {
         .where(and(eq(propertyMedia.propertyId, prop.id), sql`id != ${newMedia.id}`));
     }
 
-    await JsonGeneratorService.generateVillaDetailJson(prop.id);
-    await JsonGeneratorService.generateGalleryJson();
-    await JsonGeneratorService.generateIndexJson();
+    await Promise.all([
+      JsonGeneratorService.generateVillaDetailJson(prop.id),
+      JsonGeneratorService.generateGalleryJson(),
+      JsonGeneratorService.generateIndexJson(),
+    ]);
     JsonGeneratorService.triggerNextjsRevalidation('gallery', undefined, { force: true }).catch(() => {});
 
     return c.json(
@@ -364,7 +356,8 @@ galleryApp.post('/:id/gallery/batch-upload', authMiddleware, async (c) => {
       }
     }
 
-    for (let i = 0; i < batchCount; i++) {
+    // Prepare deterministic file names & sort orders first
+    const preparedItems = Array.from({ length: batchCount }, (_, i) => {
       const rawCat = (formData.get(`photos[${i}][category]`) as string) || 'general';
       const cleanCat =
         rawCat
@@ -381,34 +374,52 @@ galleryApp.post('/:id/gallery/batch-upload', authMiddleware, async (c) => {
       const fileName = `${cleanCat}-${nextIdx}.webp`;
       const baseKey = `villas/${prop.slug}/${cleanCat}`;
 
-      const thumbFile = formData.get(`photos[${i}][thumbnail]`) as File | null;
-      const medFile = formData.get(`photos[${i}][medium]`) as File | null;
-      const hiFile = formData.get(`photos[${i}][high]`) as File | null;
-      const origFile = formData.get(`photos[${i}][original]`) as File | null;
+      return {
+        index: i,
+        cleanCat,
+        altText,
+        isCover,
+        fileName,
+        baseKey,
+        files: {
+          thumbnail: formData.get(`photos[${i}][thumbnail]`) as File | null,
+          medium: formData.get(`photos[${i}][medium]`) as File | null,
+          high: formData.get(`photos[${i}][high]`) as File | null,
+          original: formData.get(`photos[${i}][original]`) as File | null,
+        },
+        sizesUrls: {} as Record<string, string>,
+      };
+    });
 
-      const sizesUrls: Record<string, string> = {};
+    // Flatten all R2 uploads and run with bounded concurrency (8 at a time)
+    const uploadJobs: Array<() => Promise<void>> = [];
+    for (const item of preparedItems) {
+      for (const sizeKey of ['thumbnail', 'medium', 'high', 'original'] as const) {
+        const file = item.files[sizeKey];
+        if (!file) continue;
+        const key = `${item.baseKey}/${sizeKey}/${item.fileName}`;
+        uploadJobs.push(async () => {
+          const buf = Buffer.from(await file.arrayBuffer());
+          await storage.put(key, buf, 'image/webp');
+          item.sizesUrls[sizeKey] = `${r2PublicUrl}/${key}`;
+        });
+      }
+    }
 
-      if (thumbFile) {
-        const key = `${baseKey}/thumbnail/${fileName}`;
-        await storage.put(key, Buffer.from(await thumbFile.arrayBuffer()), 'image/webp');
-        sizesUrls.thumbnail = `${r2PublicUrl}/${key}`;
-      }
-      if (medFile) {
-        const key = `${baseKey}/medium/${fileName}`;
-        await storage.put(key, Buffer.from(await medFile.arrayBuffer()), 'image/webp');
-        sizesUrls.medium = `${r2PublicUrl}/${key}`;
-      }
-      if (hiFile) {
-        const key = `${baseKey}/high/${fileName}`;
-        await storage.put(key, Buffer.from(await hiFile.arrayBuffer()), 'image/webp');
-        sizesUrls.high = `${r2PublicUrl}/${key}`;
-      }
-      if (origFile) {
-        const key = `${baseKey}/original/${fileName}`;
-        await storage.put(key, Buffer.from(await origFile.arrayBuffer()), 'image/webp');
-        sizesUrls.original = `${r2PublicUrl}/${key}`;
-      }
+    const CONCURRENCY = 8;
+    let cursor = 0;
+    await Promise.all(
+      Array.from({ length: Math.min(CONCURRENCY, uploadJobs.length) }, async () => {
+        while (cursor < uploadJobs.length) {
+          const job = uploadJobs[cursor++];
+          await job();
+        }
+      })
+    );
 
+    // Insert DB records sequentially to preserve sort order
+    for (const item of preparedItems) {
+      const { sizesUrls, cleanCat, altText, isCover, fileName, index: i } = item;
       const primaryUrl = sizesUrls.high || sizesUrls.original || sizesUrls.medium || sizesUrls.thumbnail;
       if (!sizesUrls.thumbnail) sizesUrls.thumbnail = primaryUrl;
       if (!sizesUrls.medium) sizesUrls.medium = primaryUrl;
@@ -451,9 +462,11 @@ galleryApp.post('/:id/gallery/batch-upload', authMiddleware, async (c) => {
       });
     }
 
-    await JsonGeneratorService.generateVillaDetailJson(prop.id);
-    await JsonGeneratorService.generateGalleryJson();
-    await JsonGeneratorService.generateIndexJson();
+    await Promise.all([
+      JsonGeneratorService.generateVillaDetailJson(prop.id),
+      JsonGeneratorService.generateGalleryJson(),
+      JsonGeneratorService.generateIndexJson(),
+    ]);
     JsonGeneratorService.triggerNextjsRevalidation('gallery', undefined, { force: true }).catch(() => {});
 
     return c.json(
