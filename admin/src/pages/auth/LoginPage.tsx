@@ -29,7 +29,7 @@ export default function LoginPage() {
 
         <div className="space-y-4 max-w-md">
           <h1 className="text-3xl font-extrabold tracking-tight text-white leading-snug">
-            Elhafz
+            Mamang Aldi
           </h1>
           <p className="text-zinc-400 text-sm leading-relaxed">
             Tempat untuk berhenti sejenak, berkumpul, dan menikmati Puncak dengan cara yg lebih santai

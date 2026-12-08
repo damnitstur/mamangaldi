@@ -246,7 +246,7 @@ export const initialMockVillas: Villa[] = [
     "id": 1,
     "numeric_id": 1,
     "nama_villa": "Mamang Aldi",
-    "slug": "elhafz-1",
+    "slug": "suka-alam",
     "tentang_villa": "Villa mewah dan luas dengan 7 kamar tidur dan 7 kamar mandi di Puncak. Dilengkapi kolam renang pribadi, billiard, karaoke, Netflix, rooftop dengan pemandangan pegunungan asri, living room luas, dan area parkir hingga 10 mobil. Pilihan sempurna untuk reuni keluarga besar, acara kantor, atau rombongan gathering.",
     "kapasitas": 40,
     "bedroom": 7,
@@ -316,23 +316,23 @@ export const initialMockVillas: Villa[] = [
     "property_type": "villa",
     "kelebihan": [],
     "kekurangan": [],
-    "thumbnail": "/images/villas/elhafz-1/gallery-01.webp",
+    "thumbnail": "/images/villas/suka-alam/gallery-01.webp",
     "media": {
       "gallery": [
-        "/images/villas/elhafz-1/gallery-01.webp",
-        "/images/villas/elhafz-1/gallery-02.webp",
-        "/images/villas/elhafz-1/gallery-03.webp",
-        "/images/villas/elhafz-1/gallery-04.webp",
-        "/images/villas/elhafz-1/gallery-05.webp",
-        "/images/villas/elhafz-1/gallery-06.webp",
-        "/images/villas/elhafz-1/gallery-07.webp",
-        "/images/villas/elhafz-1/gallery-08.webp"
+        "/images/villas/suka-alam/gallery-01.webp",
+        "/images/villas/suka-alam/gallery-02.webp",
+        "/images/villas/suka-alam/gallery-03.webp",
+        "/images/villas/suka-alam/gallery-04.webp",
+        "/images/villas/suka-alam/gallery-05.webp",
+        "/images/villas/suka-alam/gallery-06.webp",
+        "/images/villas/suka-alam/gallery-07.webp",
+        "/images/villas/suka-alam/gallery-08.webp"
       ],
-      "thumbnail": "/images/villas/elhafz-1/gallery-01.webp",
+      "thumbnail": "/images/villas/suka-alam/gallery-01.webp",
       "cover_image": {
         "id": 1,
         "title": "Mamang Aldi 1 (7 Kamar) foto 1",
-        "image_url": "/images/villas/elhafz-1/gallery-01.webp",
+        "image_url": "/images/villas/suka-alam/gallery-01.webp",
         "category": "pool"
       }
     },
@@ -342,13 +342,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 1 (7 Kamar) foto 1",
         "altText": "Mamang Aldi 1 (7 Kamar) foto 1",
         "category": "pool",
-        "imageUrl": "/images/villas/elhafz-1/gallery-01.webp",
-        "thumbnailUrl": "/images/villas/elhafz-1/gallery-01.webp",
+        "imageUrl": "/images/villas/suka-alam/gallery-01.webp",
+        "thumbnailUrl": "/images/villas/suka-alam/gallery-01.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-1/gallery-01.webp",
-          "medium": "/images/villas/elhafz-1/gallery-01.webp",
-          "high": "/images/villas/elhafz-1/gallery-01.webp",
-          "original": "/images/villas/elhafz-1/gallery-01.webp"
+          "thumbnail": "/images/villas/suka-alam/gallery-01.webp",
+          "medium": "/images/villas/suka-alam/gallery-01.webp",
+          "high": "/images/villas/suka-alam/gallery-01.webp",
+          "original": "/images/villas/suka-alam/gallery-01.webp"
         }
       },
       {
@@ -356,13 +356,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 1 (7 Kamar) foto 2",
         "altText": "Mamang Aldi 1 (7 Kamar) foto 2",
         "category": "bedroom",
-        "imageUrl": "/images/villas/elhafz-1/gallery-02.webp",
-        "thumbnailUrl": "/images/villas/elhafz-1/gallery-02.webp",
+        "imageUrl": "/images/villas/suka-alam/gallery-02.webp",
+        "thumbnailUrl": "/images/villas/suka-alam/gallery-02.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-1/gallery-02.webp",
-          "medium": "/images/villas/elhafz-1/gallery-02.webp",
-          "high": "/images/villas/elhafz-1/gallery-02.webp",
-          "original": "/images/villas/elhafz-1/gallery-02.webp"
+          "thumbnail": "/images/villas/suka-alam/gallery-02.webp",
+          "medium": "/images/villas/suka-alam/gallery-02.webp",
+          "high": "/images/villas/suka-alam/gallery-02.webp",
+          "original": "/images/villas/suka-alam/gallery-02.webp"
         }
       },
       {
@@ -370,13 +370,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 1 (7 Kamar) foto 3",
         "altText": "Mamang Aldi 1 (7 Kamar) foto 3",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-1/gallery-03.webp",
-        "thumbnailUrl": "/images/villas/elhafz-1/gallery-03.webp",
+        "imageUrl": "/images/villas/suka-alam/gallery-03.webp",
+        "thumbnailUrl": "/images/villas/suka-alam/gallery-03.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-1/gallery-03.webp",
-          "medium": "/images/villas/elhafz-1/gallery-03.webp",
-          "high": "/images/villas/elhafz-1/gallery-03.webp",
-          "original": "/images/villas/elhafz-1/gallery-03.webp"
+          "thumbnail": "/images/villas/suka-alam/gallery-03.webp",
+          "medium": "/images/villas/suka-alam/gallery-03.webp",
+          "high": "/images/villas/suka-alam/gallery-03.webp",
+          "original": "/images/villas/suka-alam/gallery-03.webp"
         }
       },
       {
@@ -384,13 +384,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 1 (7 Kamar) foto 4",
         "altText": "Mamang Aldi 1 (7 Kamar) foto 4",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-1/gallery-04.webp",
-        "thumbnailUrl": "/images/villas/elhafz-1/gallery-04.webp",
+        "imageUrl": "/images/villas/suka-alam/gallery-04.webp",
+        "thumbnailUrl": "/images/villas/suka-alam/gallery-04.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-1/gallery-04.webp",
-          "medium": "/images/villas/elhafz-1/gallery-04.webp",
-          "high": "/images/villas/elhafz-1/gallery-04.webp",
-          "original": "/images/villas/elhafz-1/gallery-04.webp"
+          "thumbnail": "/images/villas/suka-alam/gallery-04.webp",
+          "medium": "/images/villas/suka-alam/gallery-04.webp",
+          "high": "/images/villas/suka-alam/gallery-04.webp",
+          "original": "/images/villas/suka-alam/gallery-04.webp"
         }
       },
       {
@@ -398,13 +398,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 1 (7 Kamar) foto 5",
         "altText": "Mamang Aldi 1 (7 Kamar) foto 5",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-1/gallery-05.webp",
-        "thumbnailUrl": "/images/villas/elhafz-1/gallery-05.webp",
+        "imageUrl": "/images/villas/suka-alam/gallery-05.webp",
+        "thumbnailUrl": "/images/villas/suka-alam/gallery-05.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-1/gallery-05.webp",
-          "medium": "/images/villas/elhafz-1/gallery-05.webp",
-          "high": "/images/villas/elhafz-1/gallery-05.webp",
-          "original": "/images/villas/elhafz-1/gallery-05.webp"
+          "thumbnail": "/images/villas/suka-alam/gallery-05.webp",
+          "medium": "/images/villas/suka-alam/gallery-05.webp",
+          "high": "/images/villas/suka-alam/gallery-05.webp",
+          "original": "/images/villas/suka-alam/gallery-05.webp"
         }
       },
       {
@@ -412,13 +412,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 1 (7 Kamar) foto 6",
         "altText": "Mamang Aldi 1 (7 Kamar) foto 6",
         "category": "pool",
-        "imageUrl": "/images/villas/elhafz-1/gallery-06.webp",
-        "thumbnailUrl": "/images/villas/elhafz-1/gallery-06.webp",
+        "imageUrl": "/images/villas/suka-alam/gallery-06.webp",
+        "thumbnailUrl": "/images/villas/suka-alam/gallery-06.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-1/gallery-06.webp",
-          "medium": "/images/villas/elhafz-1/gallery-06.webp",
-          "high": "/images/villas/elhafz-1/gallery-06.webp",
-          "original": "/images/villas/elhafz-1/gallery-06.webp"
+          "thumbnail": "/images/villas/suka-alam/gallery-06.webp",
+          "medium": "/images/villas/suka-alam/gallery-06.webp",
+          "high": "/images/villas/suka-alam/gallery-06.webp",
+          "original": "/images/villas/suka-alam/gallery-06.webp"
         }
       },
       {
@@ -426,13 +426,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 1 (7 Kamar) foto 7",
         "altText": "Mamang Aldi 1 (7 Kamar) foto 7",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-1/gallery-07.webp",
-        "thumbnailUrl": "/images/villas/elhafz-1/gallery-07.webp",
+        "imageUrl": "/images/villas/suka-alam/gallery-07.webp",
+        "thumbnailUrl": "/images/villas/suka-alam/gallery-07.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-1/gallery-07.webp",
-          "medium": "/images/villas/elhafz-1/gallery-07.webp",
-          "high": "/images/villas/elhafz-1/gallery-07.webp",
-          "original": "/images/villas/elhafz-1/gallery-07.webp"
+          "thumbnail": "/images/villas/suka-alam/gallery-07.webp",
+          "medium": "/images/villas/suka-alam/gallery-07.webp",
+          "high": "/images/villas/suka-alam/gallery-07.webp",
+          "original": "/images/villas/suka-alam/gallery-07.webp"
         }
       },
       {
@@ -440,13 +440,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 1 (7 Kamar) foto 8",
         "altText": "Mamang Aldi 1 (7 Kamar) foto 8",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-1/gallery-08.webp",
-        "thumbnailUrl": "/images/villas/elhafz-1/gallery-08.webp",
+        "imageUrl": "/images/villas/suka-alam/gallery-08.webp",
+        "thumbnailUrl": "/images/villas/suka-alam/gallery-08.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-1/gallery-08.webp",
-          "medium": "/images/villas/elhafz-1/gallery-08.webp",
-          "high": "/images/villas/elhafz-1/gallery-08.webp",
-          "original": "/images/villas/elhafz-1/gallery-08.webp"
+          "thumbnail": "/images/villas/suka-alam/gallery-08.webp",
+          "medium": "/images/villas/suka-alam/gallery-08.webp",
+          "high": "/images/villas/suka-alam/gallery-08.webp",
+          "original": "/images/villas/suka-alam/gallery-08.webp"
         }
       }
     ],
@@ -457,7 +457,7 @@ export const initialMockVillas: Villa[] = [
     "id": 2,
     "numeric_id": 2,
     "nama_villa": "Mamang Aldi 2",
-    "slug": "elhafz-2",
+    "slug": "bumi-ibu-1",
     "tentang_villa": "Villa modern, nyaman dan privat dengan 3 kamar tidur dan 4 kamar mandi. Dilengkapi kolam renang pribadi, meja billiard, karaoke, Netflix, wifi kencang, water heater, ruang santai hangout space kekinian, dan sistem keamanan CCTV 24 jam. Pas untuk liburan keluarga atau teman 12-15 orang.",
     "kapasitas": 15,
     "bedroom": 3,
@@ -490,8 +490,8 @@ export const initialMockVillas: Villa[] = [
     "floaties": true,
     "smart_tv": true,
     "maps_text": "Mamang Aldi2",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Elhafz2&query_place_id=ChIJiW-RfSC3aS4R-gKMyBQby5s",
-    "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.8561525560763!2d106.93619617475463!3d-6.664742093330212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b7207d916f89%3A0x9bcb1b14c88c02fa!2sVilla%20Elhafz2!5e0!3m2!1sid!2sus!4v1789233327609!5m2!1sid!2sus\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Mamang Aldi2&query_place_id=ChIJiW-RfSC3aS4R-gKMyBQby5s",
+    "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.8561525560763!2d106.93619617475463!3d-6.664742093330212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b7207d916f89%3A0x9bcb1b14c88c02fa!2sVilla%20Mamang Aldi2!5e0!3m2!1sid!2sus!4v1789233327609!5m2!1sid!2sus\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
     "alamat": "8WPQ+4G7, Jl. Jogjogan, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
     "latitude": "-6.66474210",
     "longitude": "106.93877110",
@@ -527,25 +527,25 @@ export const initialMockVillas: Villa[] = [
     "property_type": "villa",
     "kelebihan": [],
     "kekurangan": [],
-    "thumbnail": "/images/villas/elhafz-2/gallery-01.webp",
+    "thumbnail": "/images/villas/bumi-ibu-1/gallery-01.webp",
     "media": {
       "gallery": [
-        "/images/villas/elhafz-2/gallery-01.webp",
-        "/images/villas/elhafz-2/gallery-02.webp",
-        "/images/villas/elhafz-2/gallery-03.webp",
-        "/images/villas/elhafz-2/gallery-04.webp",
-        "/images/villas/elhafz-2/gallery-05.webp",
-        "/images/villas/elhafz-2/gallery-06.webp",
-        "/images/villas/elhafz-2/gallery-07.webp",
-        "/images/villas/elhafz-2/gallery-08.webp",
-        "/images/villas/elhafz-2/gallery-09.webp",
-        "/images/villas/elhafz-2/gallery-10.webp"
+        "/images/villas/bumi-ibu-1/gallery-01.webp",
+        "/images/villas/bumi-ibu-1/gallery-02.webp",
+        "/images/villas/bumi-ibu-1/gallery-03.webp",
+        "/images/villas/bumi-ibu-1/gallery-04.webp",
+        "/images/villas/bumi-ibu-1/gallery-05.webp",
+        "/images/villas/bumi-ibu-1/gallery-06.webp",
+        "/images/villas/bumi-ibu-1/gallery-07.webp",
+        "/images/villas/bumi-ibu-1/gallery-08.webp",
+        "/images/villas/bumi-ibu-1/gallery-09.webp",
+        "/images/villas/bumi-ibu-1/gallery-10.webp"
       ],
-      "thumbnail": "/images/villas/elhafz-2/gallery-01.webp",
+      "thumbnail": "/images/villas/bumi-ibu-1/gallery-01.webp",
       "cover_image": {
         "id": 9,
         "title": "Mamang Aldi 2 foto 1",
-        "image_url": "/images/villas/elhafz-2/gallery-01.webp",
+        "image_url": "/images/villas/bumi-ibu-1/gallery-01.webp",
         "category": "pool"
       }
     },
@@ -555,13 +555,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 2 foto 1",
         "altText": "Mamang Aldi 2 foto 1",
         "category": "pool",
-        "imageUrl": "/images/villas/elhafz-2/gallery-01.webp",
-        "thumbnailUrl": "/images/villas/elhafz-2/gallery-01.webp",
+        "imageUrl": "/images/villas/bumi-ibu-1/gallery-01.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-1/gallery-01.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-2/gallery-01.webp",
-          "medium": "/images/villas/elhafz-2/gallery-01.webp",
-          "high": "/images/villas/elhafz-2/gallery-01.webp",
-          "original": "/images/villas/elhafz-2/gallery-01.webp"
+          "thumbnail": "/images/villas/bumi-ibu-1/gallery-01.webp",
+          "medium": "/images/villas/bumi-ibu-1/gallery-01.webp",
+          "high": "/images/villas/bumi-ibu-1/gallery-01.webp",
+          "original": "/images/villas/bumi-ibu-1/gallery-01.webp"
         }
       },
       {
@@ -569,13 +569,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 2 foto 2",
         "altText": "Mamang Aldi 2 foto 2",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-2/gallery-02.webp",
-        "thumbnailUrl": "/images/villas/elhafz-2/gallery-02.webp",
+        "imageUrl": "/images/villas/bumi-ibu-1/gallery-02.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-1/gallery-02.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-2/gallery-02.webp",
-          "medium": "/images/villas/elhafz-2/gallery-02.webp",
-          "high": "/images/villas/elhafz-2/gallery-02.webp",
-          "original": "/images/villas/elhafz-2/gallery-02.webp"
+          "thumbnail": "/images/villas/bumi-ibu-1/gallery-02.webp",
+          "medium": "/images/villas/bumi-ibu-1/gallery-02.webp",
+          "high": "/images/villas/bumi-ibu-1/gallery-02.webp",
+          "original": "/images/villas/bumi-ibu-1/gallery-02.webp"
         }
       },
       {
@@ -583,13 +583,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 2 foto 3",
         "altText": "Mamang Aldi 2 foto 3",
         "category": "bedroom",
-        "imageUrl": "/images/villas/elhafz-2/gallery-03.webp",
-        "thumbnailUrl": "/images/villas/elhafz-2/gallery-03.webp",
+        "imageUrl": "/images/villas/bumi-ibu-1/gallery-03.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-1/gallery-03.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-2/gallery-03.webp",
-          "medium": "/images/villas/elhafz-2/gallery-03.webp",
-          "high": "/images/villas/elhafz-2/gallery-03.webp",
-          "original": "/images/villas/elhafz-2/gallery-03.webp"
+          "thumbnail": "/images/villas/bumi-ibu-1/gallery-03.webp",
+          "medium": "/images/villas/bumi-ibu-1/gallery-03.webp",
+          "high": "/images/villas/bumi-ibu-1/gallery-03.webp",
+          "original": "/images/villas/bumi-ibu-1/gallery-03.webp"
         }
       },
       {
@@ -597,13 +597,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 2 foto 4",
         "altText": "Mamang Aldi 2 foto 4",
         "category": "kitchen",
-        "imageUrl": "/images/villas/elhafz-2/gallery-04.webp",
-        "thumbnailUrl": "/images/villas/elhafz-2/gallery-04.webp",
+        "imageUrl": "/images/villas/bumi-ibu-1/gallery-04.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-1/gallery-04.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-2/gallery-04.webp",
-          "medium": "/images/villas/elhafz-2/gallery-04.webp",
-          "high": "/images/villas/elhafz-2/gallery-04.webp",
-          "original": "/images/villas/elhafz-2/gallery-04.webp"
+          "thumbnail": "/images/villas/bumi-ibu-1/gallery-04.webp",
+          "medium": "/images/villas/bumi-ibu-1/gallery-04.webp",
+          "high": "/images/villas/bumi-ibu-1/gallery-04.webp",
+          "original": "/images/villas/bumi-ibu-1/gallery-04.webp"
         }
       },
       {
@@ -611,13 +611,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 2 foto 5",
         "altText": "Mamang Aldi 2 foto 5",
         "category": "bedroom",
-        "imageUrl": "/images/villas/elhafz-2/gallery-05.webp",
-        "thumbnailUrl": "/images/villas/elhafz-2/gallery-05.webp",
+        "imageUrl": "/images/villas/bumi-ibu-1/gallery-05.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-1/gallery-05.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-2/gallery-05.webp",
-          "medium": "/images/villas/elhafz-2/gallery-05.webp",
-          "high": "/images/villas/elhafz-2/gallery-05.webp",
-          "original": "/images/villas/elhafz-2/gallery-05.webp"
+          "thumbnail": "/images/villas/bumi-ibu-1/gallery-05.webp",
+          "medium": "/images/villas/bumi-ibu-1/gallery-05.webp",
+          "high": "/images/villas/bumi-ibu-1/gallery-05.webp",
+          "original": "/images/villas/bumi-ibu-1/gallery-05.webp"
         }
       },
       {
@@ -625,13 +625,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 2 foto 6",
         "altText": "Mamang Aldi 2 foto 6",
         "category": "pool",
-        "imageUrl": "/images/villas/elhafz-2/gallery-06.webp",
-        "thumbnailUrl": "/images/villas/elhafz-2/gallery-06.webp",
+        "imageUrl": "/images/villas/bumi-ibu-1/gallery-06.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-1/gallery-06.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-2/gallery-06.webp",
-          "medium": "/images/villas/elhafz-2/gallery-06.webp",
-          "high": "/images/villas/elhafz-2/gallery-06.webp",
-          "original": "/images/villas/elhafz-2/gallery-06.webp"
+          "thumbnail": "/images/villas/bumi-ibu-1/gallery-06.webp",
+          "medium": "/images/villas/bumi-ibu-1/gallery-06.webp",
+          "high": "/images/villas/bumi-ibu-1/gallery-06.webp",
+          "original": "/images/villas/bumi-ibu-1/gallery-06.webp"
         }
       },
       {
@@ -639,13 +639,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 2 foto 7",
         "altText": "Mamang Aldi 2 foto 7",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-2/gallery-07.webp",
-        "thumbnailUrl": "/images/villas/elhafz-2/gallery-07.webp",
+        "imageUrl": "/images/villas/bumi-ibu-1/gallery-07.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-1/gallery-07.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-2/gallery-07.webp",
-          "medium": "/images/villas/elhafz-2/gallery-07.webp",
-          "high": "/images/villas/elhafz-2/gallery-07.webp",
-          "original": "/images/villas/elhafz-2/gallery-07.webp"
+          "thumbnail": "/images/villas/bumi-ibu-1/gallery-07.webp",
+          "medium": "/images/villas/bumi-ibu-1/gallery-07.webp",
+          "high": "/images/villas/bumi-ibu-1/gallery-07.webp",
+          "original": "/images/villas/bumi-ibu-1/gallery-07.webp"
         }
       },
       {
@@ -653,13 +653,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 2 foto 8",
         "altText": "Mamang Aldi 2 foto 8",
         "category": "bedroom",
-        "imageUrl": "/images/villas/elhafz-2/gallery-08.webp",
-        "thumbnailUrl": "/images/villas/elhafz-2/gallery-08.webp",
+        "imageUrl": "/images/villas/bumi-ibu-1/gallery-08.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-1/gallery-08.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-2/gallery-08.webp",
-          "medium": "/images/villas/elhafz-2/gallery-08.webp",
-          "high": "/images/villas/elhafz-2/gallery-08.webp",
-          "original": "/images/villas/elhafz-2/gallery-08.webp"
+          "thumbnail": "/images/villas/bumi-ibu-1/gallery-08.webp",
+          "medium": "/images/villas/bumi-ibu-1/gallery-08.webp",
+          "high": "/images/villas/bumi-ibu-1/gallery-08.webp",
+          "original": "/images/villas/bumi-ibu-1/gallery-08.webp"
         }
       },
       {
@@ -667,13 +667,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 2 foto 9",
         "altText": "Mamang Aldi 2 foto 9",
         "category": "other",
-        "imageUrl": "/images/villas/elhafz-2/gallery-09.webp",
-        "thumbnailUrl": "/images/villas/elhafz-2/gallery-09.webp",
+        "imageUrl": "/images/villas/bumi-ibu-1/gallery-09.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-1/gallery-09.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-2/gallery-09.webp",
-          "medium": "/images/villas/elhafz-2/gallery-09.webp",
-          "high": "/images/villas/elhafz-2/gallery-09.webp",
-          "original": "/images/villas/elhafz-2/gallery-09.webp"
+          "thumbnail": "/images/villas/bumi-ibu-1/gallery-09.webp",
+          "medium": "/images/villas/bumi-ibu-1/gallery-09.webp",
+          "high": "/images/villas/bumi-ibu-1/gallery-09.webp",
+          "original": "/images/villas/bumi-ibu-1/gallery-09.webp"
         }
       },
       {
@@ -681,13 +681,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 2 foto 10",
         "altText": "Mamang Aldi 2 foto 10",
         "category": "pool",
-        "imageUrl": "/images/villas/elhafz-2/gallery-10.webp",
-        "thumbnailUrl": "/images/villas/elhafz-2/gallery-10.webp",
+        "imageUrl": "/images/villas/bumi-ibu-1/gallery-10.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-1/gallery-10.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-2/gallery-10.webp",
-          "medium": "/images/villas/elhafz-2/gallery-10.webp",
-          "high": "/images/villas/elhafz-2/gallery-10.webp",
-          "original": "/images/villas/elhafz-2/gallery-10.webp"
+          "thumbnail": "/images/villas/bumi-ibu-1/gallery-10.webp",
+          "medium": "/images/villas/bumi-ibu-1/gallery-10.webp",
+          "high": "/images/villas/bumi-ibu-1/gallery-10.webp",
+          "original": "/images/villas/bumi-ibu-1/gallery-10.webp"
         }
       }
     ],
@@ -698,7 +698,7 @@ export const initialMockVillas: Villa[] = [
     "id": 3,
     "numeric_id": 3,
     "nama_villa": "Mamang Aldi 3 Safari",
-    "slug": "elhafz-3-safari",
+    "slug": "bumi-ibu-2",
     "tentang_villa": "Villa sejuk berlokasi super strategis hanya 3 menit dari Taman Safari Indonesia! Memiliki 4 kamar tidur dengan 7 tempat tidur ukuran 160 cm dan 4 kamar mandi. Dilengkapi kolam renang privat, fasilitas karaoke, billiard, Netflix, Wifi, alat BBQ, water heater, dan view pemandangan pegunungan asri. Menampung kapasitas 20 hingga 35 orang.",
     "kapasitas": 35,
     "bedroom": 4,
@@ -730,9 +730,9 @@ export const initialMockVillas: Villa[] = [
     "playground": false,
     "floaties": true,
     "smart_tv": true,
-    "maps_text": "VILLAELHAFZ3",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=VILLAELHAFZ3&query_place_id=ChIJu3ezWQC1aS4Rq5SuuckymKU",
-    "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.498305102562!2d106.94098207475501!3d-6.708874493286848!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b50059b377bb%3A0xa59832c9b9ae94ab!2sVILLAELHAFZ3!5e0!3m2!1sen!2sid!4v1789233412482!5m2!1sen!2sid\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+    "maps_text": "MAMANGALDI",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=MAMANGALDI&query_place_id=ChIJu3ezWQC1aS4Rq5SuuckymKU",
+    "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.498305102562!2d106.94098207475501!3d-6.708874493286848!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b50059b377bb%3A0xa59832c9b9ae94ab!2sMAMANGALDI!5e0!3m2!1sen!2sid!4v1789233412482!5m2!1sen!2sid\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
     "alamat": "7WRV+FC3, Cibeureum, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
     "latitude": "-6.70887450",
     "longitude": "106.94355700",
@@ -768,25 +768,25 @@ export const initialMockVillas: Villa[] = [
     "property_type": "villa",
     "kelebihan": [],
     "kekurangan": [],
-    "thumbnail": "/images/villas/elhafz-3-safari/gallery-01.webp",
+    "thumbnail": "/images/villas/bumi-ibu-2/gallery-01.webp",
     "media": {
       "gallery": [
-        "/images/villas/elhafz-3-safari/gallery-01.webp",
-        "/images/villas/elhafz-3-safari/gallery-02.webp",
-        "/images/villas/elhafz-3-safari/gallery-03.webp",
-        "/images/villas/elhafz-3-safari/gallery-04.webp",
-        "/images/villas/elhafz-3-safari/gallery-05.webp",
-        "/images/villas/elhafz-3-safari/gallery-06.webp",
-        "/images/villas/elhafz-3-safari/gallery-07.webp",
-        "/images/villas/elhafz-3-safari/gallery-08.webp",
-        "/images/villas/elhafz-3-safari/gallery-09.webp",
-        "/images/villas/elhafz-3-safari/gallery-10.webp"
+        "/images/villas/bumi-ibu-2/gallery-01.webp",
+        "/images/villas/bumi-ibu-2/gallery-02.webp",
+        "/images/villas/bumi-ibu-2/gallery-03.webp",
+        "/images/villas/bumi-ibu-2/gallery-04.webp",
+        "/images/villas/bumi-ibu-2/gallery-05.webp",
+        "/images/villas/bumi-ibu-2/gallery-06.webp",
+        "/images/villas/bumi-ibu-2/gallery-07.webp",
+        "/images/villas/bumi-ibu-2/gallery-08.webp",
+        "/images/villas/bumi-ibu-2/gallery-09.webp",
+        "/images/villas/bumi-ibu-2/gallery-10.webp"
       ],
-      "thumbnail": "/images/villas/elhafz-3-safari/gallery-01.webp",
+      "thumbnail": "/images/villas/bumi-ibu-2/gallery-01.webp",
       "cover_image": {
         "id": 19,
         "title": "Mamang Aldi 3 Safari foto 1",
-        "image_url": "/images/villas/elhafz-3-safari/gallery-01.webp",
+        "image_url": "/images/villas/bumi-ibu-2/gallery-01.webp",
         "category": "bedroom"
       }
     },
@@ -796,13 +796,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 3 Safari foto 1",
         "altText": "Mamang Aldi 3 Safari foto 1",
         "category": "bedroom",
-        "imageUrl": "/images/villas/elhafz-3-safari/gallery-01.webp",
-        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-01.webp",
+        "imageUrl": "/images/villas/bumi-ibu-2/gallery-01.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-2/gallery-01.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-3-safari/gallery-01.webp",
-          "medium": "/images/villas/elhafz-3-safari/gallery-01.webp",
-          "high": "/images/villas/elhafz-3-safari/gallery-01.webp",
-          "original": "/images/villas/elhafz-3-safari/gallery-01.webp"
+          "thumbnail": "/images/villas/bumi-ibu-2/gallery-01.webp",
+          "medium": "/images/villas/bumi-ibu-2/gallery-01.webp",
+          "high": "/images/villas/bumi-ibu-2/gallery-01.webp",
+          "original": "/images/villas/bumi-ibu-2/gallery-01.webp"
         }
       },
       {
@@ -810,13 +810,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 3 Safari foto 2",
         "altText": "Mamang Aldi 3 Safari foto 2",
         "category": "pool",
-        "imageUrl": "/images/villas/elhafz-3-safari/gallery-02.webp",
-        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-02.webp",
+        "imageUrl": "/images/villas/bumi-ibu-2/gallery-02.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-2/gallery-02.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-3-safari/gallery-02.webp",
-          "medium": "/images/villas/elhafz-3-safari/gallery-02.webp",
-          "high": "/images/villas/elhafz-3-safari/gallery-02.webp",
-          "original": "/images/villas/elhafz-3-safari/gallery-02.webp"
+          "thumbnail": "/images/villas/bumi-ibu-2/gallery-02.webp",
+          "medium": "/images/villas/bumi-ibu-2/gallery-02.webp",
+          "high": "/images/villas/bumi-ibu-2/gallery-02.webp",
+          "original": "/images/villas/bumi-ibu-2/gallery-02.webp"
         }
       },
       {
@@ -824,13 +824,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 3 Safari foto 3",
         "altText": "Mamang Aldi 3 Safari foto 3",
         "category": "pool",
-        "imageUrl": "/images/villas/elhafz-3-safari/gallery-03.webp",
-        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-03.webp",
+        "imageUrl": "/images/villas/bumi-ibu-2/gallery-03.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-2/gallery-03.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-3-safari/gallery-03.webp",
-          "medium": "/images/villas/elhafz-3-safari/gallery-03.webp",
-          "high": "/images/villas/elhafz-3-safari/gallery-03.webp",
-          "original": "/images/villas/elhafz-3-safari/gallery-03.webp"
+          "thumbnail": "/images/villas/bumi-ibu-2/gallery-03.webp",
+          "medium": "/images/villas/bumi-ibu-2/gallery-03.webp",
+          "high": "/images/villas/bumi-ibu-2/gallery-03.webp",
+          "original": "/images/villas/bumi-ibu-2/gallery-03.webp"
         }
       },
       {
@@ -838,13 +838,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 3 Safari foto 4",
         "altText": "Mamang Aldi 3 Safari foto 4",
         "category": "living",
-        "imageUrl": "/images/villas/elhafz-3-safari/gallery-04.webp",
-        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-04.webp",
+        "imageUrl": "/images/villas/bumi-ibu-2/gallery-04.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-2/gallery-04.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-3-safari/gallery-04.webp",
-          "medium": "/images/villas/elhafz-3-safari/gallery-04.webp",
-          "high": "/images/villas/elhafz-3-safari/gallery-04.webp",
-          "original": "/images/villas/elhafz-3-safari/gallery-04.webp"
+          "thumbnail": "/images/villas/bumi-ibu-2/gallery-04.webp",
+          "medium": "/images/villas/bumi-ibu-2/gallery-04.webp",
+          "high": "/images/villas/bumi-ibu-2/gallery-04.webp",
+          "original": "/images/villas/bumi-ibu-2/gallery-04.webp"
         }
       },
       {
@@ -852,13 +852,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 3 Safari foto 5",
         "altText": "Mamang Aldi 3 Safari foto 5",
         "category": "bedroom",
-        "imageUrl": "/images/villas/elhafz-3-safari/gallery-05.webp",
-        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-05.webp",
+        "imageUrl": "/images/villas/bumi-ibu-2/gallery-05.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-2/gallery-05.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-3-safari/gallery-05.webp",
-          "medium": "/images/villas/elhafz-3-safari/gallery-05.webp",
-          "high": "/images/villas/elhafz-3-safari/gallery-05.webp",
-          "original": "/images/villas/elhafz-3-safari/gallery-05.webp"
+          "thumbnail": "/images/villas/bumi-ibu-2/gallery-05.webp",
+          "medium": "/images/villas/bumi-ibu-2/gallery-05.webp",
+          "high": "/images/villas/bumi-ibu-2/gallery-05.webp",
+          "original": "/images/villas/bumi-ibu-2/gallery-05.webp"
         }
       },
       {
@@ -866,13 +866,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 3 Safari foto 6",
         "altText": "Mamang Aldi 3 Safari foto 6",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-3-safari/gallery-06.webp",
-        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-06.webp",
+        "imageUrl": "/images/villas/bumi-ibu-2/gallery-06.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-2/gallery-06.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-3-safari/gallery-06.webp",
-          "medium": "/images/villas/elhafz-3-safari/gallery-06.webp",
-          "high": "/images/villas/elhafz-3-safari/gallery-06.webp",
-          "original": "/images/villas/elhafz-3-safari/gallery-06.webp"
+          "thumbnail": "/images/villas/bumi-ibu-2/gallery-06.webp",
+          "medium": "/images/villas/bumi-ibu-2/gallery-06.webp",
+          "high": "/images/villas/bumi-ibu-2/gallery-06.webp",
+          "original": "/images/villas/bumi-ibu-2/gallery-06.webp"
         }
       },
       {
@@ -880,13 +880,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 3 Safari foto 7",
         "altText": "Mamang Aldi 3 Safari foto 7",
         "category": "other",
-        "imageUrl": "/images/villas/elhafz-3-safari/gallery-07.webp",
-        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-07.webp",
+        "imageUrl": "/images/villas/bumi-ibu-2/gallery-07.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-2/gallery-07.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-3-safari/gallery-07.webp",
-          "medium": "/images/villas/elhafz-3-safari/gallery-07.webp",
-          "high": "/images/villas/elhafz-3-safari/gallery-07.webp",
-          "original": "/images/villas/elhafz-3-safari/gallery-07.webp"
+          "thumbnail": "/images/villas/bumi-ibu-2/gallery-07.webp",
+          "medium": "/images/villas/bumi-ibu-2/gallery-07.webp",
+          "high": "/images/villas/bumi-ibu-2/gallery-07.webp",
+          "original": "/images/villas/bumi-ibu-2/gallery-07.webp"
         }
       },
       {
@@ -894,13 +894,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 3 Safari foto 8",
         "altText": "Mamang Aldi 3 Safari foto 8",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-3-safari/gallery-08.webp",
-        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-08.webp",
+        "imageUrl": "/images/villas/bumi-ibu-2/gallery-08.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-2/gallery-08.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-3-safari/gallery-08.webp",
-          "medium": "/images/villas/elhafz-3-safari/gallery-08.webp",
-          "high": "/images/villas/elhafz-3-safari/gallery-08.webp",
-          "original": "/images/villas/elhafz-3-safari/gallery-08.webp"
+          "thumbnail": "/images/villas/bumi-ibu-2/gallery-08.webp",
+          "medium": "/images/villas/bumi-ibu-2/gallery-08.webp",
+          "high": "/images/villas/bumi-ibu-2/gallery-08.webp",
+          "original": "/images/villas/bumi-ibu-2/gallery-08.webp"
         }
       },
       {
@@ -908,13 +908,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 3 Safari foto 9",
         "altText": "Mamang Aldi 3 Safari foto 9",
         "category": "bedroom",
-        "imageUrl": "/images/villas/elhafz-3-safari/gallery-09.webp",
-        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-09.webp",
+        "imageUrl": "/images/villas/bumi-ibu-2/gallery-09.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-2/gallery-09.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-3-safari/gallery-09.webp",
-          "medium": "/images/villas/elhafz-3-safari/gallery-09.webp",
-          "high": "/images/villas/elhafz-3-safari/gallery-09.webp",
-          "original": "/images/villas/elhafz-3-safari/gallery-09.webp"
+          "thumbnail": "/images/villas/bumi-ibu-2/gallery-09.webp",
+          "medium": "/images/villas/bumi-ibu-2/gallery-09.webp",
+          "high": "/images/villas/bumi-ibu-2/gallery-09.webp",
+          "original": "/images/villas/bumi-ibu-2/gallery-09.webp"
         }
       },
       {
@@ -922,13 +922,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi 3 Safari foto 10",
         "altText": "Mamang Aldi 3 Safari foto 10",
         "category": "pool",
-        "imageUrl": "/images/villas/elhafz-3-safari/gallery-10.webp",
-        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-10.webp",
+        "imageUrl": "/images/villas/bumi-ibu-2/gallery-10.webp",
+        "thumbnailUrl": "/images/villas/bumi-ibu-2/gallery-10.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-3-safari/gallery-10.webp",
-          "medium": "/images/villas/elhafz-3-safari/gallery-10.webp",
-          "high": "/images/villas/elhafz-3-safari/gallery-10.webp",
-          "original": "/images/villas/elhafz-3-safari/gallery-10.webp"
+          "thumbnail": "/images/villas/bumi-ibu-2/gallery-10.webp",
+          "medium": "/images/villas/bumi-ibu-2/gallery-10.webp",
+          "high": "/images/villas/bumi-ibu-2/gallery-10.webp",
+          "original": "/images/villas/bumi-ibu-2/gallery-10.webp"
         }
       }
     ],
@@ -939,7 +939,7 @@ export const initialMockVillas: Villa[] = [
     "id": 4,
     "numeric_id": 4,
     "nama_villa": "Mamang Aldi Hills Safari",
-    "slug": "elhafz-hills-safari",
+    "slug": "manado",
     "tentang_villa": "Villa megah dan mewah di kawasan perbukitan sejuk dekat Taman Safari. Terdiri dari 5 kamar tidur ber-AC penuh, 6 kamar mandi, mushola pribadi, kolam renang private, smart TV, karaoke, wifi, dapur lengkap, alat BBQ, balkon private & sharing dengan panorama pegunungan mempesona, serta kapasitas parkir hingga 10 mobil.",
     "kapasitas": 35,
     "bedroom": 5,
@@ -971,9 +971,9 @@ export const initialMockVillas: Villa[] = [
     "playground": false,
     "floaties": true,
     "smart_tv": true,
-    "maps_text": "VILLAELHAFZ3",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=VILLAELHAFZ3&query_place_id=ChIJu3ezWQC1aS4Rq5SuuckymKU",
-    "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.498305102562!2d106.94098207475501!3d-6.708874493286848!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b50059b377bb%3A0xa59832c9b9ae94ab!2sVILLAELHAFZ3!5e0!3m2!1sen!2sid!4v1789233412482!5m2!1sen!2sid\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+    "maps_text": "MAMANGALDI",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=MAMANGALDI&query_place_id=ChIJu3ezWQC1aS4Rq5SuuckymKU",
+    "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.498305102562!2d106.94098207475501!3d-6.708874493286848!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b50059b377bb%3A0xa59832c9b9ae94ab!2sMAMANGALDI!5e0!3m2!1sen!2sid!4v1789233412482!5m2!1sen!2sid\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
     "alamat": "7WRV+FC3, Cibeureum, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
     "latitude": "-6.70887450",
     "longitude": "106.94355700",
@@ -1009,25 +1009,25 @@ export const initialMockVillas: Villa[] = [
     "property_type": "villa",
     "kelebihan": [],
     "kekurangan": [],
-    "thumbnail": "/images/villas/elhafz-hills-safari/gallery-08.webp",
+    "thumbnail": "/images/villas/manado/gallery-08.webp",
     "media": {
       "gallery": [
-        "/images/villas/elhafz-hills-safari/gallery-01.webp",
-        "/images/villas/elhafz-hills-safari/gallery-02.webp",
-        "/images/villas/elhafz-hills-safari/gallery-03.webp",
-        "/images/villas/elhafz-hills-safari/gallery-04.webp",
-        "/images/villas/elhafz-hills-safari/gallery-05.webp",
-        "/images/villas/elhafz-hills-safari/gallery-06.webp",
-        "/images/villas/elhafz-hills-safari/gallery-07.webp",
-        "/images/villas/elhafz-hills-safari/gallery-08.webp",
-        "/images/villas/elhafz-hills-safari/gallery-09.webp",
-        "/images/villas/elhafz-hills-safari/gallery-10.webp"
+        "/images/villas/manado/gallery-01.webp",
+        "/images/villas/manado/gallery-02.webp",
+        "/images/villas/manado/gallery-03.webp",
+        "/images/villas/manado/gallery-04.webp",
+        "/images/villas/manado/gallery-05.webp",
+        "/images/villas/manado/gallery-06.webp",
+        "/images/villas/manado/gallery-07.webp",
+        "/images/villas/manado/gallery-08.webp",
+        "/images/villas/manado/gallery-09.webp",
+        "/images/villas/manado/gallery-10.webp"
       ],
-      "thumbnail": "/images/villas/elhafz-hills-safari/gallery-08.webp",
+      "thumbnail": "/images/villas/manado/gallery-08.webp",
       "cover_image": {
         "id": 36,
         "title": "Thumbnail",
-        "image_url": "/images/villas/elhafz-hills-safari/gallery-08.webp",
+        "image_url": "/images/villas/manado/gallery-08.webp",
         "category": "pool"
       }
     },
@@ -1037,13 +1037,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi Hills Safari foto 1",
         "altText": "Mamang Aldi Hills Safari foto 1",
         "category": "bathroom",
-        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-01.webp",
-        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-01.webp",
+        "imageUrl": "/images/villas/manado/gallery-01.webp",
+        "thumbnailUrl": "/images/villas/manado/gallery-01.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-01.webp",
-          "medium": "/images/villas/elhafz-hills-safari/gallery-01.webp",
-          "high": "/images/villas/elhafz-hills-safari/gallery-01.webp",
-          "original": "/images/villas/elhafz-hills-safari/gallery-01.webp"
+          "thumbnail": "/images/villas/manado/gallery-01.webp",
+          "medium": "/images/villas/manado/gallery-01.webp",
+          "high": "/images/villas/manado/gallery-01.webp",
+          "original": "/images/villas/manado/gallery-01.webp"
         }
       },
       {
@@ -1051,13 +1051,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi Hills Safari foto 2",
         "altText": "Mamang Aldi Hills Safari foto 2",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-02.webp",
-        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-02.webp",
+        "imageUrl": "/images/villas/manado/gallery-02.webp",
+        "thumbnailUrl": "/images/villas/manado/gallery-02.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-02.webp",
-          "medium": "/images/villas/elhafz-hills-safari/gallery-02.webp",
-          "high": "/images/villas/elhafz-hills-safari/gallery-02.webp",
-          "original": "/images/villas/elhafz-hills-safari/gallery-02.webp"
+          "thumbnail": "/images/villas/manado/gallery-02.webp",
+          "medium": "/images/villas/manado/gallery-02.webp",
+          "high": "/images/villas/manado/gallery-02.webp",
+          "original": "/images/villas/manado/gallery-02.webp"
         }
       },
       {
@@ -1065,13 +1065,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi Hills Safari foto 3",
         "altText": "Mamang Aldi Hills Safari foto 3",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-03.webp",
-        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-03.webp",
+        "imageUrl": "/images/villas/manado/gallery-03.webp",
+        "thumbnailUrl": "/images/villas/manado/gallery-03.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-03.webp",
-          "medium": "/images/villas/elhafz-hills-safari/gallery-03.webp",
-          "high": "/images/villas/elhafz-hills-safari/gallery-03.webp",
-          "original": "/images/villas/elhafz-hills-safari/gallery-03.webp"
+          "thumbnail": "/images/villas/manado/gallery-03.webp",
+          "medium": "/images/villas/manado/gallery-03.webp",
+          "high": "/images/villas/manado/gallery-03.webp",
+          "original": "/images/villas/manado/gallery-03.webp"
         }
       },
       {
@@ -1079,13 +1079,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi Hills Safari foto 4",
         "altText": "Mamang Aldi Hills Safari foto 4",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-04.webp",
-        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-04.webp",
+        "imageUrl": "/images/villas/manado/gallery-04.webp",
+        "thumbnailUrl": "/images/villas/manado/gallery-04.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-04.webp",
-          "medium": "/images/villas/elhafz-hills-safari/gallery-04.webp",
-          "high": "/images/villas/elhafz-hills-safari/gallery-04.webp",
-          "original": "/images/villas/elhafz-hills-safari/gallery-04.webp"
+          "thumbnail": "/images/villas/manado/gallery-04.webp",
+          "medium": "/images/villas/manado/gallery-04.webp",
+          "high": "/images/villas/manado/gallery-04.webp",
+          "original": "/images/villas/manado/gallery-04.webp"
         }
       },
       {
@@ -1093,13 +1093,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi Hills Safari foto 5",
         "altText": "Mamang Aldi Hills Safari foto 5",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-05.webp",
-        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-05.webp",
+        "imageUrl": "/images/villas/manado/gallery-05.webp",
+        "thumbnailUrl": "/images/villas/manado/gallery-05.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-05.webp",
-          "medium": "/images/villas/elhafz-hills-safari/gallery-05.webp",
-          "high": "/images/villas/elhafz-hills-safari/gallery-05.webp",
-          "original": "/images/villas/elhafz-hills-safari/gallery-05.webp"
+          "thumbnail": "/images/villas/manado/gallery-05.webp",
+          "medium": "/images/villas/manado/gallery-05.webp",
+          "high": "/images/villas/manado/gallery-05.webp",
+          "original": "/images/villas/manado/gallery-05.webp"
         }
       },
       {
@@ -1107,13 +1107,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi Hills Safari foto 6",
         "altText": "Mamang Aldi Hills Safari foto 6",
         "category": "pool",
-        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-06.webp",
-        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-06.webp",
+        "imageUrl": "/images/villas/manado/gallery-06.webp",
+        "thumbnailUrl": "/images/villas/manado/gallery-06.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-06.webp",
-          "medium": "/images/villas/elhafz-hills-safari/gallery-06.webp",
-          "high": "/images/villas/elhafz-hills-safari/gallery-06.webp",
-          "original": "/images/villas/elhafz-hills-safari/gallery-06.webp"
+          "thumbnail": "/images/villas/manado/gallery-06.webp",
+          "medium": "/images/villas/manado/gallery-06.webp",
+          "high": "/images/villas/manado/gallery-06.webp",
+          "original": "/images/villas/manado/gallery-06.webp"
         }
       },
       {
@@ -1121,13 +1121,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi Hills Safari foto 7",
         "altText": "Mamang Aldi Hills Safari foto 7",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-07.webp",
-        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-07.webp",
+        "imageUrl": "/images/villas/manado/gallery-07.webp",
+        "thumbnailUrl": "/images/villas/manado/gallery-07.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-07.webp",
-          "medium": "/images/villas/elhafz-hills-safari/gallery-07.webp",
-          "high": "/images/villas/elhafz-hills-safari/gallery-07.webp",
-          "original": "/images/villas/elhafz-hills-safari/gallery-07.webp"
+          "thumbnail": "/images/villas/manado/gallery-07.webp",
+          "medium": "/images/villas/manado/gallery-07.webp",
+          "high": "/images/villas/manado/gallery-07.webp",
+          "original": "/images/villas/manado/gallery-07.webp"
         }
       },
       {
@@ -1135,13 +1135,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Thumbnail",
         "altText": "Thumbnail",
         "category": "pool",
-        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-08.webp",
-        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-08.webp",
+        "imageUrl": "/images/villas/manado/gallery-08.webp",
+        "thumbnailUrl": "/images/villas/manado/gallery-08.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-08.webp",
-          "medium": "/images/villas/elhafz-hills-safari/gallery-08.webp",
-          "high": "/images/villas/elhafz-hills-safari/gallery-08.webp",
-          "original": "/images/villas/elhafz-hills-safari/gallery-08.webp"
+          "thumbnail": "/images/villas/manado/gallery-08.webp",
+          "medium": "/images/villas/manado/gallery-08.webp",
+          "high": "/images/villas/manado/gallery-08.webp",
+          "original": "/images/villas/manado/gallery-08.webp"
         }
       },
       {
@@ -1149,13 +1149,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi Hills Safari foto 9",
         "altText": "Mamang Aldi Hills Safari foto 9",
         "category": "outdoor",
-        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-09.webp",
-        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-09.webp",
+        "imageUrl": "/images/villas/manado/gallery-09.webp",
+        "thumbnailUrl": "/images/villas/manado/gallery-09.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-09.webp",
-          "medium": "/images/villas/elhafz-hills-safari/gallery-09.webp",
-          "high": "/images/villas/elhafz-hills-safari/gallery-09.webp",
-          "original": "/images/villas/elhafz-hills-safari/gallery-09.webp"
+          "thumbnail": "/images/villas/manado/gallery-09.webp",
+          "medium": "/images/villas/manado/gallery-09.webp",
+          "high": "/images/villas/manado/gallery-09.webp",
+          "original": "/images/villas/manado/gallery-09.webp"
         }
       },
       {
@@ -1163,13 +1163,13 @@ export const initialMockVillas: Villa[] = [
         "title": "Mamang Aldi Hills Safari foto 10",
         "altText": "Mamang Aldi Hills Safari foto 10",
         "category": "kitchen",
-        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-10.webp",
-        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-10.webp",
+        "imageUrl": "/images/villas/manado/gallery-10.webp",
+        "thumbnailUrl": "/images/villas/manado/gallery-10.webp",
         "sizes": {
-          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-10.webp",
-          "medium": "/images/villas/elhafz-hills-safari/gallery-10.webp",
-          "high": "/images/villas/elhafz-hills-safari/gallery-10.webp",
-          "original": "/images/villas/elhafz-hills-safari/gallery-10.webp"
+          "thumbnail": "/images/villas/manado/gallery-10.webp",
+          "medium": "/images/villas/manado/gallery-10.webp",
+          "high": "/images/villas/manado/gallery-10.webp",
+          "original": "/images/villas/manado/gallery-10.webp"
         }
       }
     ],

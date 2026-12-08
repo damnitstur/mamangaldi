@@ -42,9 +42,9 @@ import { toast } from 'sonner';
 
 const OTA_PRESETS = [
   { channel: 'airbnb', channel_name: 'Airbnb', placeholderListing: 'https://airbnb.com/rooms/12345678', placeholderIcal: 'https://www.airbnb.com/calendar/ical/12345678.ics?s=...' },
-  { channel: 'booking', channel_name: 'Booking.com', placeholderListing: 'https://booking.com/hotel/id/villa-elhafz.html', placeholderIcal: 'https://ical.booking.com/v1/export?t=...' },
-  { channel: 'agoda', channel_name: 'Agoda', placeholderListing: 'https://agoda.com/villa-elhafz', placeholderIcal: 'https://www.agoda.com/api/cron/ical/v1/export/...' },
-  { channel: 'traveloka', channel_name: 'Traveloka', placeholderListing: 'https://traveloka.com/hotel/villa-elhafz', placeholderIcal: '' },
+  { channel: 'booking', channel_name: 'Booking.com', placeholderListing: 'https://booking.com/hotel/id/mamang-aldi.html', placeholderIcal: 'https://ical.booking.com/v1/export?t=...' },
+  { channel: 'agoda', channel_name: 'Agoda', placeholderListing: 'https://agoda.com/mamang-aldi', placeholderIcal: 'https://www.agoda.com/api/cron/ical/v1/export/...' },
+  { channel: 'traveloka', channel_name: 'Traveloka', placeholderListing: 'https://traveloka.com/hotel/mamang-aldi', placeholderIcal: '' },
   { channel: 'other', channel_name: 'Platform Lain', placeholderListing: 'https://...', placeholderIcal: 'https://.../calendar.ics' },
 ];
 
@@ -182,7 +182,7 @@ export default function OtaIcsPage() {
     }
   };
 
-  const elhafzIcalUrl = otaData?.slug
+  const icalExportUrl = otaData?.slug
     ? `${window.location.origin}/api/v1/calendar/ical/${otaData.slug}.ics`
     : '';
 
@@ -259,14 +259,14 @@ export default function OtaIcsPage() {
                   <div className="flex flex-wrap lg:flex-nowrap gap-2">
                     <Input
                       readOnly
-                      value={elhafzIcalUrl}
+                      value={icalExportUrl}
                       className="font-mono text-xs bg-muted/50 border-input select-all"
                     />
                     <Button
                       size="sm"
                       onClick={() => {
-                        if (elhafzIcalUrl) {
-                          navigator.clipboard.writeText(elhafzIcalUrl);
+                        if (icalExportUrl) {
+                          navigator.clipboard.writeText(icalExportUrl);
                           setCopiedIcal(true);
                           toast.success('URL iCal berhasil disalin');
                           setTimeout(() => setCopiedIcal(false), 2000);
@@ -280,7 +280,7 @@ export default function OtaIcsPage() {
                     <Button
                       variant="ghost"
                       size="sm"
-                      onClick={() => window.open(elhafzIcalUrl, '_blank')}
+                      onClick={() => window.open(icalExportUrl, '_blank')}
                       className="gap-1.5 shrink-0"
                       title="Download/Pratinjau ICS"
                     >

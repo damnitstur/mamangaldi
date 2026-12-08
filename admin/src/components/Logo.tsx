@@ -14,7 +14,7 @@ export const logoVariants = cva(
         foreground: 'text-foreground [&_.logo-primary]:fill-foreground [&_.logo-accent]:fill-[#667544]',
         monochrome: 'text-current [&_.logo-primary]:fill-current [&_.logo-accent]:fill-current [&_.logo-accent]:opacity-75',
         muted: 'text-muted-foreground [&_.logo-primary]:fill-muted-foreground [&_.logo-accent]:fill-muted-foreground',
-        elhafz: 'text-[#132210] dark:text-[#e5ece0] [&_.logo-primary]:fill-[#132210] dark:[&_.logo-primary]:fill-[#e5ece0] [&_.logo-accent]:fill-[#667544] dark:[&_.logo-accent]:fill-[#8fa362]',
+        brand: 'text-[#132210] dark:text-[#e5ece0] [&_.logo-primary]:fill-[#132210] dark:[&_.logo-primary]:fill-[#e5ece0] [&_.logo-accent]:fill-[#667544] dark:[&_.logo-accent]:fill-[#8fa362]',
       },
     },
     defaultVariants: {

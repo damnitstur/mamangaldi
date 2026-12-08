@@ -33,7 +33,7 @@ export default function OtaApiPage() {
   // Direct API states
   const [apiPlatform, setApiPlatform] = useState('Channex Channel Manager API');
   const [apiKey, setApiKey] = useState('dev_sandbox_key_' + Math.random().toString(36).substring(7));
-  const [apiClientId, setApiClientId] = useState('ELHAFZ-OTA-CLIENT-01');
+  const [apiClientId, setApiClientId] = useState('MAMANGALDI-OTA-CLIENT-01');
   const [apiSecret, setApiSecret] = useState('sk_sandbox_secret_987654321');
   const [copiedWebhook, setCopiedWebhook] = useState(false);
   const [testingApi, setTestingApi] = useState(false);

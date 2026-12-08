@@ -15,7 +15,7 @@ import { eq } from 'drizzle-orm';
 
 /**
  * ============================================================
- * ELHAFZ — RECEIPT & VOUCHER COMBINED PDF (2 PAGES)
+ * MAMANG ALDI — RECEIPT & VOUCHER COMBINED PDF (2 PAGES)
  * Page 1: Bukti Pembelian (RECEIPT) with PAID stamp
  * Page 2: Mamang Aldi Voucher (E-Tiket) with dual logos & terms
  * ============================================================
@@ -491,7 +491,7 @@ export async function generateReceiptVoucherPdfBuffer(invoiceId: number): Promis
       });
 
     // =========================================================================
-    // PAGE 2: ELHAFZ VOUCHER / E-TIKET
+    // PAGE 2: MAMANG ALDI VOUCHER / E-TIKET
     // =========================================================================
     doc.addPage();
 

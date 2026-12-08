@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const raw = fs.readFileSync('/opt/elhafz/backend/storage/json/index.json', 'utf8');
+const raw = fs.readFileSync('/opt/mamangaldi/backend/storage/json/index.json', 'utf8');
 const indexJson = JSON.parse(raw);
 
 const mockVillas = indexJson.map((v, idx) => {
@@ -86,7 +86,7 @@ const mockVillas = indexJson.map((v, idx) => {
   };
 });
 
-fs.mkdirSync('/opt/elhafz/admin/src/mock/data', { recursive: true });
+fs.mkdirSync('/opt/mamangaldi/admin/src/mock/data', { recursive: true });
 const content = `import { Villa } from "@/api/VillaApiClient";\n\nexport const initialMockVillas: Villa[] = ${JSON.stringify(mockVillas, null, 2)};\n`;
-fs.writeFileSync('/opt/elhafz/admin/src/mock/data/mockVillas.ts', content, 'utf8');
+fs.writeFileSync('/opt/mamangaldi/admin/src/mock/data/mockVillas.ts', content, 'utf8');
 console.log('SUCCESS: Written mockVillas.ts with', mockVillas.length, 'villas');

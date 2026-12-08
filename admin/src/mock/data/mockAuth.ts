@@ -14,4 +14,4 @@ export const MOCK_ADMIN_USER: AuthUser = {
   last_seen_at: new Date().toISOString(),
 };
 
-export const MOCK_AUTH_TOKEN = "mock_jwt_token_elhafz_dev_offline";
+export const MOCK_AUTH_TOKEN = "mock_jwt_token_mamangaldi_dev_offline";

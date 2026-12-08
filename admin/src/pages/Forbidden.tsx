@@ -23,7 +23,7 @@ export function ForbiddenPage() {
 
                 <p className="text-sm text-muted-foreground">
                     {user
-                        ? `Oops.. Sepertinya kamu bukan bagian dari Elhafz`
+                        ? `Oops.. Sepertinya kamu bukan bagian dari Mamang Aldi`
                         : 'Anda tidak memiliki izin untuk mengakses halaman ini.'}
                 </p>
 

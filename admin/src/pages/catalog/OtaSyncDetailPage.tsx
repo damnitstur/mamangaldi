@@ -56,9 +56,9 @@ import { toast } from 'sonner';
 
 const OTA_PRESETS = [
   { channel: 'airbnb', channel_name: 'Airbnb', placeholderListing: 'https://airbnb.com/rooms/12345678', placeholderIcal: 'https://www.airbnb.com/calendar/ical/12345678.ics?s=...' },
-  { channel: 'booking', channel_name: 'Booking.com', placeholderListing: 'https://booking.com/hotel/id/villa-elhafz.html', placeholderIcal: 'https://ical.booking.com/v1/export?t=...' },
-  { channel: 'agoda', channel_name: 'Agoda', placeholderListing: 'https://agoda.com/villa-elhafz', placeholderIcal: 'https://www.agoda.com/api/cron/ical/v1/export/...' },
-  { channel: 'traveloka', channel_name: 'Traveloka', placeholderListing: 'https://traveloka.com/hotel/villa-elhafz', placeholderIcal: '' },
+  { channel: 'booking', channel_name: 'Booking.com', placeholderListing: 'https://booking.com/hotel/id/mamang-aldi.html', placeholderIcal: 'https://ical.booking.com/v1/export?t=...' },
+  { channel: 'agoda', channel_name: 'Agoda', placeholderListing: 'https://agoda.com/mamang-aldi', placeholderIcal: 'https://www.agoda.com/api/cron/ical/v1/export/...' },
+  { channel: 'traveloka', channel_name: 'Traveloka', placeholderListing: 'https://traveloka.com/hotel/mamang-aldi', placeholderIcal: '' },
   { channel: 'other', channel_name: 'Platform Lain', placeholderListing: 'https://...', placeholderIcal: 'https://.../calendar.ics' },
 ];
 
@@ -84,7 +84,7 @@ export default function OtaSyncDetailPage() {
   // Developer API sandbox state
   const [apiPlatform, setApiPlatform] = useState('Airbnb Direct Partner API');
   const [apiKey, setApiKey] = useState('dev_sandbox_key_' + Math.random().toString(36).substring(7));
-  const [apiClientId, setApiClientId] = useState('SANDBOX-CLIENT-ELHAFZ-01');
+  const [apiClientId, setApiClientId] = useState('SANDBOX-CLIENT-MAMANGALDI-01');
   const [apiSecret, setApiSecret] = useState('sk_sandbox_secret_987654321');
   const [apiTestResponse, setApiTestResponse] = useState<any | null>(null);
 
@@ -284,7 +284,7 @@ export default function OtaSyncDetailPage() {
   };
 
   // Export iCal URL
-  const elhafzIcalUrl = otaData?.slug
+  const icalExportUrl = otaData?.slug
     ? `${window.location.origin}/api/v1/calendar/ical/${otaData.slug}.ics`
     : '';
 
@@ -293,10 +293,10 @@ export default function OtaSyncDetailPage() {
     : '';
 
   const handleCopyIcal = () => {
-    if (!elhafzIcalUrl) return;
-    navigator.clipboard.writeText(elhafzIcalUrl);
+    if (!icalExportUrl) return;
+    navigator.clipboard.writeText(icalExportUrl);
     setCopiedIcal(true);
-    toast.success('Link iCal Elhafz disalin ke clipboard');
+    toast.success('Link iCal Mamang Aldi disalin ke clipboard');
     setTimeout(() => setCopiedIcal(false), 2000);
   };
 
@@ -309,8 +309,8 @@ export default function OtaSyncDetailPage() {
   };
 
   const handleDownloadIcs = () => {
-    if (!elhafzIcalUrl) return;
-    window.open(elhafzIcalUrl, '_blank');
+    if (!icalExportUrl) return;
+    window.open(icalExportUrl, '_blank');
   };
 
   // Channel Operations
@@ -475,14 +475,14 @@ export default function OtaSyncDetailPage() {
           </div>
         </div>
 
-        {/* ── CARD 1: EXPORT FEED ICAL ELHAFZ ─────────────────────────────── */}
+        {/* ── CARD 1: EXPORT FEED ICAL MAMANG ALDI ─────────────────────────────── */}
         <Card className="border-border shadow-xs">
           <CardHeader className="pb-3">
             <div className="flex items-center justify-between">
               <div className="space-y-1">
                 <CardTitle className="text-base font-semibold flex items-center gap-2">
                   <Calendar className="h-5 w-5 text-emerald-500" />
-                  Link Feed iCal Elhafz (Export Keluar)
+                  Link Feed iCal Mamang Aldi (Export Keluar)
                 </CardTitle>
                 <CardDescription className="text-xs">
                   Link ini berisi seluruh jadwal reservasi & blokir kalender internal Mamang Aldi dalam format standar RFC 5545 (.ics).
@@ -497,7 +497,7 @@ export default function OtaSyncDetailPage() {
             <div className="flex flex-col sm:flex-row gap-2">
               <Input
                 readOnly
-                value={elhafzIcalUrl}
+                value={icalExportUrl}
                 className="font-mono text-xs bg-muted/50 text-foreground selection:bg-primary/20"
               />
               <div className="flex gap-2 shrink-0">
@@ -531,7 +531,7 @@ export default function OtaSyncDetailPage() {
               <div className="space-y-1">
                 <span className="font-semibold text-foreground">Cara Menggunakan:</span>
                 <p className="leading-relaxed">
-                  Buka akun Airbnb / Booking.com / Agoda Anda &gt; menu <strong>Sinkronisasi Kalender (Import/Ekspor)</strong> &gt; Tempelkan URL di atas sebagai <em>Import Kalender</em>. Dengan ini, ketika ada tamu booking di Elhafz, kalender di OTA tersebut otomatis terblokir.
+                  Buka akun Airbnb / Booking.com / Agoda Anda &gt; menu <strong>Sinkronisasi Kalender (Import/Ekspor)</strong> &gt; Tempelkan URL di atas sebagai <em>Import Kalender</em>. Dengan ini, ketika ada tamu booking di Mamang Aldi, kalender di OTA tersebut otomatis terblokir.
                 </p>
               </div>
             </div>
@@ -548,7 +548,7 @@ export default function OtaSyncDetailPage() {
                   Saluran OTA via iCal & Link Listing
                 </CardTitle>
                 <CardDescription className="text-xs">
-                  Daftarkan link listing publik dan link iCal dari OTA. Elhafz akan mengamankan ketersediaan kalender dan mendeteksi potensi double-booking.
+                  Daftarkan link listing publik dan link iCal dari OTA. Mamang Aldi akan mengamankan ketersediaan kalender dan mendeteksi potensi double-booking.
                 </CardDescription>
               </div>
 
@@ -580,7 +580,7 @@ export default function OtaSyncDetailPage() {
                 </AlertTitle>
                 <AlertDescription className="text-xs mt-1 space-y-2">
                   <p>
-                    Ditemukan tanggal yang diklaim oleh lebih dari satu saluran! Elhafz mengamankan status booking pertama yang masuk:
+                    Ditemukan tanggal yang diklaim oleh lebih dari satu saluran! Mamang Aldi mengamankan status booking pertama yang masuk:
                   </p>
                   <div className="max-h-40 overflow-y-auto rounded-md bg-background/80 p-2 space-y-1">
                     {conflicts.map((c, idx) => (
@@ -711,7 +711,7 @@ export default function OtaSyncDetailPage() {
                           className="text-xs font-mono"
                         />
                         <p className="text-[11px] text-muted-foreground">
-                          Link ini akan ditampilkan di halaman detail publik website Elhafz.
+                          Link ini akan ditampilkan di halaman detail publik website Mamang Aldi.
                         </p>
                       </div>
 
@@ -818,7 +818,7 @@ export default function OtaSyncDetailPage() {
             {/* Webhook Endpoint */}
             <div className="space-y-1">
               <Label className="text-xs font-medium text-foreground">
-                Webhook Receiver URL Elhafz (Push Reservation Event)
+                Webhook Receiver URL Mamang Aldi (Push Reservation Event)
               </Label>
               <div className="flex gap-2">
                 <Input
@@ -1068,7 +1068,7 @@ export default function OtaSyncDetailPage() {
                         Otomatis Mengunci & Sinkron
                       </div>
                       <p className="text-[11px] leading-relaxed">
-                        Pilih rentang tanggal lalu Simpan. Tanggal tersebut otomatis terkunci di Elhafz & seluruh OTA (Airbnb, Booking.com, dll). Hapus acara di HP jika ingin membuka kembali.
+                        Pilih rentang tanggal lalu Simpan. Tanggal tersebut otomatis terkunci di Mamang Aldi & seluruh OTA (Airbnb, Booking.com, dll). Hapus acara di HP jika ingin membuka kembali.
                       </p>
                     </div>
                   </div>
@@ -1093,7 +1093,7 @@ export default function OtaSyncDetailPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 <div className="space-y-1">
                   <Label className="text-[11px] font-medium text-foreground">
-                    Google OAuth Redirect URI (Elhafz Callback)
+                    Google OAuth Redirect URI (Mamang Aldi Callback)
                   </Label>
                   <div className="flex gap-1.5">
                     <Input

@@ -29,9 +29,7 @@ export function LoginForm({
   const [error, setError] = useState("");
   const turnstileRef = useRef<TurnstileHandle>(null);
 
-  const siteKey =
-    import.meta.env.VITE_CLOUDFLARE_TURNSTILE_SITE_KEY ||
-    "0x4AAAAAAEweDNObcBoKwk6P";
+  const siteKey = (import.meta.env.VITE_CLOUDFLARE_TURNSTILE_SITE_KEY || "").trim();
 
   const loginMutation = useMutation({
     mutationFn: (token?: string) =>

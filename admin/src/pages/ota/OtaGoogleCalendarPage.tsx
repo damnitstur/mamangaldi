@@ -242,7 +242,7 @@ export default function OtaGoogleCalendarPage() {
                 <p className="text-muted-foreground leading-relaxed">
                   Buka aplikasi <strong>Google Calendar</strong> di HP, lalu tekan tanda <strong>+</strong> (Acara Baru). Pada kolom kalender, ganti dari kalender pribadi ke:
                   <br />
-                  <code className="text-blue-600 dark:text-blue-400 font-semibold">[Nama Villa] - Elhafz</code>.
+                  <code className="text-blue-600 dark:text-blue-400 font-semibold">[Nama Villa] - Mamang Aldi</code>.
                 </p>
               </div>
 
@@ -402,7 +402,7 @@ export default function OtaGoogleCalendarPage() {
                       <div className="flex items-center justify-between">
                         <span className="text-muted-foreground text-[11px]">Nama Kalender:</span>
                         <span className="font-semibold text-foreground text-xs text-right truncate max-w-[170px]" title={v.calendar_name}>
-                          {v.calendar_name || `${v.property_name} - Elhafz`}
+                          {v.calendar_name || `${v.property_name} - Mamang Aldi`}
                         </span>
                       </div>
                       <div className="flex items-center justify-between">

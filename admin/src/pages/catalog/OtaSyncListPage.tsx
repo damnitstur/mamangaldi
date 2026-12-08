@@ -92,7 +92,7 @@ export default function OtaSyncListPage() {
     const url = `${window.location.origin}/api/v1/calendar/ical/${slug}.ics`;
     navigator.clipboard.writeText(url);
     setCopiedSlug(slug);
-    toast.success('Link iCal Elhafz disalin ke clipboard');
+    toast.success('Link iCal Mamang Aldi disalin ke clipboard');
     setTimeout(() => setCopiedSlug(null), 2000);
   };
 
@@ -151,14 +151,14 @@ export default function OtaSyncListPage() {
               <div className="flex items-center justify-between">
                 <CardTitle className="text-sm font-semibold flex items-center gap-2">
                   <Calendar className="h-4 w-4 text-emerald-500" />
-                  1. Link iCal Elhafz (Export)
+                  1. Link iCal Mamang Aldi (Export)
                 </CardTitle>
                 <Badge variant="outline" className="text-xs">Outbound</Badge>
               </div>
             </CardHeader>
             <CardContent>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                Feed RFC 5545 .ics resmi Elhafz. Tempelkan ke Airbnb / OTA untuk memblokir tanggal secara otomatis saat ada booking internal.
+                Feed RFC 5545 .ics resmi Mamang Aldi. Tempelkan ke Airbnb / OTA untuk memblokir tanggal secara otomatis saat ada booking internal.
               </p>
             </CardContent>
           </Card>
@@ -175,7 +175,7 @@ export default function OtaSyncListPage() {
             </CardHeader>
             <CardContent>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                Tarik ketersediaan dari feed iCal Airbnb/Booking.com. Elhafz mengamankan tanggal dan mendeteksi potensi bentrok (overbooking).
+                Tarik ketersediaan dari feed iCal Airbnb/Booking.com. Mamang Aldi mengamankan tanggal dan mendeteksi potensi bentrok (overbooking).
               </p>
             </CardContent>
           </Card>
@@ -221,7 +221,7 @@ export default function OtaSyncListPage() {
               <TableRow>
                 <TableHead className="w-[280px]">Nama Villa</TableHead>
                 <TableHead>Channel Terhubung</TableHead>
-                <TableHead>Feed iCal Elhafz</TableHead>
+                <TableHead>Feed iCal Mamang Aldi</TableHead>
                 <TableHead>Link Listing OTA</TableHead>
                 <TableHead className="text-right">Aksi</TableHead>
               </TableRow>
@@ -282,7 +282,7 @@ export default function OtaSyncListPage() {
                         )}
                       </TableCell>
 
-                      {/* Elhafz iCal Link */}
+                      {/* Mamang Aldi iCal Link */}
                       <TableCell onClick={(e) => e.stopPropagation()}>
                         <div className="flex items-center gap-1.5 max-w-[240px]">
                           <span className="text-xs font-mono text-muted-foreground truncate" title={icalUrl}>

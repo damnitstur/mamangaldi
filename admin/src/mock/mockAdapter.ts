@@ -55,8 +55,8 @@ async function handleMockRequest(config: InternalAxiosRequestConfig): Promise<an
     const userRole = isEditor ? "editor" : "admin";
     const mockUser = {
       ...MOCK_ADMIN_USER,
-      name: isEditor ? "Editor Elhafz" : MOCK_ADMIN_USER.name,
-      email: isEditor ? "editor@elhafz.com" : MOCK_ADMIN_USER.email,
+      name: isEditor ? "Editor Mamang Aldi" : MOCK_ADMIN_USER.name,
+      email: isEditor ? "editor@mamangaldi.com" : MOCK_ADMIN_USER.email,
       role: userRole,
       roles: isEditor ? ["editor"] : ["admin", "super_admin", "developer"],
       permissions: isEditor ? ["Edit:Villa", "View:Villa"] : ["*"],
@@ -85,8 +85,8 @@ async function handleMockRequest(config: InternalAxiosRequestConfig): Promise<an
     const userRole = isEditor ? "editor" : "admin";
     const mockUser = {
       ...MOCK_ADMIN_USER,
-      name: isEditor ? "Editor Elhafz" : MOCK_ADMIN_USER.name,
-      email: isEditor ? "editor@elhafz.com" : MOCK_ADMIN_USER.email,
+      name: isEditor ? "Editor Mamang Aldi" : MOCK_ADMIN_USER.name,
+      email: isEditor ? "editor@mamangaldi.com" : MOCK_ADMIN_USER.email,
       role: userRole,
       roles: isEditor ? ["editor"] : ["admin", "super_admin", "developer"],
       permissions: isEditor ? ["Edit:Villa", "View:Villa"] : ["*"],
@@ -314,9 +314,9 @@ async function handleMockRequest(config: InternalAxiosRequestConfig): Promise<an
         property_name: v.nama_villa,
         property_slug: v.slug,
         connected: true,
-        email: "admin@elhafzvilla.com",
+        email: "admin@mamangaldivilla.com",
         calendar_id: `${v.slug}@group.calendar.google.com`,
-        calendar_name: `${v.nama_villa} - Elhafz`,
+        calendar_name: `${v.nama_villa} - Mamang Aldi`,
         is_active: true,
         last_synced_at: new Date(Date.now() - 5 * 60 * 1000).toISOString(),
         last_sync_error: null,
@@ -325,7 +325,7 @@ async function handleMockRequest(config: InternalAxiosRequestConfig): Promise<an
         propertyId: v.numeric_id || v.id,
         propertyName: v.nama_villa,
         calendarId: `${v.slug}@group.calendar.google.com`,
-        calendarName: `${v.nama_villa} - Elhafz`,
+        calendarName: `${v.nama_villa} - Mamang Aldi`,
         isActive: true,
         lastSyncedAt: new Date(Date.now() - 5 * 60 * 1000).toISOString(),
         lastSyncError: null,

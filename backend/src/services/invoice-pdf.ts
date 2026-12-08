@@ -7,7 +7,7 @@ import { eq } from 'drizzle-orm';
 
 /**
  * ============================================================
- * ELHAFZ — INVOICE PDF GENERATOR (A4 SINGLE PAGE)
+ * MAMANG ALDI — INVOICE PDF GENERATOR (A4 SINGLE PAGE)
  * Matches the official modern inv.pdf design exactly.
  * ============================================================
  */

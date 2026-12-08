@@ -48,7 +48,7 @@ async function main() {
 
     for (let i = 0; i < allFiles.length; i++) {
       const fullPath = allFiles[i];
-      const relativePath = path.relative('/opt/mamangaldi/nextjs/public', fullPath); // e.g. "images/villas/elhafz-1/gallery-01.webp"
+      const relativePath = path.relative('/opt/mamangaldi/nextjs/public', fullPath); // e.g. "images/villas/suka-alam/gallery-01.webp"
       const mimeType = getMimeType(fullPath);
 
       process.stdout.write(`[${i + 1}/${allFiles.length}] Uploading ${relativePath}... `);

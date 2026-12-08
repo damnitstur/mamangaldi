@@ -118,7 +118,7 @@ otaApp.get('/:idOrSlug/ota', authMiddleware, async (c) => {
     // Dapatkan host URL dari request
     const proto = c.req.header('x-forwarded-proto') || 'https';
     const host = c.req.header('host') || 'api.mamangaldi.com';
-    const elhafzIcalUrl = `${proto}://${host}/api/v1/calendar/ical/${prop.slug}.ics`;
+    const icalExportUrl = `${proto}://${host}/api/v1/calendar/ical/${prop.slug}.ics`;
 
     return c.json({
       success: true,
@@ -126,7 +126,7 @@ otaApp.get('/:idOrSlug/ota', authMiddleware, async (c) => {
         property_id: prop.id,
         property_name: prop.name,
         slug: prop.slug,
-        elhafz_ical_url: elhafzIcalUrl,
+        ical_export_url: icalExportUrl,
         airbnb_link: marketing?.airbnbLink || '',
         channels: channels.map((ch) => ({
           id: ch.id,

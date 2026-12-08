@@ -241,7 +241,7 @@ export class GoogleCalendarService {
   }
 
   /**
-   * 4. PUSH ELHAFZ ➡️ GOOGLE CALENDAR (HANYA UNTUK BLOCK & MAINTENANCE)
+   * 4. PUSH MAMANG ALDI ➡️ GOOGLE CALENDAR (HANYA UNTUK BLOCK & MAINTENANCE)
    * Mengirim jadwal maintenance dan block ke Google Calendar admin
    */
   static async pushBlockEvent(
@@ -599,7 +599,7 @@ export class GoogleCalendarService {
     return { totalImported, details };
   }
 
-  // ─── PUSH WEBHOOK (Google ➡️ Elhafz, pengganti polling) ────────────────────
+  // ─── PUSH WEBHOOK (Google ➡️ Mamang Aldi, pengganti polling) ────────────────────
   // Alur: daftarkan watch channel per kalender via events.watch → Google POST ke
   // /api/v1/google-calendar/webhook setiap ada perubahan → kita pull sekali.
   // Watch kedaluwarsa ±7 hari, diperbarui otomatis oleh ensureWatches().
@@ -817,9 +817,9 @@ export class GoogleCalendarService {
   }
 
   /**
-   * 6. PULL GOOGLE CALENDAR ➡️ ELHAFZ
+   * 6. PULL GOOGLE CALENDAR ➡️ MAMANG ALDI
    * Menarik event-event yang dibuat manual oleh admin di HP (Google Calendar)
-   * dan memblokir tanggal tersebut di Elhafz & seluruh OTA
+   * dan memblokir tanggal tersebut di Mamang Aldi & seluruh OTA
    */
   static async syncEventsFromGoogle(propertyId: number): Promise<{
     success: boolean;

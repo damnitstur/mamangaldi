@@ -17,7 +17,7 @@ export interface VillaOtaData {
   property_id: number;
   property_name: string;
   slug: string;
-  elhafz_ical_url: string;
+  ical_export_url: string;
   airbnb_link?: string;
   channels: OtaChannel[];
 }
