@@ -1,0 +1,171 @@
+{
+    "invoice": {
+        "company": {
+            "name": "Kuy Village",
+            "addressLine1": "JL. ADHIJAKSA,Leuwimalang, Kec.",
+            "addressLine2": "Cisarua, Kabupaten Bogor, Jawa Barat 16750",
+            "phone": "+6281372785202",
+            "email": "admin_cs@kuyvillapuncak.com",
+            "website": "www.kuyvillapuncak.com"
+        },
+        "unpaidInvoice": {
+            "title": "INVOICE",
+            "billedToLabel": "Billed To:",
+            "invoiceNumberLabel": "Invoice Number",
+            "invoiceDateLabel": "Invoice Date",
+            "dueDateLabel": "Due Date",
+            "amountDueLabel": "Amount Due",
+            "pageLabel": "{current} of {total}"
+        },
+        "header": {
+            "title": "Voucher Villas",
+            "invoiceNumberLabel": "No Pesanan Kuy Village",
+            "bookingCodeLabel": "Code Booking",
+            "villaNameLabel": "Villa",
+            "villaAddressLabel": "Alamat",
+            "checkInLabel": "Check-in",
+            "checkInTime": "14:00",
+            "checkOutLabel": "Check-out",
+            "checkOutTime": "12:00"
+        },
+        "pageone": {
+            "title": "Detail Pesanan",
+            "no": "No",
+            "villaName": "Nama Villa",
+            "Customer": "Tamu",
+            "Capacity": "Kapasitas",
+            "AdditionalService": "Layanan Tambahan"
+        },
+        "detailsAdditionalService": {
+            "title": "Detail Layanan Tambahan",
+            "Includes": "Termasuk",
+            "includesValue": "WIFI gratis"
+        },
+        "ReschedulePolicy": {
+            "title": "Kebijakan Reschedule",
+            "1": "Reschedule maksimal H-7 sebelum tanggal check-in",
+            "2": "Reschedule hanya bisa dilakukan 1x",
+            "3": "Penentuan waktu reschedule maksimal 1x24 jam saat putusan reschedule",
+            "4": "Maksimal tanggal reschedule 1 bulan kedepan",
+            "5": "Reschedule dihari yang sama (Minggu-Kamis = Minggu-Kamis, Jum'at = Jum'at, Sabtu = Sabtu)",
+            "6": "Harga pindah tanggal mengikuti kebijakan kami"
+        },
+        "CheckinRules": {
+            "title": "Ketentuan Check-in",
+            "1": "Saat check in WAJIB melampirkan data diri berupa KTP atau deposit sebesar Rp. 500.000 (Dikembalikan saat check out)",
+            "2": "Check in dini hari, maka terhitung sudah menginap dan dikenakan biaya menginap 2 malam.",
+            "3": "Sebelum jam checkin tiba (harap menunggu di luar area villa).",
+            "4": "Mohon pengertiannya, sebelum jam check in dilarang masuk ke area villa, untuk menghindari pembersihan villa yang tidak maksimal."
+        },
+        "footerPageOne": {
+            "help": "Butuh bantuan?",
+            "helpDescription": "informasikan Booking ID anda {code_booking} saat menghubungi kami",
+            "helpTitle": "Tidak perlu Dicetak",
+            "helpTitleDescription": "Lestarikan hutan dengan tidak mencatak! Tunjukan e-tiket saat penukaran atau dipintu masuk via Pesanan di Kuy Village App",
+            "helpCenter": "Hubungi Kami",
+            "helpCenterTitle": "Masalah Check-in?",
+            "helpCenterTitleDescription": "Bermasalah saat check-in? Customer service kami siap membantu Anda.",
+            "helpCenterContact": "Buka Pusat Bantuan",
+            "helpCenterContactLink1": "Qris",
+            "helpCenterContactLink2": "App Store",
+            "helpCenterContactLink3": "Google Play"
+        },
+        "customer": {
+            "sectionTitle": "BILLED TO:",
+            "nameLabel": "Name",
+            "phoneLabel": "Phone",
+            "emailLabel": "Email",
+            "checkinLabel": "Check-in",
+            "checkoutLabel": "Check-out"
+        },
+        "items": {
+            "descriptionColumn": "Description",
+            "checkinColumn": "Check-in",
+            "checkoutColumn": "Check-out",
+            "qtyColumn": "Qty",
+            "unitPriceColumn": "Unit Price",
+            "totalColumn": "Total",
+            "subtotalLabel": "Subtotal:",
+            "discountLabel": "Discount:",
+            "totalLabel": "Total:",
+            "villaBooking": "Villa Booking",
+            "additionalItem": "Additional Item",
+            "noItems": "No items"
+        },
+        "payment": {
+            "villaSectionTitle": "Villa Booking:",
+            "additionalServicesTitle": "Additional Services:",
+            "totalInvoice": "Total Invoice:",
+            "downPayment": "Down Payment (DP):",
+            "lateFeeLabel": "Late Fee:",
+            "additionalPaymentLabel": "Additional Payment",
+            "totalPaid": "Total Paid:",
+            "remainingDue": "Remaining Due:",
+            "fullyPaidMessage": "✓ PAID"
+        },
+        "footer": {
+            "noRefundTitle": "No Refundable",
+            "noRefundDescription": "All payments are non-refundable",
+            "paymentInfoTitle": "Payment Information",
+            "bankTransferTitle": "Bank Transfer:",
+            "bankName": "Bank BCA - 1234567890",
+            "bankAccountName": "A/N: PT Kuy Village Indonesia",
+            "ewalletsTitle": "E-Wallets:",
+            "ewalletOptions": "GoPay / OVO / DANA",
+            "ewalletsNumber": "08xx-xxxx-xxxx",
+            "managementTitle": "Management Kuy Village",
+            "respectfullyYours": "Hormat kami,",
+            "managementSignature": "Management Kuy Village"
+        },
+        "invoicePage2": {
+            "header": [
+                {
+                    "title": "Bukti Pembelian (RECEIPT)",
+                    "invoiceNumberLabel": "Nomor",
+                    "invoiceDateLabel": "Tanggal",
+                    "iconRigt": "{vilarianLogo}"
+                }
+            ],
+            "Section1": [
+                {
+                    "title": "Detail Pembayaran",
+                    "no": "B.K NUMBER:",
+                    "paymentLabel": "PEMBAYARAN MELALUI:",
+                    "status": "DETAIL TRANSAKSI:"
+                }
+            ],
+            "Section2": [
+                {
+                    "title": "Detail Pemesanan",
+                    "name": "Nama",
+                    "email": "Email",
+                    "telp": "No. Kontak"
+                }
+            ],
+            "Section3": [
+                {
+                    "title": "Detail Villa",
+                    "alamat": "Alamat",
+                    "checkin": "Chek-in",
+                    "durasi": "Durasi"
+                }
+            ],
+            "Section4TableHorizontal": [
+                {
+                    "title": "Detail Pembelian",
+                    "col1": "No",
+                    "col2": "Deskripsi",
+                    "col3": "Jml.",
+                    "col4": "Harga satuan Rp",
+                    "col5": "Total"
+                }
+            ],
+            "Footer": [
+                {
+                    "title": "Untuk pertanyaan apa pun, Kunjungi  Kuy Village Help Center www.kuyvillapuncak.com/help",
+                    "title1": "Syarat dan ketentuan berlaku silahkan lihat www.kuyvillapuncak.com/s&k"
+                }
+            ]
+        }
+    }
+}

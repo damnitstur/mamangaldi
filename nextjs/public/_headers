@@ -1,0 +1,15 @@
+# Next.js Static Files Headers
+# This file is used by some hosting providers (like Vercel, Netlify)
+# For custom servers, configure MIME types in nginx/apache
+
+/_next/static/chunks/*.js
+  Content-Type: application/javascript; charset=utf-8
+  Cache-Control: public, max-age=31536000, immutable
+
+/_next/static/chunks/*.css
+  Content-Type: text/css; charset=utf-8
+  Cache-Control: public, max-age=31536000, immutable
+
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+

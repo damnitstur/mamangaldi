@@ -1,0 +1,41 @@
+# Version Control
+.git
+.gitignore
+.gitattributes
+
+# Dependencies (installed during build)
+node_modules
+
+# Build output (generated during build)
+.next
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation
+*.md
+LICENSE
+
+# Tests
+__tests__
+*.test.*
+*.spec.*
+coverage
+jest.config.*
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose*
+
+# Misc
+.env*.local
+.turbo
+.vercel

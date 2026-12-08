@@ -1,0 +1,64 @@
+{
+    "header": {
+        "title": "KUY VILLAGE"
+    },
+    "greeting": {
+        "hello": "Halo",
+        "defaultMessage": "Terima kasih atas reservasi Anda. Berikut adalah detail invoice untuk pemesanan Anda di Kuy Village."
+    },
+    "sections": {
+        "bookingInfo": "Detail Pemesanan",
+        "paymentBreakdown": "Rincian Pembayaran"
+    },
+    "bookingDetails": {
+        "invoiceNo": "Invoice No",
+        "villa": "Villa",
+        "checkIn": "Check-in",
+        "checkOut": "Check-out"
+    },
+    "paymentBreakdown": {
+        "totalOrder": "Total Pesanan",
+        "alreadyPaid": "Sudah Dibayar (DP)",
+        "remainingDue": "Sisa pembayaran"
+    },
+    "paymentSection": {
+        "payNow": "Bayar Sekarang",
+        "paymentButtonText": "Pilih metode pembayaran",
+        "alternativeBank": "Alternatif: Transfer Bank Manual",
+        "bankTransfer": "Bank Transfer",
+        "bankAccountName": "Atas Nama",
+        "bankAccountNumber": "No. Rekening",
+        "transferAmount": "Jumlah Transfer"
+    },
+    "paidMessage": {
+        "paid": "Paid",
+        "thankYou": "Terima kasih atas pembayaran Anda!"
+    },
+    "helpSection": {
+        "title": "Butuh Bantuan?",
+        "message": "silakan hubungi",
+        "adminWhatsapp": "admin kami via WhatsApp",
+        "or": "atau kirim email ke",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "website": "Website"
+    },
+    "footer": {
+        "copyright": "Kuy Village. Semua hak dilindungi.",
+        "sentTo": "Email ini telah dikirim ke"
+    },
+    "bankDetails": {
+        "name": "Bank BCA - 1234567890",
+        "accountName": "A/N: PT Kuy Village Indonesia",
+        "accountNumber": "1234567890"
+    },
+    "socials": {
+        "instagram": "https://www.instagram.com/kuyvillapuncak_",
+        "tiktok": "https://www.tiktok.com/@kuyvillapuncak_",
+        "website": "https://villapuncak.site"
+    },
+    "contacts": {
+        "whatsapp": "https://wa.me/6281372785202",
+        "email": "info@kuyvillapuncak.com"
+    }
+}

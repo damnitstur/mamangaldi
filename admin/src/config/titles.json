@@ -1,0 +1,1261 @@
+{
+  "pages": {
+    "dashboard": {
+      "pageTitle": "Dashboard",
+      "heading": "Selamat datang kembali, {name}!",
+      "subheading": "Berikut adalah ringkasan dasbor Anda",
+      "recentActivityTitle": "Aktivitas Terakhir",
+      "recentActivityDescription": "Pembaruan terbaru dari dasbor Anda",
+      "quickActionsTitle": "Tindakan Cepat",
+      "availableComponentsTitle": "Komponen yang Tersedia",
+      "availableComponentsDescription": "Komponen & elemen UI yang dapat Anda gunakan",
+      "stats": {
+        "totalVillas": "Total Villa",
+        "totalVillasDescription": "Listing aktif",
+        "bookings": "Pemesanan",
+        "bookingsDescription": "Bulan ini",
+        "customers": "Pelanggan",
+        "customersDescription": "Total terdaftar",
+        "revenue": "Reservasi Terkonfirmasi",
+        "revenueDescription": "Bulan ini",
+        "cards": {
+          "revenue": "Reservasi Terkonfirmasi",
+          "bookings": "Pemesanan",
+          "totalVillas": "Total Villa",
+          "totalCustomers": "Total Pelanggan",
+          "total": "Total"
+        }
+      },
+      "header": {
+        "breadcrumb": "Dashboard",
+        "export": "Ekspor"
+      },
+      "filters": {
+        "filterRange": "Rentang Filter",
+        "allTime": "Semua Waktu",
+        "today": "Hari Ini",
+        "thisWeek": "Minggu Ini",
+        "thisMonth": "Bulan Ini",
+        "thisYear": "Tahun Ini"
+      },
+      "charts": {
+        "revenueOverview": {
+          "title": "Ringkasan Reservasi",
+          "description": "Statistik jumlah pemesanan bulanan",
+          "week": "Minggu",
+          "month": "Bulan"
+        },
+        "bookingDistribution": {
+          "title": "Distribusi Pemesanan",
+          "description": "Berdasarkan status reservasi saat ini",
+          "approved": "Disetujui",
+          "pending": "Tertunda",
+          "cancelled": "Dibatalkan",
+          "other": "Lainnya",
+          "bookings": "Pemesanan"
+        }
+      },
+      "recentBookingsTable": {
+        "title": "Pemesanan Terbaru",
+        "description": "Reservasi terbaru yang dikonfirmasi",
+        "viewAll": "Lihat Semua",
+        "columns": {
+          "guest": "Tamu",
+          "checkIn": "Check-in",
+          "amount": "Villa",
+          "status": "Status"
+        },
+        "noData": "Tidak ada pemesanan terbaru"
+      },
+      "propertyInsights": {
+        "title": "Wawasan Properti",
+        "description": "Metrik kinerja real-time",
+        "occupancyRate": "Tingkat Okupansi",
+        "activeListings": "Daftar Aktif",
+        "avgRating": "RATA-RATA PENILAIAN"
+      },
+      "buttons": {
+        "manageVillas": "Kelola Villa",
+        "viewBookings": "Lihat Pemesanan",
+        "generateReport": "Buat Laporan",
+        "settings": "Pengaturan",
+        "villas": "VILLA",
+        "users": "PENGGUNA",
+        "customers": "PELANGGAN"
+      },
+      "sampleActivity": {
+        "booking": "Pemesanan baru dari John Doe",
+        "villaUpdate": "Villa 'Sunset Paradise' diperbarui",
+        "paymentReceived": "Pembayaran diterima - $2,500",
+        "newCustomer": "Pendaftaran pelanggan baru"
+      },
+      "components": {
+        "forms": "Formulir",
+        "dialogs": "Dialog",
+        "display": "Tampilan",
+        "feedback": "Umpan Balik",
+        "formItems": [
+          "Input",
+          "Label",
+          "Tombol",
+          "Pilih"
+        ],
+        "dialogItems": [
+          "Dialog",
+          "Sheet",
+          "Menu Dropdown"
+        ],
+        "displayItems": [
+          "Kartu",
+          "Badge",
+          "Tabel",
+          "Tab"
+        ],
+        "feedbackItems": [
+          "Toast",
+          "Tooltip"
+        ]
+      }
+    },
+    "villas": {
+      "pageTitle": "Katalog",
+      "heading": "Katalog",
+      "subheading": "Kelola listing katalog Anda",
+      "addButton": "Tambah Katalog",
+      "searchPlaceholder": "Cari katalog berdasarkan nama...",
+      "table": {
+        "title": "Daftar Katalog",
+        "noKatalogs": "Tidak ada katalog yang ditemukan",
+        "headers": {
+          "name": "Nama",
+          "capacity": "Kapasitas",
+          "bedrooms": "Kamar Tidur",
+          "bathrooms": "Kamar Mandi",
+          "priceWeekday": "Harga (weekday)",
+          "status": "Status",
+          "rating": "Rating",
+          "actions": "Tindakan"
+        }
+      },
+      "form": {
+        "titleCreate": "Tambah Katalog Baru",
+        "descriptionCreate": "Buat listing katalog baru",
+        "titleEdit": "Edit Katalog",
+        "descriptionEdit": "Perbarui informasi katalog",
+        "buttonCreate": "Buat Katalog",
+        "buttonUpdate": "Perbarui Katalog",
+        "sections": {
+          "basic": "Informasi Dasar",
+          "unit": "Informasi Unit",
+          "pricing": "Tingkat Harga",
+          "location": "Lokasi & Akses",
+          "facilities": "Fasilitas",
+          "airbnb": "Informasi Airbnb",
+          "additional": "Informasi Tambahan",
+          "poolDetails": "Detail Private Pool",
+          "proscons": "Kelebihan & Kekurangan",
+          "advantages": "Kelebihan Villa",
+          "disadvantages": "Kekurangan Villa"
+        },
+        "fields": {
+          "name": "Nama Katalog",
+          "description": "Deskripsi",
+          "capacity": "Kapasitas",
+          "bedrooms": "Kamar Tidur",
+          "bathrooms": "Kamar Mandi",
+          "area": "Luas Total (m²)",
+          "buildings": "Jumlah Bangunan",
+          "floors": "Jumlah Lantai",
+          "priceWeekday": "Minggu-Kamis",
+          "priceFriday": "Jumat",
+          "priceSaturday": "Sabtu",
+          "location": "Informasi Lokasi",
+          "mapsUrl": "URL Maps",
+          "gmaps": "Google Maps Embed",
+          "latitude": "Latitude",
+          "longitude": "Longitude",
+          "distance": "Jarak dari Jalan Utama",
+          "parking": "Parkir",
+          "view": "Pemandangan",
+          "airbnbLink": "Link Airbnb",
+          "airbnbHtml": "Airbnb HTML",
+          "ical": "iCal URL",
+          "additional": "Informasi Tambahan",
+          "rating": "Rating (0-5)",
+          "status": "Status",
+          "poolLength": "Panjang Pool (meter)",
+          "poolWidth": "Lebar Pool (meter)",
+          "poolDepthShallow": "Kedalaman Dangkal (cm)",
+          "poolDepthDeep": "Kedalaman Dalam (cm)"
+        },
+        "placeholders": {
+          "name": "Masukkan nama katalog",
+          "description": "Deskripsi tentang katalog",
+          "capacity": "0",
+          "bedrooms": "0",
+          "bathrooms": "0",
+          "area": "0",
+          "buildings": "0",
+          "floors": "0",
+          "priceWeekday": "0",
+          "priceFriday": "0",
+          "priceSaturday": "0",
+          "location": "Deskripsi lokasi",
+          "mapsUrl": "https://maps.google.com/...",
+          "gmaps": "Embed code dari Google Maps",
+          "latitude": "-6.694540309084157",
+          "longitude": "106.95945865528483",
+          "distance": "Contoh: 500m dari jalan raya",
+          "parking": "Informasi parkir",
+          "view": "Tipe pemandangan",
+          "airbnbLink": "https://www.airbnb.com/...",
+          "airbnbHtml": "HTML embed dari Airbnb",
+          "ical": "https://...",
+          "additional": "Informasi tambahan tentang katalog",
+          "rating": "0",
+          "poolLength": "0",
+          "poolWidth": "0",
+          "poolDepthShallow": "0",
+          "poolDepthDeep": "0"
+        },
+        "facilities": {
+          "private_pool": "Kolam Renang Pribadi",
+          "wifi": "WiFi",
+          "kitchen_set": "Kitchen Set",
+          "karaoke": "Karaoke",
+          "water_heater": "Water Heater",
+          "alat_bbq": "Alat BBQ",
+          "biliard": "Billiard",
+          "tenis": "Tenis",
+          "gathering_space": "Gathering Space",
+          "playground": "Playground",
+          "floaties": "Floaties",
+          "smart_tv": "Smart TV"
+        },
+        "proscons": {
+          "addAdvantage": "Tambah Kelebihan",
+          "addDisadvantage": "Tambah Kekurangan",
+          "advantagePlaceholder": "Contoh: Lokasi strategis, Pemandangan indah, WiFi cepat",
+          "disadvantagePlaceholder": "Contoh: Jalan sempit, Sinyal lemah, Akses terbatas"
+        },
+        "bedConfig": {
+          "bedNumber": "Bed",
+          "bedType": "Tipe Bed",
+          "count": "Jumlah",
+          "size": "Ukuran",
+          "customLength": "Panjang (cm)",
+          "customWidth": "Lebar (cm)",
+          "addBed": "Tambah Konfigurasi Bed",
+          "singleSize": "Single (90x200cm)",
+          "doubleSize": "Double (120x200cm)",
+          "queensize": "Queen (160x200cm)",
+          "kingSize": "King (180x200cm)",
+          "customSize": "Ukuran Custom"
+        },
+        "discounts": {
+          "discount": "Diskon",
+          "startDate": "Tanggal Mulai",
+          "endDate": "Tanggal Akhir",
+          "singleDate": "Tanggal (Single)",
+          "discountType": "Tipe Diskon",
+          "discountAmount": "Jumlah Diskon",
+          "percentage": "Persentase (%)",
+          "fixedAmount": "Jumlah Tetap (Rp)",
+          "addDiscount": "Tambah Diskon",
+          "basePrice": "Harga Dasar",
+          "finalPrice": "Harga Akhir"
+        }
+      },
+      "delete": {
+        "title": "Hapus Katalog",
+        "description": "Apakah Anda yakin ingin menghapus",
+        "descriptionSuffix": "? Tindakan ini tidak dapat dibatalkan.",
+        "button": "Hapus",
+        "cancel": "Batal"
+      },
+      "errorMessages": {
+        "nameRequired": "Nama katalog diperlukan",
+        "capacityRequired": "Kapasitas, kamar tidur, dan kamar mandi diperlukan",
+        "createFailed": "Gagal membuat katalog",
+        "updateFailed": "Gagal memperbarui katalog",
+        "deleteFailed": "Gagal menghapus katalog",
+        "loadFailed": "Gagal memuat katalog"
+      },
+      "successMessages": {
+        "createSuccess": "Katalog berhasil dibuat",
+        "updateSuccess": "Katalog berhasil diperbarui",
+        "deleteSuccess": "Katalog berhasil dihapus"
+      }
+    },
+    "bookings": {
+      "pageTitle": "Pemesanan",
+      "heading": "Manajemen Pemesanan",
+      "subheading": "Pantau dan kelola semua pemesanan villa",
+      "tab": {
+        "requests": "Reservation Requests",
+        "bookings": "Reservation",
+        "requestsSubheading": "Kelola permintaan booking dari form publik",
+        "requestsEmptyState": "No pending Reservation Requests",
+        "notificationSheetTitle": "Reservation Requests",
+        "notificationSheetEmpty": "Tidak ada Reservation Request yang tertunda"
+      },
+      "filters": {
+        "searchLabel": "Cari",
+        "searchPlaceholder": "Kode booking, nama tamu...",
+        "statusLabel": "Status",
+        "statusPlaceholder": "Semua status",
+        "allStatuses": "Semua Status"
+      },
+      "table": {
+        "headers": {
+          "villa": "Villa",
+          "bookingCode": "Kode Booking",
+          "guest": "Tamu",
+          "checkin": "Check-in",
+          "checkout": "Check-out",
+          "total": "Total",
+          "dp": "DP",
+          "status": "Status",
+          "created": "Dibuat",
+          "actions": "Tindakan"
+        },
+        "emptyState": "Tidak ada pemesanan yang ditemukan",
+        "viewButton": "Lihat"
+      },
+      "pagination": {
+        "showing": "Menampilkan",
+        "to": "hingga",
+        "of": "dari",
+        "bookings": "pemesanan",
+        "previous": "Sebelumnya",
+        "next": "Berikutnya",
+        "pageOf": "Halaman",
+        "of2": "dari"
+      },
+      "actions": {
+        "edit": "Edit",
+        "delete": "Hapus",
+        "view": "Lihat",
+        "approve": "Setujui",
+        "cancel": "Batalkan",
+        "save": "Simpan Perubahan",
+        "close": "Close"
+      },
+      "detailSheet": {
+        "editTitle": "Edit Booking Details",
+        "viewTitle": "Booking Details",
+        "sections": {
+          "booking": "Informasi Booking",
+          "guest": "Informasi Tamu",
+          "dates": "Tanggal Menginap",
+          "pricing": "Rincian Harga & Pembayaran",
+          "transfer": "Detail Transfer & Bukti",
+          "proof": "Bukti Transfer",
+          "admin": "Informasi Admin",
+          "rejection": "Informasi Penolakan"
+        },
+        "bookingFields": {
+          "code": "Kode Booking",
+          "status": "Status",
+          "villa": "Nama Villa"
+        },
+        "guestFields": {
+          "name": "Nama Tamu",
+          "count": "Jumlah Tamu",
+          "email": "Email",
+          "phone": "Telepon",
+          "whatsapp": "WhatsApp"
+        },
+        "dateFields": {
+          "checkin": "Check-in",
+          "checkout": "Check-out"
+        },
+        "pricingFields": {
+          "totalPrice": "Total Harga",
+          "paymentType": "Tipe Pembayaran",
+          "dpAmount": "Uang Muka/DP",
+          "remainingPayment": "Sisa Pembayaran",
+          "dpDate": "Tanggal DP",
+          "settlementDate": "Tanggal Pelunasan"
+        },
+        "transferFields": {
+          "method": "Metode Pembayaran",
+          "status": "Status Pembayaran",
+          "statusPending": "Menunggu Konfirmasi",
+          "statusConfirmed": "Dikonfirmasi",
+          "statusRejected": "Ditolak",
+          "nominal": "Nominal Transfer",
+          "date": "Tanggal Transfer",
+          "senderName": "Nama Pengirim",
+          "senderBank": "Bank Pengirim",
+          "reference": "Referensi Transfer"
+        },
+        "adminFields": {
+          "name": "Admin Pengelola",
+          "group": "Grup Admin"
+        },
+        "rejectionFields": {
+          "reason": "Alasan Penolakan",
+          "notes": "Catatan Penolakan",
+          "amountToPay": "Jumlah yang Harus Dibayar",
+          "amountPaid": "Jumlah yang Sudah Dibayar"
+        },
+        "proofMessages": {
+          "noImage": "Tidak ada bukti transfer",
+          "clickToOpen": "Klik gambar untuk membuka ukuran penuh",
+          "uploadHint": "Gambar dapat di-klik untuk melihat versi penuh"
+        }
+      },
+      "form": {
+        "editTitle": "Edit Pemesanan",
+        "detailsTitle": "Detail Pemesanan",
+        "sections": {
+          "bookingInfo": "Informasi Booking & Tamu",
+          "contactInfo": "Informasi Kontak",
+          "stayDates": "Tanggal Menginap",
+          "pricingPayment": "Rincian Harga & Pembayaran",
+          "paymentDates": "Tanggal Pembayaran",
+          "adminInfo": "Informasi Admin",
+          "statusNotes": "Status & Catatan"
+        },
+        "fields": {
+          "bookingCode": "Kode Booking",
+          "villa": "Villa",
+          "guestName": "Nama Tamu",
+          "capacity": "Kapasitas",
+          "capacityUnit": "orang",
+          "phone": "Telepon",
+          "email": "Email",
+          "whatsapp": "WhatsApp",
+          "checkin": "Check-in",
+          "checkout": "Check-out",
+          "totalPrice": "Total Harga",
+          "downPayment": "Uang Muka (DP)",
+          "remainingPayment": "Sisa Pembayaran",
+          "paymentType": "Tipe Pembayaran",
+          "dpDate": "Tanggal DP",
+          "settlementDate": "Tanggal Pelunasan",
+          "adminName": "Admin Pengelola",
+          "adminId": "ID Admin",
+          "status": "Status",
+          "skipInvoice": "Skip Invoice Creation",
+          "notes": "Catatan Admin"
+        },
+        "placeholders": {
+          "phone": "+62...",
+          "email": "nama@email.com",
+          "whatsapp": "+62...",
+          "notes": "Tambahkan catatan...",
+          "selectType": "Pilih Tipe",
+          "selectStatus": "Pilih Status"
+        },
+        "statusOptions": {
+          "pending": "Pending",
+          "approved": "Approved",
+          "draft": "Draft",
+          "cancel": "Cancelled",
+          "refund": "Refund"
+        },
+        "paymentTypeOptions": {
+          "dp": "DP (Down Payment)",
+          "fullPayment": "Full Payment"
+        },
+        "actions": {
+          "saveChanges": "Simpan Perubahan",
+          "approve": "Setujui",
+          "cancelBooking": "Batalkan Pemesanan"
+        },
+        "messages": {
+          "updateSuccess": "Pemesanan berhasil diperbarui",
+          "deleteSuccess": "Pemesanan berhasil dihapus",
+          "approveSuccess": "Pemesanan berhasil disetujui",
+          "cancelSuccess": "Pemesanan berhasil dibatalkan",
+          "deleteConfirm": "Apakah Anda yakin ingin menghapus pemesanan ini?",
+          "cancelConfirm": "Apakah Anda yakin ingin membatalkan pemesanan ini?",
+          "approveRequestSuccess": "Reservation Request diterima dan dipindahkan ke Reservation",
+          "rejectRequestSuccess": "Reservation Request ditolak",
+          "approveRequestConfirm": "Apakah Anda yakin ingin menerima Reservation Request",
+          "approveRequestConfirmSuffix": "? Ini akan memindahkan ke Reservation.",
+          "rejectRequestConfirm": "Apakah Anda yakin ingin menolak Reservation Request",
+          "approveButton": "Terima",
+          "rejectButton": "Tolak",
+          "errorDelete": "Gagal menghapus pemesanan: ",
+          "errorApprove": "Gagal menyetujui pemesanan: ",
+          "errorCancel": "Gagal membatalkan pemesanan: "
+        }
+      },
+      "reservationList": {
+        "pageTitle": "Reservasi",
+        "filters": {
+          "searchPlaceholder": "Cari nama tamu...",
+          "allStatus": "Semua Status",
+          "pending": "Pending",
+          "confirmed": "Dikonfirmasi",
+          "checkedIn": "Checked In",
+          "completed": "Selesai",
+          "cancelled": "Dibatalkan"
+        },
+        "table": {
+          "code": "Kode",
+          "guest": "Tamu",
+          "property": "Properti",
+          "checkin": "Check-in",
+          "checkout": "Check-out",
+          "total": "Total",
+          "status": "Status"
+        },
+        "statusLabels": {
+          "pending": "Pending",
+          "submitted": "Pending",
+          "reviewing": "Reviewing",
+          "approved": "Dikonfirmasi",
+          "confirmed": "Dikonfirmasi",
+          "checked_in": "Checked In",
+          "checked_out": "Selesai",
+          "cancelled": "Dibatalkan",
+          "cancel": "Dibatalkan",
+          "rejected": "Ditolak",
+          "expired": "Kedaluwarsa"
+        },
+        "empty": "Tidak ada reservasi ditemukan",
+        "error": "Gagal memuat reservasi",
+        "pagination": {
+          "page": "Halaman",
+          "of": "dari"
+        }
+      },
+      "reservationRequests": {
+        "pageTitle": "Permintaan Reservasi",
+        "table": {
+          "code": "Kode",
+          "guest": "Tamu",
+          "property": "Properti",
+          "checkin": "Check-in",
+          "checkout": "Check-out",
+          "total": "Total",
+          "status": "Status",
+          "actions": "Aksi"
+        },
+        "empty": "Tidak ada permintaan pending",
+        "error": "Gagal memuat permintaan",
+        "actions": {
+          "approve": "Setujui",
+          "reject": "Tolak"
+        },
+        "approveDialog": {
+          "title": "Setujui Permintaan Reservasi",
+          "description": "Ini akan membuat reservasi terkonfirmasi untuk",
+          "at": "di",
+          "checkin": "Check-in",
+          "checkout": "Check-out",
+          "total": "Total",
+          "cancel": "Batal",
+          "confirm": "Setujui & Buat Reservasi"
+        },
+        "rejectDialog": {
+          "title": "Tolak Permintaan Reservasi",
+          "description": "Tolak permintaan dari",
+          "descriptionSuffix": ". Berikan alasan penolakan.",
+          "placeholder": "Alasan penolakan...",
+          "cancel": "Batal",
+          "confirm": "Tolak Permintaan"
+        },
+        "messages": {
+          "approveSuccess": "Permintaan disetujui — reservasi dibuat",
+          "rejectSuccess": "Permintaan ditolak",
+          "approveFailed": "Gagal menyetujui permintaan",
+          "rejectFailed": "Gagal menolak permintaan",
+          "reasonRequired": "Masukkan alasan penolakan"
+        },
+        "pagination": {
+          "page": "Halaman",
+          "of": "dari"
+        }
+      },
+      "requestWorkspace": {
+        "title": "Verifikasi Permintaan",
+        "notFound": "Permintaan Tidak Ditemukan",
+        "goBack": "Kembali",
+        "back": "Kembali",
+        "guest": {
+          "title": "Informasi Tamu",
+          "name": "Nama",
+          "email": "Email",
+          "phone": "Telepon",
+          "pax": "Jumlah Tamu",
+          "notes": "Catatan"
+        },
+        "stay": {
+          "title": "Detail Menginap",
+          "property": "Properti",
+          "checkin": "Check-in",
+          "checkout": "Check-out",
+          "nights": "malam",
+          "source": "Sumber",
+          "code": "Kode Request"
+        },
+        "pricing": {
+          "title": "Rincian Harga",
+          "total": "Total Harga",
+          "dp": "Uang Muka (DP)",
+          "remaining": "Sisa Pembayaran",
+          "paymentType": "Tipe Pembayaran",
+          "dpType": "Down Payment",
+          "fullType": "Full Payment"
+        },
+        "verification": {
+          "title": "Verifikasi Transfer",
+          "transferAmount": "Jumlah Transfer",
+          "senderName": "Nama Pengirim",
+          "senderBank": "Bank Pengirim",
+          "transferDate": "Tanggal Transfer",
+          "transferProof": "Bukti Transfer",
+          "noProof": "Tidak ada bukti transfer",
+          "status": "Status Pembayaran",
+          "method": "Metode"
+        },
+        "timeline": {
+          "title": "Timeline"
+        },
+        "approveModal": {
+          "title": "Konfirmasi Persetujuan",
+          "guest": "Tamu",
+          "property": "Properti",
+          "stay": "Menginap",
+          "to": "s/d",
+          "expectedDp": "DP yang Diharapkan",
+          "transferred": "Yang Ditransfer",
+          "impact": "Tindakan ini akan:",
+          "createReservation": "Membuat Reservasi",
+          "createInvoice": "Membuat Invoice",
+          "createObligations": "Membuat Kewajiban Pembayaran",
+          "settleDp": "Menyelesaikan DP",
+          "cancel": "Batal",
+          "confirm": "Konfirmasi Persetujuan"
+        },
+        "rejectModal": {
+          "title": "Tolak Permintaan",
+          "description": "Tolak permintaan dari",
+          "descriptionSuffix": ". Berikan alasan penolakan.",
+          "placeholder": "Alasan penolakan...",
+          "cancel": "Batal",
+          "confirm": "Tolak Permintaan"
+        },
+        "messages": {
+          "approveSuccess": "Permintaan disetujui — reservasi dibuat",
+          "rejectSuccess": "Permintaan ditolak",
+          "failed": "Gagal",
+          "reasonRequired": "Masukkan alasan penolakan",
+          "loadFailed": "Gagal memuat permintaan"
+        }
+      },
+      "workspace": {
+        "title": "Reservation Workspace",
+        "notFound": "Reservasi Tidak Ditemukan",
+        "goBack": "Kembali",
+        "back": "Kembali",
+        "overview": {
+          "title": "Ringkasan",
+          "guest": "Tamu",
+          "stay": "Penginapan",
+          "checkin": "Check-in",
+          "checkout": "Check-out",
+          "nights": "malam",
+          "code": "Kode",
+          "source": "Sumber",
+          "pax": "pax"
+        },
+        "sections": {
+          "header": "Reservation Header",
+          "paymentPlan": "Rencana Pembayaran",
+          "paymentLedger": "Catatan Pembayaran",
+          "gatewayAttempts": "Percobaan Gateway",
+          "financialSummary": "Ringkasan Keuangan",
+          "financialTimeline": "Financial Timeline",
+          "billings": "Pembayaran",
+          "paymentHistory": "Riwayat Pembayaran"
+        },
+        "fields": {
+          "guest": "Tamu",
+          "stayInfo": "Informasi Penginapan",
+          "checkin": "Check-in",
+          "checkout": "Check-out",
+          "bookingCode": "Kode Booking",
+          "source": "Sumber",
+          "pax": "pax",
+          "wa": "WA:"
+        },
+        "paymentPlan": {
+          "empty": "Tidak ada kewajiban pembayaran.",
+          "target": "Target",
+          "paid": "Terbayar",
+          "due": "Batas Pembayaran",
+          "remaining": "sisa"
+        },
+        "ledger": {
+          "empty": "Belum ada pembayaran tercatat.",
+          "date": "Tanggal",
+          "direction": "Arah",
+          "method": "Metode",
+          "ref": "Ref",
+          "amount": "Jumlah"
+        },
+        "attempts": {
+          "attempt": "Percobaan",
+          "id": "ID:"
+        },
+        "summary": {
+          "invoiceTotal": "Total Invoice",
+          "deposit": "Deposit",
+          "grandTotal": "Grand Total",
+          "totalPaid": "Total Terbayar",
+          "outstanding": "Belum Lunas",
+          "lifecycle": "Status Siklus",
+          "invoice": "Invoice",
+          "payment": "Pembayaran",
+          "actions": "Aksi"
+        },
+        "actions": {
+          "approveReservation": "Setujui Reservasi",
+          "cancelReservation": "Batalkan Reservasi",
+          "issueInvoice": "Terbitkan Invoice",
+          "voidInvoice": "Void Invoice",
+          "previewInvoice": "Lihat Invoice",
+          "sendInvoiceEmail": "Kirim Email Invoice",
+          "cancelPrompt": "Alasan pembatalan:",
+          "voidPrompt": "Alasan void invoice:"
+        },
+        "messages": {
+          "loadFailed": "Gagal memuat reservasi",
+          "approved": "Reservasi disetujui",
+          "cancelled": "Reservasi dibatalkan",
+          "issueSuccess": "Invoice diterbitkan",
+          "voidSuccess": "Invoice di-void",
+          "failed": "Gagal",
+          "unknownAction": "Aksi tidak dikenal",
+          "paymentConfirmed": "Pembayaran berhasil dikonfirmasi",
+          "invoiceSent": "Invoice berhasil dikirim"
+        },
+        "billing": {
+          "empty": "Belum ada item pembayaran.",
+          "emptyHint": "Buat item pembayaran dari tombol di atas.",
+          "paidOn": "Dibayar pada",
+          "dueDateLabel": "Batas Pembayaran",
+          "dueDateToday": "(hari ini ⚠️)",
+          "dueDateDays": "hari ⚠️",
+          "forLabel": "Untuk",
+          "paymentHistoryLabel": "Riwayat Pembayaran:",
+          "statusPaid": "✓ LUNAS",
+          "deleteTitle": "Hapus Item Pembayaran?",
+          "deleteConfirmButton": "Hapus Item",
+          "deleteErrorFallback": "Gagal menghapus item pembayaran.",
+          "actions": {
+            "delete": "Hapus",
+            "send": "Kirim Invoice",
+            "confirm": "Konfirmasi Bayar"
+          },
+          "deleteDescription": "Item pembayaran {label} ({amount}) akan dihapus permanen. Tindakan ini tidak dapat dibatalkan."
+        },
+        "email": {
+          "dialogTitle": "Kirim Konfirmasi Reservasi",
+          "dialogDescription": "Kirim email \"Booking Confirmed\" ke tamu.",
+          "toLabel": "Email Tujuan",
+          "toPlaceholder": "guest@email.com",
+          "subjectLabel": "Subject",
+          "defaultSubject": "Konfirmasi Reservasi — {booking_code}",
+          "sendButton": "Kirim",
+          "cancelButton": "Batal",
+          "sendEmailAction": "Kirim Email Konfirmasi",
+          "successMessage": "Email konfirmasi berhasil dikirim",
+          "errorFallback": "Gagal mengirim email"
+        },
+        "payment": {
+          "directionIn": "▼IN",
+          "directionOut": "↑OUT",
+          "other": "Lainnya",
+          "attempt": "Percobaan"
+        }
+      }
+    },
+    "invoices": {
+      "pageTitle": "Faktur",
+      "heading": "Manajemen Faktur",
+      "subheading": "Pantau dan kelola semua faktur pemesanan",
+      "filters": {
+        "searchLabel": "Cari",
+        "searchPlaceholder": "No. Faktur, kode pesanan, nama pelanggan...",
+        "statusLabel": "Status",
+        "statusPlaceholder": "Semua status",
+        "allStatuses": "Semua Status"
+      },
+      "table": {
+        "headers": {
+          "invoiceNo": "No. Faktur",
+          "bookingCode": "Kode Booking",
+          "customer": "Pelanggan",
+          "villa": "Villa",
+          "checkin": "Check-in",
+          "checkout": "Check-out",
+          "total": "Total",
+          "paid": "Terbayar",
+          "due": "Batas Pembayaran",
+          "status": "Status",
+          "created": "Dibuat",
+          "actions": "Tindakan"
+        },
+        "emptyState": "Tidak ada faktur yang ditemukan",
+        "viewButton": "Lihat"
+      },
+      "pagination": {
+        "showing": "Menampilkan",
+        "to": "hingga",
+        "of": "dari",
+        "invoices": "faktur",
+        "previous": "Sebelumnya",
+        "next": "Berikutnya",
+        "pageOf": "Halaman",
+        "of2": "dari"
+      },
+      "editor": {
+        "editTitle": "Edit Faktur",
+        "loadingInvoice": "Memuat faktur...",
+        "loadingError": "Kesalahan",
+        "noDataAvailable": "Tidak ada data faktur",
+        "printButton": "Cetak",
+        "saveButton": "Simpan",
+        "cancelButton": "Batal",
+        "savingIndicator": "Sedang menyimpan...",
+        "savedSuccess": "Faktur berhasil disimpan!",
+        "sections": {
+          "invoiceDetails": "Detail Faktur",
+          "customerInfo": "Informasi Pelanggan",
+          "villaInfo": "Informasi Villa",
+          "customPricing": "Harga Kustom",
+          "paymentStatus": "Status & Pembayaran",
+          "lineItems": "Item Baris",
+          "invoiceHistory": "Riwayat Faktur"
+        },
+        "invoiceDetailsFields": {
+          "invoiceNumber": "Nomor Faktur",
+          "bookingCode": "Kode Booking",
+          "invoiceDate": "Tanggal Faktur",
+          "dueDate": "Batas Pembayaran",
+          "checkinDate": "Tanggal Check-in",
+          "checkoutDate": "Tanggal Check-out"
+        },
+        "customerInfoFields": {
+          "customerName": "Nama Pelanggan",
+          "guestName": "Nama Tamu",
+          "phone": "Telepon",
+          "email": "Email"
+        },
+        "villaInfoFields": {
+          "villaName": "Nama Villa",
+          "unit": "Unit",
+          "guests": "Jumlah Tamu"
+        },
+        "customPricingFields": {
+          "defaultPrices": "Harga Default",
+          "weekday": "Weekday",
+          "friday": "Jumat",
+          "weekend": "Weekend",
+          "loadPricesButton": "Muat Harga",
+          "loadPricesHint": "Klik tombol \"Muat Harga\" di bawah untuk mendapatkan harga default",
+          "customWeekday": "Harga Custom - Weekday",
+          "customFriday": "Harga Custom - Jumat",
+          "customWeekend": "Harga Custom - Weekend",
+          "overridePricePlaceholder": "Masukkan untuk menimpa harga default",
+          "specialPriceDates": "Tanggal Harga Khusus",
+          "date": "Tanggal",
+          "price": "Harga",
+          "discount": "Diskon",
+          "addSpecialPrice": "Tambah Harga Khusus",
+          "removeSpecialPrice": "Hapus"
+        },
+        "paymentStatusFields": {
+          "status": "Status",
+          "statusDraft": "Draft",
+          "statusSent": "Terkirim",
+          "statusUnpaid": "Belum Dibayar",
+          "statusPartial": "Dibayar Sebagian",
+          "statusPaid": "Lunas",
+          "statusOverdue": "Melewati Batas",
+          "statusCancelled": "Dibatalkan",
+          "statusRefunded": "Dikembalikan",
+          "dpAmount": "Uang Muka (DP)",
+          "paidAmount": "Jumlah Terbayar",
+          "additionalPayments": "Pembayaran Tambahan",
+          "paymentAmount": "Jumlah Pembayaran",
+          "paymentDate": "Tanggal Pembayaran",
+          "paymentNote": "Catatan",
+          "addPayment": "Tambah Pembayaran",
+          "removePayment": "Hapus"
+        },
+        "lineItemsFields": {
+          "title": "Item Baris",
+          "addItem": "Tambah Item",
+          "description": "Deskripsi",
+          "quantity": "Jumlah",
+          "unitPrice": "Harga Satuan",
+          "total": "Total",
+          "noItems": "Tidak ada item baris yang ditambahkan",
+          "remove": "Hapus"
+        },
+        "invoiceHistoryFields": {
+          "title": "Riwayat Faktur",
+          "loadingHistory": "Memuat riwayat...",
+          "errorLoading": "Gagal memuat riwayat",
+          "noHistory": "Tidak ada riwayat tersedia"
+        }
+      },
+      "form": {
+        "editTitle": "Edit Faktur",
+        "detailsTitle": "Detail Faktur",
+        "sections": {
+          "invoiceInfo": "Informasi Faktur",
+          "customerInfo": "Informasi Pelanggan",
+          "stayDates": "Tanggal Menginap",
+          "pricingBreakdown": "Rincian Harga",
+          "customPricing": "Harga Kustom",
+          "paymentInfo": "Informasi Pembayaran",
+          "lineItems": "Item Baris"
+        },
+        "fields": {
+          "invoiceNo": "No. Faktur",
+          "bookingCode": "Kode Booking",
+          "invoiceDate": "Tanggal Faktur",
+          "dueDate": "Batas Pembayaran",
+          "customerName": "Nama Pelanggan",
+          "customerEmail": "Email Pelanggan",
+          "customerPhone": "Telepon Pelanggan",
+          "guestName": "Nama Tamu",
+          "villaName": "Nama Villa",
+          "unit": "Unit/Kamar",
+          "pax": "Jumlah Orang",
+          "checkin": "Check-in",
+          "checkout": "Check-out",
+          "subTotal": "Sub Total",
+          "otherFees": "Biaya Lainnya",
+          "totalPrice": "Total Harga",
+          "dpAmount": "Uang Muka (DP)",
+          "paidAmount": "Jumlah Terbayar",
+          "dueAmount": "Sisa Pembayaran",
+          "customWeekdayPrice": "Harga Custom - Weekday (Rp)",
+          "customFridayPrice": "Harga Custom - Jumat (Rp)",
+          "customWeekendPrice": "Harga Custom - Weekend (Rp)",
+          "status": "Status Faktur"
+        },
+        "placeholders": {
+          "customerName": "Nama pelanggan",
+          "customerEmail": "email@contoh.com",
+          "customerPhone": "+62...",
+          "dueDate": "Pilih tanggal"
+        },
+        "statusOptions": {
+          "unpaid": "Belum Dibayar",
+          "partial": "Dibayar Sebagian",
+          "paid": "Lunas",
+          "overdue": "Melewati Batas"
+        },
+        "actions": {
+          "regeneratePricing": "Regenerasi Harga",
+          "sendEmail": "Kirim Email",
+          "downloadPDF": "Unduh PDF",
+          "saveChanges": "Simpan Perubahan",
+          "delete": "Hapus Faktur"
+        },
+        "messages": {
+          "updateSuccess": "Faktur berhasil diperbarui",
+          "deleteSuccess": "Faktur berhasil dihapus",
+          "sendSuccess": "Faktur berhasil dikirim ke email",
+          "regenerateSuccess": "Harga berhasil diregenasi",
+          "deleteConfirm": "Apakah Anda yakin ingin menghapus faktur ini?",
+          "sendConfirm": "Kirim faktur ke email pelanggan?",
+          "errorDelete": "Gagal menghapus faktur: ",
+          "errorUpdate": "Gagal memperbarui faktur: ",
+          "errorSend": "Gagal mengirim faktur: "
+        }
+      }
+    },
+    "calendar": {
+      "pageTitle": "Kalender",
+      "heading": "Manajer Kalender",
+      "subheading": "Kelola kalender villa, harga, dan pemesanan",
+      "exportPageTitle": "Ekspor Kalender",
+      "exportHeading": "Ekspor Kalender",
+      "exportSubheading": "Download dan cetak template kalender properti",
+      "viewLabel": "Tampilan:",
+      "formatLabel": "Format:",
+      "priceFormats": {
+        "K": "Format K (100K)",
+        "standard": "Standar (100.000)",
+        "short": "Singkat (jt/rb)"
+      },
+      "downloadButton": "Unduh kalender",
+      "filtersButton": "Filter",
+      "filterTitle": "Filter & Opsi",
+      "filterDescription": "Sesuaikan tampilan dan filter kalender",
+      "searchLabel": "Cari Villa",
+      "searchPlaceholder": "Cari nama villa...",
+      "villasLabel": "Villa",
+      "selectAllButton": "Pilih Semua",
+      "clearButton": "Bersihkan",
+      "noVillasFound": "Tidak ada villa yang ditemukan",
+      "displayOptionsTitle": "Opsi Tampilan",
+      "hideGalleryLabel": "Sembunyikan Galeri",
+      "advancedFiltersTitle": "Filter Lanjutan",
+      "showDiscountedOnlyLabel": "Tampilkan Hanya Diskon",
+      "showBookedOnlyLabel": "Tampilkan Hanya Dipesan",
+      "errorLoadingData": "Kesalahan Memuat Data",
+      "loadingCalendars": "Memuat kalender...",
+      "noVillasSelected": "Tidak Ada Villa yang Dipilih",
+      "noVillasSelectedMessage": "Pilih satu atau lebih villa dari filter untuk melihat kalendernya",
+      "months": [
+        "Januari",
+        "Februari",
+        "Maret",
+        "April",
+        "Mei",
+        "Juni",
+        "Juli",
+        "Agustus",
+        "September",
+        "Oktober",
+        "November",
+        "Desember"
+      ]
+    },
+    "gallery": {
+      "pageTitle": "Manajemen Galeri",
+      "heading": "Manajemen Galeri",
+      "subheading": "Kelola gambar galeri villa",
+      "selectVilla": "Pilih Villa",
+      "importFromGoogleDrive": "Impor dari Google Drive",
+      "selectFolder": "Pilih Folder dari Google Drive",
+      "importButton": "Impor dari Drive",
+      "refreshButton": "Refresh Folder",
+      "importingButton": "Sedang Mengimpor...",
+      "loadingFolders": "Memuat folder...",
+      "loadingImages": "Memuat gambar...",
+      "galleryImages": "Gambar Galeri",
+      "deleteAllButton": "Hapus Semua",
+      "noImages": "Belum ada gambar yang diunggah",
+      "editButton": "Edit",
+      "editPhoto": "Edit Foto",
+      "saveChanges": "Simpan Perubahan",
+      "deleteSingle": "Hapus",
+      "deleteConfirm": "Hapus gambar ini?",
+      "deleteAllConfirm": "Hapus semua",
+      "titleLabel": "Judul",
+      "sortOrderLabel": "Urutan Sortir",
+      "categoryLabel": "Kategori",
+      "descriptionLabel": "Deskripsi",
+      "markFeatured": "Tandai sebagai Unggulan",
+      "markCover": "Tandai sebagai Sampul",
+      "categories": {
+        "bedroom": "Bedroom",
+        "bathroom": "Bathroom",
+        "kitchen": "Kitchen",
+        "living": "Living Area",
+        "pool": "Pool",
+        "outdoor": "Outdoor / Exterior",
+        "other": "General / Others"
+      },
+      "noFolders": "Tidak ada folder Google Drive yang ditemukan. Pastikan untuk membagikan folder dengan service account.",
+      "shareMessage": "Bagikan folder Google Drive Anda dengan:",
+      "serviceLabelPrefix": "Service Account: ",
+      "successMessages": {
+        "imported": "Berhasil mengimpor",
+        "image": "gambar dari Google Drive",
+        "updated": "Gambar berhasil diperbarui",
+        "deleted": "Gambar berhasil dihapus",
+        "deletedAll": "Berhasil menghapus semua gambar"
+      },
+      "errorMessages": {
+        "loadVillas": "Gagal memuat villa: ",
+        "loadGallery": "Gagal memuat galeri: ",
+        "import": "Gagal mengimpor gambar: ",
+        "update": "Gagal menyimpan gambar: ",
+        "delete": "Gagal menghapus gambar: ",
+        "deleteAll": "Gagal menghapus gambar: ",
+        "unauthenticated": "Unauthenticated",
+        "goLogin": "Pergi ke Login",
+        "loginRequired": "Pastikan Anda sudah login."
+      },
+      "badges": {
+        "featured": "Unggulan",
+        "cover": "Sampul"
+      }
+    },
+    "chat": {
+      "pageTitle": "Chat",
+      "heading": "Chat Dukungan Pelanggan",
+      "title": "Chat Dukungan Pelanggan",
+      "subheading": "Kelola percakapan dengan pelanggan",
+      "roomList": {
+        "heading": "Chat",
+        "searchPlaceholder": "Cari pelanggan...",
+        "filterActive": "Active",
+        "filterWaiting": "Waiting",
+        "filterClosed": "Closed",
+        "filterAll": "Semua",
+        "loading": "Memuat percakapan...",
+        "noCustomersFound": "Pelanggan tidak ditemukan",
+        "noConversations": "Belum ada percakapan",
+        "defaultChannel": "Live Chat",
+        "noMessagesYet": "Belum ada pesan"
+      },
+      "chatWindow": {
+        "noConversationSelected": "Tidak Ada Percakapan yang Dipilih",
+        "noConversationMessage": "Pilih chat dari daftar untuk mulai berbicara dengan pelanggan.",
+        "noEmailProvided": "Email tidak tersedia",
+        "claimConversation": "Klaim Percakapan",
+        "markWaiting": "Tandai Waiting",
+        "resolveChat": "Selesaikan Chat",
+        "reopenConversation": "Buka Kembali Percakapan",
+        "unassigned": "Belum ditugaskan",
+        "decryptingHistory": "Mengunduh riwayat...",
+        "noMessages": "Belum ada pesan dalam percakapan ini.",
+        "conversationResolved": "Percakapan ini telah diselesaikan.",
+        "assigned": "Ditugaskan"
+      },
+      "messageInput": {
+        "editingMessage": "Edit Pesan",
+        "replyingTo": "Membalas",
+        "editPlaceholder": "Edit pesan Anda...",
+        "replyPlaceholder": "Ketik balasan...",
+        "messagePlaceholder": "Ketik pesan..."
+      },
+      "messageBubble": {
+        "adminLabel": "Admin",
+        "customerLabel": "Pelanggan",
+        "editedLabel": "(diedit)"
+      }
+    },
+    "login": {
+      "pageTitle": "Masuk",
+      "heading": "Masuk ke akun Anda",
+      "emailLabel": "Email",
+      "passwordLabel": "Kata Sandi",
+      "loginButton": "Masuk",
+      "noAccount": "Belum punya akun?",
+      "signup": "Daftar"
+    },
+    "signup": {
+      "pageTitle": "Daftar",
+      "heading": "Buat akun baru",
+      "nameLabel": "Nama Lengkap",
+      "emailLabel": "Email",
+      "passwordLabel": "Kata Sandi",
+      "confirmPasswordLabel": "Konfirmasi Kata Sandi",
+      "whatsappLabel": "Nomor WhatsApp",
+      "signupButton": "Buat akun",
+      "haveAccount": "Sudah punya akun?",
+      "login": "Masuk"
+    },
+    "customers": {
+      "pageTitle": "Pelanggan",
+      "heading": "Daftar Pelanggan",
+      "subheading": "Kelola profil pelanggan yang terdaftar di sistem.",
+      "filters": {
+        "searchPlaceholder": "Cari berdasarkan nama, email, telepon..."
+      },
+      "table": {
+        "name": "Nama",
+        "contact": "Kontak",
+        "status": "Status",
+        "lastLogin": "Login Terakhir",
+        "actions": "Aksi",
+        "noCustomers": "Tidak ada pelanggan ditemukan."
+      },
+      "deleteConfirm": {
+        "title": "Hapus Pelanggan",
+        "description": "Apakah Anda yakin ingin menghapus pelanggan ini? Tindakan ini tidak dapat dibatalkan.",
+        "button": "Hapus"
+      },
+      "editCustomer": {
+        "title": "Edit Pelanggan",
+        "name": "Nama Lengkap",
+        "phone": "Telepon",
+        "whatsapp": "WhatsApp",
+        "activeLabel": "Akun Aktif",
+        "save": "Simpan Perubahan",
+        "cancel": "Batal"
+      }
+    }
+  },
+  "general": {
+    "loading": "Memuat...",
+    "error": "Kesalahan",
+    "success": "Berhasil",
+    "cancel": "Batal",
+    "back": "Kembali",
+    "goToDashboard": "Ke Dashboard",
+    "edit": "Edit",
+    "save": "Simpan",
+    "delete": "Hapus",
+    "confirm": "Konfirmasi",
+    "close": "Tutup",
+    "refresh": "Refresh",
+    "search": "Cari",
+    "add": "Tambah",
+    "view": "Lihat",
+    "viewCalendar": "Lihat Kalender",
+    "allStatuses": "Semua Status",
+    "noDataFound": "Tidak ada data ditemukan.",
+    "validationFailed": "Validasi gagal:",
+    "failedToSave": "Gagal menyimpan",
+    "failedToLoad": "Gagal memuat data",
+    "failedToDelete": "Gagal menghapus",
+    "failedToConnect": "Gagal menghubungi server.",
+    "pagination": {
+      "page": "Halaman",
+      "of": "dari",
+      "previous": "Sebelumnya",
+      "next": "Berikutnya",
+      "total": "Total"
+    }
+  },
+  "channelManager": {
+    "otaBookings": {
+      "pageTitle": "Channel Manager — OTA Bookings",
+      "searchPlaceholder": "Cari booking, tamu, villa...",
+      "cardTitle": "Daftar Booking",
+      "cardDescription": "Data booking dari semua channel.",
+      "totalBookings": "Total {count} booking",
+      "emptyState": "Tidak ada booking ditemukan.",
+      "errorLoading": "Gagal memuat data booking.",
+      "headers": {
+        "code": "Kode",
+        "guest": "Tamu",
+        "villa": "Villa",
+        "checkin": "Check-in",
+        "checkout": "Check-out",
+        "status": "Status",
+        "total": "Total"
+      }
+    },
+    "availability": {
+      "pageTitle": "Channel Manager — Availability",
+      "searchPlaceholder": "Cari properti...",
+      "cardTitle": "Status Ketersediaan Properti",
+      "cardDescription": "Klik properti untuk melihat kalender ketersediaan detail.",
+      "emptyState": "Tidak ada properti ditemukan.",
+      "errorLoading": "Gagal memuat data.",
+      "headers": {
+        "property": "Properti",
+        "status": "Status",
+        "priceWeekday": "Harga Weekday",
+        "priceWeekend": "Harga Weekend",
+        "activeChannels": "Channel Aktif",
+        "actions": "Aksi"
+      },
+      "channelCount": "{count} channel"
+    }
+  },
+  "forbidden": {
+    "title": "Akses Ditolak",
+    "message": "Anda tidak memiliki akses ke halaman ini",
+    "description": "Anda tidak memiliki izin untuk mengakses sumber daya ini. Hubungi administrator jika Anda merasa ini adalah kesalahan."
+  }
+}

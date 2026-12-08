@@ -1,0 +1,53 @@
+{
+  "email": {
+    "subject": "Penawaran Reservasi Villa — {{villaName}}",
+    "title": "Penawaran Reservasi",
+    "greeting": "Halo {{guestName}},",
+    "intro": "Berikut detail reservasi yang telah disepakati bersama admin.",
+    "stayLabel": "Detail Menginap",
+    "nightsLabel": "{{nights}} malam",
+    "checkInLabel": "Check-in",
+    "checkOutLabel": "Check-out",
+    "guestsLabel": "Jumlah tamu",
+    "pricingLabel": "Rincian Pembayaran",
+    "totalLabel": "Total harga",
+    "initialPaymentLabel": "Pembayaran pertama",
+    "remainingLabel": "Sisa pembayaran",
+    "dpDueDateLabel": "Batas DP",
+    "settlementDueDateLabel": "Batas pelunasan",
+    "paymentMethodLabel": "Metode pembayaran",
+    "paymentModeManual": "Transfer Manual",
+    "paymentModeMidtrans": "Pembayaran Online (Midtrans)",
+    "paymentModeBoth": "Transfer Manual / Pembayaran Online",
+    "cta": "Buka Link Pembayaran",
+    "ctaFallback": "Atau klik link berikut:",
+    "footer": "Terima kasih telah memilih layanan kami."
+  },
+  "whatsapp": {
+    "template": "Halo {{guestName}},\n\nBerikut detail reservasi Villa {{villaName}}:\n\nTanggal: {{checkinDate}} - {{checkoutDate}}\nDurasi: {{nights}} malam\nTotal: Rp {{totalPrice}}\nPembayaran awal: Rp {{initialPayment}}\n{{dpLine}}{{settlementLine}}\nSilakan buka link berikut untuk melanjutkan pembayaran:\n{{offerUrl}}\n\nTerima kasih.",
+    "dpLine": "Batas pelunasan DP: {{dpDueDate}}\n",
+    "settlementLine": "Batas pelunasan: {{settlementDueDate}}\n"
+  },
+  "ui": {
+    "sendOffer": "Kirim Offer",
+    "sendViaEmail": "Kirim via Email",
+    "sendViaWhatsapp": "Kirim via WhatsApp",
+    "copyWhatsappText": "Copy Text WhatsApp",
+    "openWhatsapp": "Buka WhatsApp",
+    "copyLink": "Salin Link",
+    "communicationTitle": "Kirim Offer",
+    "channelEmail": "Email",
+    "channelWhatsapp": "WhatsApp",
+    "emailPlaceholder": "Email tamu",
+    "whatsappPlaceholder": "WhatsApp tamu (+ kode negara)",
+    "sendSuccess": "Offer berhasil dikirim",
+    "emailSent": "Email terkirim",
+    "whatsappReady": "Text WhatsApp siap",
+    "emailRequired": "Email wajib diisi untuk pengiriman email",
+    "whatsappRequired": "WhatsApp wajib diisi untuk pengiriman WhatsApp",
+    "channelRequired": "Pilih minimal satu channel pengiriman",
+    "alreadySent": "Terkirim",
+    "sentAt": "Dikirim pada {{sentAt}}",
+    "resend": "Kirim Ulang"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "brand": {
+    "name": "Kuy Village",
+    "tagline": "Villa & Resort Management"
+  },
+  "contacts": {
+    "whatsapp": "https://wa.me/6281372785202",
+    "email": "info@kuyvillapuncak.com",
+    "website": "https://kuyvillapuncak.com"
+  },
+  "social": {
+    "instagram": {
+      "url": "https://instagram.com/kuyvillapuncak_",
+      "handle": "@kuyvillapuncak_",
+      "icon": "https://emailsassets.villapuncak.store/instagram.png"
+    },
+    "tiktok": {
+      "url": "https://tiktok.com/@kuyvillapuncak_",
+      "handle": "@kuyvillapuncak_",
+      "icon": "https://emailsassets.villapuncak.store/tiktok.png"
+    },
+    "facebook": {
+      "url": "https://facebook/kuyvillapuncak_",
+      "handle": "kuyvillapuncak",
+      "icon": "https://emailsassets.villapuncak.store/tiktok.png"
+    },
+    "website": {
+      "url": "https://kuyvillapuncak.com",
+      "icon": "https://emailsassets.villapuncak.store/globe.png"
+    },
+    "logo": {
+      "url": "https://kuyvillapuncak.com",
+      "icon": "https://emailsassets.villapuncak.store/logo.png"
+    }
+  },
+  "help": {
+    "title": "Butuh Bantuan?",
+    "message": "Silakan hubungi kami melalui"
+  },
+  "footer": {
+    "copyright": "Kuy Village. Semua hak dilindungi."
+  },
+
+  "reservationConfirmation": {
+    "header": "BOOKING CONFIRMED",
+    "greeting": "Halo",
+    "defaultMessage": "Terima kasih atas reservasi Anda. Pemesanan Anda telah dikonfirmasi.",
+    "sections": {
+      "reservation": "Detail Reservasi",
+      "payment": "Ringkasan Pembayaran",
+      "schedule": "Jadwal Pembayaran",
+      "policies": "Kebijakan"
+    },
+    "fields": {
+      "bookingCode": "Kode Booking",
+      "villa": "Properti",
+      "checkin": "Check-in",
+      "checkout": "Check-out",
+      "guest": "Tamu",
+      "pax": "Jumlah Tamu",
+      "nights": "malam"
+    },
+    "payment": {
+      "totalBooking": "Total Booking",
+      "amountReceived": "Diterima",
+      "remainingBalance": "Sisa Pembayaran",
+      "finalDueDate": "Batas Pelunasan"
+    },
+    "badge": {
+      "partiallyPaid": "SEBAGIAN TERBAYAR",
+      "fullyPaid": "LUNAS"
+    },
+    "schedule": {
+      "nextPayment": "Pembayaran berikutnya diharapkan sebelum tanggal check-in.",
+      "paymentInstruction": "Silakan lakukan transfer ke rekening berikut:"
+    },
+    "policies": {
+      "cancellation": "Pembatalan harus dilakukan minimal 7 hari sebelum tanggal check-in. DP tidak dapat dikembalikan.",
+      "checkinTime": "Waktu check-in mulai pukul 14:00 WIB.",
+      "checkoutTime": "Waktu check-out maksimal pukul 12:00 WIB."
+    }
+  },
+
+  "billingInvoice": {
+    "greeting": "Berikut adalah rincian pembayaran untuk reservasi Anda. Mohon selesaikan pembayaran sebelum batas waktu yang ditentukan.",
+    "sections": {
+      "reservationDetail": "Detail Reservasi",
+      "transferInstruction": "Instruksi Transfer",
+      "help": "Butuh Bantuan?"
+    },
+    "fields": {
+      "bookingCode": "Kode Booking",
+      "billingType": "Jenis pembayaran",
+      "villa": "Villa",
+      "checkin": "Check-in",
+      "checkout": "Check-out",
+      "checkinTime": "pukul 14:00",
+      "checkoutTime": "pukul 12:00"
+    },
+    "amount": {
+      "label": "Total pembayaran",
+      "duePrefix": "Selesaikan sebelum:"
+    },
+    "bank": {
+      "title": "Transfer Bank",
+      "fieldBank": "Bank",
+      "fieldName": "Atas Nama",
+      "fieldNumber": "Nomor Rekening",
+      "fieldAmount": "Jumlah Transfer"
+    },
+    "cta": {
+      "payNow": "Bayar Sekarang →"
+    },
+    "contact": {
+      "quickResponse": "Untuk tanggapan cepat",
+      "quickResponseAction": "Chat WhatsApp",
+      "urgent": "Untuk hal mendesak"
+    },
+    "footer": {
+      "note": "Email ini dikirim karena Anda memiliki reservasi aktif di Kuy Village."
+    }
+  },
+  "bankDetails": {
+    "name": "Bank BCA",
+    "accountName": "PT Kuy Village Indonesia",
+    "accountNumber": "1234567890"
+  }
+}

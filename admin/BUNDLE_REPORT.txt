@@ -1,0 +1,26 @@
+# Bundle Optimization Report
+Generated: $(date)
+
+## Summary
+- Main bundle size: ${MAIN_SIZE_MB}MB (target: <1.5MB)
+- PDF chunk separated: $([ -n "$PDF_CHUNK" ] && echo "YES" || echo "NO")
+- @react-pdf in main: $(grep -q "@react-pdf" "$MAIN_JS" && echo "YES (❌ BAD)" || echo "NO (✅ GOOD)")
+
+## Recommendations
+
+### If @react-pdf is still in main bundle:
+1. Check if EmailDrawer is lazy-loaded
+2. Verify useLazyPdfExport is being used
+3. Search for static imports of PDF components
+
+### If main bundle > 2MB:
+1. Analyze unused dependencies
+2. Check for duplicate code
+3. Use rollup-plugin-visualizer for detailed view
+
+### Next Steps:
+1. Install visualizer: npm install -D rollup-plugin-visualizer
+2. Add to vite.config.ts:
+   import { visualizer } from 'rollup-plugin-visualizer';
+   plugins: [..., visualizer({ open: true })]
+3. Run build and analyze interactive chart

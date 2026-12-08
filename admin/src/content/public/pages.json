@@ -1,0 +1,93 @@
+{
+  "review": {
+    "pageTitle": "Beri Ulasan — Kuy Village",
+    "heading": "Beri Ulasan Anda",
+    "description": "Bagikan pengalaman Anda menginap bersama Kuy Village.",
+    "ratingLabel": "Rating Anda",
+    "ratingDescriptions": {
+      "1": "Sangat Buruk",
+      "2": "Buruk",
+      "3": "Cukup",
+      "4": "Bagus",
+      "5": "Luar Biasa"
+    },
+    "commentLabel": "Komentar (Opsional)",
+    "commentPlaceholder": "Apa yang paling Anda sukai atau bisa kami tingkatkan?",
+    "submitButton": "Kirim Review",
+    "ratingRequired": "Silakan pilih rating bintang.",
+    "invalidCode": {
+      "title": "Kode Booking Tidak Valid",
+      "description": "Silakan cek kembali link review Anda."
+    },
+    "success": {
+      "title": "Terima Kasih!",
+      "description": "Review Anda telah kami terima. Masukan Anda sangat berarti bagi kami.",
+      "backButton": "Kembali ke Beranda"
+    },
+    "errors": {
+      "submitFailed": "Gagal mengirim review.",
+      "networkError": "Terjadi kesalahan saat mengirim review."
+    }
+  },
+  "cancelBooking": {
+    "pageTitle": "Pembatalan Booking — Kuy Village",
+    "heading": "Permintaan Pembatalan",
+    "description": "Silakan masukkan kode booking Anda untuk memulai proses pembatalan.",
+    "steps": {
+      "lookup": {
+        "bookingCodeLabel": "Kode Booking",
+        "bookingCodePlaceholder": "...",
+        "submitButton": "Cek Booking"
+      },
+      "confirm": {
+        "guestNameLabel": "Nama Tamu:",
+        "checkinLabel": "Check-in:",
+        "reasonLabel": "Alasan Pembatalan",
+        "reasonPlaceholder": "Ceritakan mengapa Anda ingin membatalkan booking ini...",
+        "reasonMinLength": "Minimal 10 karakter.",
+        "reasonValidation": "Alasan pembatalan minimal 10 karakter.",
+        "backButton": "Kembali",
+        "submitButton": "Kirim Permintaan"
+      },
+      "success": {
+        "title": "Permintaan Terkirim!",
+        "description": "Permintaan pembatalan Anda telah kami terima dan sedang diproses oleh tim kami. Kami akan menghubungi Anda segera.",
+        "backButton": "Kembali ke Beranda"
+      }
+    },
+    "errors": {
+      "notFound": "Booking tidak ditemukan.",
+      "lookupFailed": "Terjadi kesalahan saat mencari booking.",
+      "submitFailed": "Gagal mengirim permintaan pembatalan.",
+      "submitError": "Terjadi kesalahan saat mengirim permintaan."
+    }
+  },
+  "bookingTrace": {
+    "pageTitle": "Lacak Booking — Kuy Village",
+    "heading": "Cek Status Booking",
+    "description": "Masukkan kode booking Anda untuk melihat status terbaru dan rincian reservasi.",
+    "searchPlaceholder": "XXXXXXXXXXXX",
+    "searchButton": "Lacak",
+    "resultLabels": {
+      "createdAt": "Dibuat pada",
+      "guest": "Tamu",
+      "villa": "Villa",
+      "checkin": "Check-in",
+      "checkout": "Check-out",
+      "notes": "Catatan"
+    },
+    "footer": {
+      "helpText": "Butuh bantuan? Hubungi CS kami di WhatsApp.",
+      "downloadInvoice": "Download Invoice"
+    },
+    "errors": {
+      "notFound": "Booking tidak ditemukan.",
+      "searchFailed": "Terjadi kesalahan saat mencari status booking."
+    }
+  },
+  "shared": {
+    "errorTitle": "Kesalahan",
+    "copyright": "© {year} Damnitstur Villa",
+    "backToHome": "Kembali ke Beranda"
+  }
+}

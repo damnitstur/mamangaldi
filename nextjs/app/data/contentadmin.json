@@ -1,0 +1,199 @@
+{
+    "contentAdmin": {
+        "conf": {
+            "en": "EN",
+            "id": "ID",
+            "button": {
+                "save": "Save Changes",
+                "saving": "Saving...",
+                "reset": "Reset"
+            },
+            "locale": {
+                "id": "Indonesia",
+                "en": "English"
+            },
+            "general": {
+                "placeholderLink": "Link tujuan..."
+            }
+        },
+        "hero": {
+            "title": "Hero Section",
+            "fields": {
+                "brandName": "Brand Name",
+                "tagline": "Tagline",
+                "description": "Description",
+                "villasButtonText": "Villas Button Text",
+                "villasButtonHref": "Villas Button Link",
+                "calendarButtonText": "Calendar Button Text",
+                "calendarButtonHref": "Calendar Button Link"
+            },
+            "placeholders": {
+                "id": {
+                    "brandName": "Nama brand...",
+                    "tagline": "Tagline brand...",
+                    "description": "Deskripsi brand...",
+                    "villasButtonText": "Teks tombol...",
+                    "calendarButtonText": "Teks tombol..."
+                },
+                "en": {
+                    "brandName": "Brand name...",
+                    "tagline": "Brand tagline...",
+                    "description": "Brand description...",
+                    "villasButtonText": "Button text...",
+                    "calendarButtonText": "Button text..."
+                }
+            }
+        },
+        "villa": {
+            "title": "Villa Section",
+            "fields": {
+                "headline": "Headline",
+                "showFilters": "Show Filters",
+                "useApiListing": "Use API Listing"
+            },
+            "descriptions": {
+                "id": {
+                    "showFilters": "Tampilkan filter pencarian di section villa",
+                    "useApiListing": "Gunakan API untuk menampilkan listing villa"
+                },
+                "en": {
+                    "showFilters": "Display search filters in villa section",
+                    "useApiListing": "Use API to display villa listings"
+                }
+            },
+            "placeholders": {
+                "id": {
+                    "headline": "Headline villa section..."
+                },
+                "en": {
+                    "headline": "Villa section headline..."
+                }
+            }
+        },
+        "features": {
+            "title": "Features Section",
+            "fields": {
+                "headline": "Headline",
+                "items": "Feature Items",
+                "itemTitle": "Title",
+                "itemIcon": "Icon",
+                "itemDescription": "Description"
+            },
+            "placeholders": {
+                "id": {
+                    "headline": "Headline fitur...",
+                    "itemTitle": "Judul fitur...",
+                    "itemDescription": "Deskripsi fitur..."
+                },
+                "en": {
+                    "headline": "Features section headline...",
+                    "itemTitle": "Feature title...",
+                    "itemDescription": "Feature description..."
+                }
+            }
+        },
+        "faq": {
+            "title": "FAQ Section",
+            "fields": {
+                "headline": "Headline",
+                "items": "FAQ Items",
+                "itemQuestion": "Question",
+                "itemAnswer": "Answer"
+            },
+            "placeholders": {
+                "id": {
+                    "headline": "Headline FAQ...",
+                    "itemQuestion": "Pertanyaan FAQ...",
+                    "itemAnswer": "Jawaban FAQ..."
+                },
+                "en": {
+                    "headline": "FAQ section headline...",
+                    "itemQuestion": "FAQ question...",
+                    "itemAnswer": "FAQ answer..."
+                }
+            }
+        },
+        "discount": {
+            "title": "Discount Section",
+            "fields": {
+                "headline": "Headline",
+                "description": "Description"
+            },
+            "placeholders": {
+                "id": {
+                    "headline": "Headline diskon...",
+                    "description": "Deskripsi diskon..."
+                },
+                "en": {
+                    "headline": "Discount headline...",
+                    "description": "Discount description..."
+                }
+            }
+        },
+        "availability": {
+            "title": "Availability Section",
+            "fields": {
+                "headline": "Headline",
+                "description": "Description",
+                "searchButton": "Search Button Text"
+            },
+            "placeholders": {
+                "id": {
+                    "headline": "Headline ketersediaan...",
+                    "description": "Deskripsi ketersediaan...",
+                    "searchButton": "Teks tombol..."
+                },
+                "en": {
+                    "headline": "Availability headline...",
+                    "description": "Availability description...",
+                    "searchButton": "Button text..."
+                }
+            }
+        },
+        "about": {
+            "title": "About Us Section",
+            "fields": {
+                "headline": "Headline",
+                "tagline": "Tagline",
+                "description": "Description"
+            },
+            "placeholders": {
+                "id": {
+                    "headline": "Headline tentang kami...",
+                    "tagline": "Tagline...",
+                    "description": "Deskripsi..."
+                },
+                "en": {
+                    "headline": "About us headline...",
+                    "tagline": "Tagline...",
+                    "description": "Description..."
+                }
+            }
+        },
+        "contact": {
+            "title": "Contact Section",
+            "fields": {
+                "headline": "Headline",
+                "tagline": "Tagline",
+                "description": "Description",
+                "address": "Address",
+                "email": "Email",
+                "phone": "Phone"
+            },
+            "placeholders": {
+                "id": {
+                    "headline": "Headline kontak...",
+                    "address": "Alamat...",
+                    "email": "Email...",
+                    "phone": "Nomor telepon..."
+                },
+                "en": {
+                    "headline": "Contact headline...",
+                    "address": "Address...",
+                    "email": "Email...",
+                    "phone": "Phone number..."
+                }
+            }
+        }
+    }
+}

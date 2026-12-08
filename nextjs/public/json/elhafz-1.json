@@ -1,0 +1,282 @@
+{
+  "id": "elhafz-1",
+  "name": "Villa Elhafz 1",
+  "slug": "elhafz-1",
+  "description": "Villa mewah dan luas dengan 7 kamar tidur dan 7 kamar mandi di Puncak Megamendung. Dilengkapi kolam renang pribadi, meja billiard, karaoke set, Netflix, rooftop dengan pemandangan pegunungan asri 360 derajat, living room lapang, serta area parkir luas hingga 10 mobil. Pilihan sempurna untuk reuni keluarga besar, acara kantor, retret, atau rombongan gathering yang mengutamakan kenyamanan dan privasi.",
+  "capacity": 40,
+  "bedrooms": 7,
+  "bathrooms": 7,
+  "category": "gathering",
+  "thumbnail": "/images/villas/elhafz-1/thumbnail.webp",
+  "isFeatured": true,
+  "isActive": true,
+  "rating": "4.9",
+  "amenities": {
+    "private_pool": true,
+    "karaoke": true,
+    "wifi": true,
+    "water_heater": true,
+    "kitchen_set": true,
+    "alat_bbq": true,
+    "biliard": true,
+    "tenis": false,
+    "gathering_space": true,
+    "playground": true,
+    "floaties": true,
+    "smart_tv": true,
+    "netflix": true,
+    "rooftop": true,
+    "mountain_view": true,
+    "parking_capacity": "10 Mobil"
+  },
+  "pricing": {
+    "weekday": 2500000,
+    "friday": 3000000,
+    "weekend": 4500000,
+    "currency": "IDR",
+    "discounts": []
+  },
+  "summaryPrice": 2500000,
+  "summaryOriginalPrice": 2500000,
+  "media": {
+    "gallery": [
+      "/images/villas/elhafz-1/gallery-01.webp",
+      "/images/villas/elhafz-1/gallery-02.webp",
+      "/images/villas/elhafz-1/gallery-03.webp",
+      "/images/villas/elhafz-1/gallery-04.webp",
+      "/images/villas/elhafz-1/gallery-05.webp",
+      "/images/villas/elhafz-1/gallery-06.webp",
+      "/images/villas/elhafz-1/gallery-07.webp",
+      "/images/villas/elhafz-1/gallery-08.webp"
+    ],
+    "thumbnail": "/images/villas/elhafz-1/thumbnail.webp"
+  },
+  "location": {
+    "area": "Megamendung",
+    "regency": "Cilember, Bogor",
+    "address": "Jl. Hankam, Cilember, Megamendung",
+    "city": "Bogor",
+    "maps_text": "Villa Elhafz 1 Megamendung Puncak",
+    "maps_url": "https://maps.google.com/?q=-6.6402,106.9105",
+    "gmaps": "https://maps.google.com/maps?q=-6.6402,106.9105&hl=id&z=15&output=embed",
+    "latitude": "-6.6402",
+    "longitude": "106.9105",
+    "dari_jalan_utama": "300 meter",
+    "parkir": "10 Mobil",
+    "pemandangan": "Pemandangan Gunung & Lembah",
+    "view_type": "Gunung & Kolam"
+  },
+  "pool": {
+    "length": "8.00",
+    "width": "4.00",
+    "depth_shallow": "0.90",
+    "depth_deep": "1.50",
+    "note": "Air pegunungan segar dan bersih, dilengkapi floaties & area santai tepi kolam"
+  },
+  "property": {
+    "jumlah_bangunan": 1,
+    "luas_total": 800,
+    "jumlah_lantai": 2
+  },
+  "rooms": [
+    {
+      "id": 1,
+      "name": "Kamar Utama (Master Bedroom)",
+      "floor": 1,
+      "capacity": 4,
+      "bathroom_type": "private",
+      "notes": "Kasur King Size, Smart TV, AC & View Kolam Renang",
+      "beds": [
+        { "bed_type": "king", "quantity": 1 },
+        { "bed_type": "single", "quantity": 2 }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Kamar Tidur 2",
+      "floor": 1,
+      "capacity": 4,
+      "bathroom_type": "private",
+      "notes": "Kasur Queen Size, AC & Lemari Pakaian",
+      "beds": [
+        { "bed_type": "queen", "quantity": 2 }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Kamar Tidur 3",
+      "floor": 1,
+      "capacity": 4,
+      "bathroom_type": "private",
+      "notes": "Kasur Queen Size & Bunk Bed",
+      "beds": [
+        { "bed_type": "queen", "quantity": 1 },
+        { "bed_type": "bunk", "quantity": 1 }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Kamar Tidur 4",
+      "floor": 2,
+      "capacity": 4,
+      "bathroom_type": "private",
+      "notes": "Pemandangan Gunung & Akses Balkon",
+      "beds": [
+        { "bed_type": "queen", "quantity": 2 }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Kamar Tidur 5",
+      "floor": 2,
+      "capacity": 4,
+      "bathroom_type": "private",
+      "notes": "Kasur Queen Size & 2 Single Bed",
+      "beds": [
+        { "bed_type": "queen", "quantity": 1 },
+        { "bed_type": "single", "quantity": 2 }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Kamar Tidur 6",
+      "floor": 2,
+      "capacity": 4,
+      "bathroom_type": "private",
+      "notes": "Pemandangan Taman Belakang",
+      "beds": [
+        { "bed_type": "double", "quantity": 2 }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Kamar Tidur 7 (Family Dormitory)",
+      "floor": 2,
+      "capacity": 6,
+      "bathroom_type": "private",
+      "notes": "Kamar luas untuk rombongan dengan area santai",
+      "beds": [
+        { "bed_type": "queen", "quantity": 1 },
+        { "bed_type": "bunk", "quantity": 2 }
+      ]
+    }
+  ],
+  "capacity_detail": {
+    "default_capacity": 30,
+    "recommended_guests": 35,
+    "max_guests": 40,
+    "extra_bed_capacity": 10,
+    "extra_bed_fee": 50000
+  },
+  "details": {
+    "house_rules": "Waktu tenang mulai pukul 22:00 WIB demi kenyamanan bersama. Dilarang membawa minuman beralkohol, obat-obatan terlarang, atau hewan peliharaan. Tamu diwajibkan menjaga kebersihan fasilitas dan kolam renang.",
+    "cancellation_policy": "Kebijakan pembatalan: Non-refundable saat DP telah masuk. Pengajuan reschedule diperbolehkan maksimal H-7 sebelum tanggal check-in (maksimal 1 bulan ke depan).",
+    "pets_allowed": false,
+    "smoking_allowed": false,
+    "events_allowed": true,
+    "additional_notes": "Tersedia peralatan BBQ gratis lengkap dengan gas. Silakan konfirmasi jika memerlukan penambahan extra bed sebelum hari kedatangan."
+  },
+  "operations": {
+    "checkin_time": "14:00",
+    "checkout_time": "12:00"
+  },
+  "kelebihan": [
+    "Kolam renang pribadi bersih dan terawat dengan air segar pegunungan",
+    "Fasilitas hiburan lengkap: Meja Billiard, Karaoke Set & Smart TV Netflix",
+    "Rooftop lantai atas dengan panorama 360 derajat pegunungan Puncak",
+    "Area parkir luas dapat menampung hingga 10 mobil pribadi/minibus",
+    "Kapasitas besar hingga 40 orang, sangat cocok untuk family gathering & kantor"
+  ],
+  "kekurangan": [
+    "Akses jalan masuk sedikit menanjak khas area perbukitan Megamendung",
+    "Suhu udara malam hari cukup dingin, tamu disarankan membawa pakaian hangat"
+  ],
+  "highlights": [
+    "7 Kamar & 7 Kamar Mandi Dalam",
+    "Private Pool & Billiard",
+    "Rooftop Mountain View",
+    "Parkir Luas 10 Mobil"
+  ],
+  "gallery_images": [
+    {
+      "id": "elhafz-1-img-1",
+      "url": "/images/villas/elhafz-1/gallery-01.webp",
+      "imageUrl": "/images/villas/elhafz-1/gallery-01.webp",
+      "thumbUrl": "/images/villas/elhafz-1/gallery-01.webp",
+      "fullUrl": "/images/villas/elhafz-1/gallery-01.webp",
+      "category": "pool",
+      "isFeatured": true,
+      "alt": "Villa Elhafz 1 Foto 1"
+    },
+    {
+      "id": "elhafz-1-img-2",
+      "url": "/images/villas/elhafz-1/gallery-02.webp",
+      "imageUrl": "/images/villas/elhafz-1/gallery-02.webp",
+      "thumbUrl": "/images/villas/elhafz-1/gallery-02.webp",
+      "fullUrl": "/images/villas/elhafz-1/gallery-02.webp",
+      "category": "bedroom",
+      "isFeatured": false,
+      "alt": "Villa Elhafz 1 Foto 2"
+    },
+    {
+      "id": "elhafz-1-img-3",
+      "url": "/images/villas/elhafz-1/gallery-03.webp",
+      "imageUrl": "/images/villas/elhafz-1/gallery-03.webp",
+      "thumbUrl": "/images/villas/elhafz-1/gallery-03.webp",
+      "fullUrl": "/images/villas/elhafz-1/gallery-03.webp",
+      "category": "outdoor",
+      "isFeatured": false,
+      "alt": "Villa Elhafz 1 Foto 3"
+    },
+    {
+      "id": "elhafz-1-img-4",
+      "url": "/images/villas/elhafz-1/gallery-04.webp",
+      "imageUrl": "/images/villas/elhafz-1/gallery-04.webp",
+      "thumbUrl": "/images/villas/elhafz-1/gallery-04.webp",
+      "fullUrl": "/images/villas/elhafz-1/gallery-04.webp",
+      "category": "outdoor",
+      "isFeatured": false,
+      "alt": "Villa Elhafz 1 Foto 4"
+    },
+    {
+      "id": "elhafz-1-img-5",
+      "url": "/images/villas/elhafz-1/gallery-05.webp",
+      "imageUrl": "/images/villas/elhafz-1/gallery-05.webp",
+      "thumbUrl": "/images/villas/elhafz-1/gallery-05.webp",
+      "fullUrl": "/images/villas/elhafz-1/gallery-05.webp",
+      "category": "outdoor",
+      "isFeatured": false,
+      "alt": "Villa Elhafz 1 Foto 5"
+    },
+    {
+      "id": "elhafz-1-img-6",
+      "url": "/images/villas/elhafz-1/gallery-06.webp",
+      "imageUrl": "/images/villas/elhafz-1/gallery-06.webp",
+      "thumbUrl": "/images/villas/elhafz-1/gallery-06.webp",
+      "fullUrl": "/images/villas/elhafz-1/gallery-06.webp",
+      "category": "pool",
+      "isFeatured": false,
+      "alt": "Villa Elhafz 1 Foto 6"
+    },
+    {
+      "id": "elhafz-1-img-7",
+      "url": "/images/villas/elhafz-1/gallery-07.webp",
+      "imageUrl": "/images/villas/elhafz-1/gallery-07.webp",
+      "thumbUrl": "/images/villas/elhafz-1/gallery-07.webp",
+      "fullUrl": "/images/villas/elhafz-1/gallery-07.webp",
+      "category": "outdoor",
+      "isFeatured": false,
+      "alt": "Villa Elhafz 1 Foto 7"
+    },
+    {
+      "id": "elhafz-1-img-8",
+      "url": "/images/villas/elhafz-1/gallery-08.webp",
+      "imageUrl": "/images/villas/elhafz-1/gallery-08.webp",
+      "thumbUrl": "/images/villas/elhafz-1/gallery-08.webp",
+      "fullUrl": "/images/villas/elhafz-1/gallery-08.webp",
+      "category": "outdoor",
+      "isFeatured": false,
+      "alt": "Villa Elhafz 1 Foto 8"
+    }
+  ]
+}

@@ -1,0 +1,742 @@
+[
+    {
+        "id": "elhafz-1",
+        "name": "Villa Elhafz 1",
+        "slug": "elhafz-1",
+        "description": "Villa mewah dan luas dengan 7 kamar tidur dan 7 kamar mandi di Puncak Megamendung. Dilengkapi kolam renang pribadi, meja billiard, karaoke set, Netflix, rooftop dengan pemandangan pegunungan asri 360 derajat, living room lapang, serta area parkir luas hingga 10 mobil.",
+        "capacity": 40,
+        "bedrooms": 7,
+        "bathrooms": 7,
+        "category": "gathering",
+        "thumbnail": "/images/villas/elhafz-1/thumbnail.webp",
+        "isFeatured": true,
+        "isActive": true,
+        "rating": "4.9",
+        "amenities": {
+            "private_pool": true,
+            "karaoke": true,
+            "wifi": true,
+            "water_heater": true,
+            "kitchen_set": true,
+            "alat_bbq": true,
+            "biliard": true,
+            "tenis": false,
+            "gathering_space": true,
+            "playground": true,
+            "floaties": true,
+            "smart_tv": true,
+            "netflix": true,
+            "rooftop": true,
+            "mountain_view": true,
+            "parking_capacity": "10 Mobil"
+        },
+        "pricing": {
+            "weekday": 2500000,
+            "friday": 3000000,
+            "weekend": 4500000,
+            "currency": "IDR",
+            "discounts": []
+        },
+        "summaryPrice": 2500000,
+        "summaryOriginalPrice": 2500000,
+        "media": {
+            "gallery": [
+                "/images/villas/elhafz-1/gallery-01.webp",
+                "/images/villas/elhafz-1/gallery-02.webp",
+                "/images/villas/elhafz-1/gallery-03.webp",
+                "/images/villas/elhafz-1/gallery-04.webp",
+                "/images/villas/elhafz-1/gallery-05.webp",
+                "/images/villas/elhafz-1/gallery-06.webp",
+                "/images/villas/elhafz-1/gallery-07.webp",
+                "/images/villas/elhafz-1/gallery-08.webp"
+            ],
+            "thumbnail": "/images/villas/elhafz-1/thumbnail.webp"
+        },
+        "location": {
+            "area": "Megamendung",
+            "regency": "Cilember, Bogor",
+            "maps_text": "Villa Elhafz 1 Megamendung Puncak"
+        },
+        "pool": {
+            "length": "8.00",
+            "width": "4.00",
+            "depth_shallow": "0.90",
+            "depth_deep": "1.50"
+        },
+        "gallery_images": []
+    },
+    {
+        "id": "v-001",
+        "name": "Villa Satu",
+        "slug": "villa-satu",
+        "description": "Villa keluarga premium dengan kolam renang pribadi, 3 kamar tidur luas, dan pemandangan pegunungan. Cocok untuk gathering keluarga besar.",
+        "capacity": 25,
+        "bedrooms": 3,
+        "bathrooms": 3,
+        "category": "keluarga",
+        "thumbnail": "/images/fallback.webp",
+        "isFeatured": true,
+        "isActive": true,
+        "rating": "4.6",
+        "amenities": {
+            "private_pool": true,
+            "karaoke": true,
+            "wifi": true,
+            "water_heater": true,
+            "kitchen_set": true,
+            "alat_bbq": true,
+            "biliard": true,
+            "tenis": false,
+            "gathering_space": true,
+            "playground": true,
+            "floaties": true
+        },
+        "pricing": {
+            "weekday": 1350000,
+            "friday": 1600000,
+            "weekend": 1800000,
+            "discounts": [
+                {
+                    "id": "promo-001",
+                    "name": "Early Bird",
+                    "promo_type": "early_bird",
+                    "discount_type": "percentage",
+                    "discount_value": 15,
+                    "start_date": "2026-06-01",
+                    "end_date": "2026-08-31",
+                    "min_stay_days": 2
+                }
+            ]
+        },
+        "summaryPrice": 1147500,
+        "summaryOriginalPrice": 1350000,
+        "media": {
+            "gallery": [
+                "/images/fallback.webp"
+            ],
+            "thumbnail": "/images/fallback.webp"
+        },
+        "location": {
+            "area": "Cipanas",
+            "regency": "Cianjur",
+            "maps_text": "Villa Abah, Cipanas, Cianjur"
+        },
+        "pool": {
+            "length": "7.00",
+            "width": "4.00",
+            "depth_shallow": "90",
+            "depth_deep": "140"
+        },
+        "gallery_images": []
+    },
+    {
+        "id": "v-002",
+        "name": "Villa Dua",
+        "slug": "villa-dua",
+        "description": "Villa romantis dengan suasana tenang, cocok untuk pasangan. Dilengkapi jacuzzi, pemandangan taman, dan dekorasi modern.",
+        "capacity": 8,
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "category": "romantic",
+        "thumbnail": "/images/fallback.webp",
+        "isFeatured": true,
+        "isActive": true,
+        "rating": "4.8",
+        "amenities": {
+            "private_pool": true,
+            "karaoke": false,
+            "wifi": true,
+            "water_heater": true,
+            "kitchen_set": true,
+            "alat_bbq": false,
+            "biliard": false,
+            "tenis": false,
+            "gathering_space": false,
+            "playground": false,
+            "floaties": true
+        },
+        "pricing": {
+            "weekday": 950000,
+            "friday": 1100000,
+            "weekend": 1300000,
+            "discounts": [
+                {
+                    "id": "promo-002",
+                    "name": "Long Stay Discount",
+                    "promo_type": "long_stay",
+                    "discount_type": "percentage",
+                    "discount_value": 7.56,
+                    "start_date": "2026-06-01",
+                    "end_date": "2026-09-30",
+                    "min_stay_days": 3
+                }
+            ]
+        },
+        "summaryPrice": 878140,
+        "summaryOriginalPrice": 950000,
+        "media": {
+            "gallery": [
+                "/images/fallback.webp"
+            ],
+            "thumbnail": "/images/fallback.webp"
+        },
+        "location": {
+            "area": "Cipanas",
+            "regency": "Cianjur",
+            "maps_text": "Villa Bosa, Cipanas, Cianjur"
+        },
+        "pool": {
+            "length": "5.00",
+            "width": "3.00",
+            "depth_shallow": "80",
+            "depth_deep": "120"
+        },
+        "gallery_images": []
+    },
+    {
+        "id": "v-003",
+        "name": "Villa Tiga",
+        "slug": "villa-tiga",
+        "description": "Villa besar untuk gathering dan acara kantor. Kapasitas hingga 60 orang dengan aula pertemuan dan area BBQ luas.",
+        "capacity": 60,
+        "bedrooms": 10,
+        "bathrooms": 10,
+        "category": "gathering",
+        "thumbnail": "/images/fallback.webp",
+        "isFeatured": true,
+        "isActive": true,
+        "rating": "4.4",
+        "amenities": {
+            "private_pool": true,
+            "karaoke": true,
+            "wifi": true,
+            "water_heater": true,
+            "kitchen_set": true,
+            "alat_bbq": true,
+            "biliard": true,
+            "tenis": true,
+            "gathering_space": true,
+            "playground": true,
+            "floaties": true
+        },
+        "pricing": {
+            "weekday": 5500000,
+            "friday": 6500000,
+            "weekend": 7500000,
+            "discounts": []
+        },
+        "summaryPrice": 5500000,
+        "summaryOriginalPrice": null,
+        "media": {
+            "gallery": [
+                "/images/fallback.webp"
+            ],
+            "thumbnail": "/images/fallback.webp"
+        },
+        "location": {
+            "area": "Puncak",
+            "regency": "Bogor",
+            "maps_text": "Villa Cemara, Puncak, Bogor"
+        },
+        "pool": {
+            "length": "15.00",
+            "width": "8.00",
+            "depth_shallow": "90",
+            "depth_deep": "160"
+        },
+        "gallery_images": []
+    },
+    {
+        "id": "v-004",
+        "name": "Villa Empat",
+        "slug": "villa-empat",
+        "description": "Villa budget-friendly untuk keluarga kecil. Suasana pedesaan yang tenang dengan akses mudah ke wisata lokal.",
+        "capacity": 12,
+        "bedrooms": 2,
+        "bathrooms": 1,
+        "category": "keluarga",
+        "thumbnail": "/images/fallback.webp",
+        "isFeatured": false,
+        "isActive": true,
+        "rating": "4.2",
+        "amenities": {
+            "private_pool": true,
+            "karaoke": false,
+            "wifi": true,
+            "water_heater": true,
+            "kitchen_set": true,
+            "alat_bbq": true,
+            "biliard": false,
+            "tenis": false,
+            "gathering_space": false,
+            "playground": true,
+            "floaties": true
+        },
+        "pricing": {
+            "weekday": 750000,
+            "friday": 900000,
+            "weekend": 1100000,
+            "discounts": [
+                {
+                    "id": "promo-004",
+                    "name": "Weekend Special",
+                    "promo_type": "general",
+                    "discount_type": "percentage",
+                    "discount_value": 10,
+                    "start_date": "2026-06-01",
+                    "end_date": "2026-07-31",
+                    "min_stay_days": 1
+                }
+            ]
+        },
+        "summaryPrice": 675000,
+        "summaryOriginalPrice": 750000,
+        "media": {
+            "gallery": [
+                "/images/fallback.webp"
+            ],
+            "thumbnail": "/images/fallback.webp"
+        },
+        "location": {
+            "area": "Cipanas",
+            "regency": "Cianjur",
+            "maps_text": "Villa Damai, Cipanas, Cianjur"
+        },
+        "pool": {
+            "length": "5.00",
+            "width": "3.00",
+            "depth_shallow": "70",
+            "depth_deep": "110"
+        },
+        "gallery_images": []
+    },
+    {
+        "id": "v-005",
+        "name": "Villa Lima",
+        "slug": "villa-lima",
+        "description": "Villa mewah dengan pemandangan gunung dan fasilitas premium. Cocok untuk retreat perusahaan atau acara spesial.",
+        "capacity": 40,
+        "bedrooms": 6,
+        "bathrooms": 6,
+        "category": "premium",
+        "thumbnail": "/images/fallback.webp",
+        "isFeatured": true,
+        "isActive": true,
+        "rating": "4.9",
+        "amenities": {
+            "private_pool": true,
+            "karaoke": true,
+            "wifi": true,
+            "water_heater": true,
+            "kitchen_set": true,
+            "alat_bbq": true,
+            "biliard": true,
+            "tenis": true,
+            "gathering_space": true,
+            "playground": false,
+            "floaties": true
+        },
+        "pricing": {
+            "weekday": 3500000,
+            "friday": 4200000,
+            "weekend": 5000000,
+            "discounts": [
+                {
+                    "id": "promo-005",
+                    "name": "Last Minute Deal",
+                    "promo_type": "last_minute",
+                    "discount_type": "percentage",
+                    "discount_value": 20,
+                    "start_date": "2026-06-05",
+                    "end_date": "2026-07-15",
+                    "min_stay_days": 1
+                }
+            ]
+        },
+        "summaryPrice": 2800000,
+        "summaryOriginalPrice": 3500000,
+        "media": {
+            "gallery": [
+                "/images/fallback.webp"
+            ],
+            "thumbnail": "/images/fallback.webp"
+        },
+        "location": {
+            "area": "Puncak",
+            "regency": "Bogor",
+            "maps_text": "Villa Emerald, Puncak, Bogor"
+        },
+        "pool": {
+            "length": "12.00",
+            "width": "6.00",
+            "depth_shallow": "90",
+            "depth_deep": "150"
+        },
+        "gallery_images": []
+    },
+    {
+        "id": "v-006",
+        "name": "Villa Enam",
+        "slug": "villa-enam",
+        "description": "Villa taman tropis dengan kolam renang infinity edge. Ideal untuk honeymoon dan liburan romantis.",
+        "capacity": 6,
+        "bedrooms": 1,
+        "bathrooms": 1,
+        "category": "romantic",
+        "thumbnail": "/images/fallback.webp",
+        "isFeatured": false,
+        "isActive": true,
+        "rating": "4.7",
+        "amenities": {
+            "private_pool": true,
+            "karaoke": false,
+            "wifi": true,
+            "water_heater": true,
+            "kitchen_set": true,
+            "alat_bbq": false,
+            "biliard": false,
+            "tenis": false,
+            "gathering_space": false,
+            "playground": false,
+            "floaties": true
+        },
+        "pricing": {
+            "weekday": 850000,
+            "friday": 1000000,
+            "weekend": 1200000,
+            "discounts": []
+        },
+        "summaryPrice": 850000,
+        "summaryOriginalPrice": null,
+        "media": {
+            "gallery": [
+                "/images/fallback.webp"
+            ],
+            "thumbnail": "/images/fallback.webp"
+        },
+        "location": {
+            "area": "Cipanas",
+            "regency": "Cianjur",
+            "maps_text": "Villa Flora, Cipanas, Cianjur"
+        },
+        "pool": {
+            "length": "6.00",
+            "width": "3.50",
+            "depth_shallow": "80",
+            "depth_deep": "120"
+        },
+        "gallery_images": []
+    },
+    {
+        "id": "v-007",
+        "name": "Villa Tujuh",
+        "slug": "villa-tujuh",
+        "description": "Villa terbesar kami, cocok untuk acara pernikahan atau family reunion. Taman luas, aula besar, dan parkir untuk 20 mobil.",
+        "capacity": 100,
+        "bedrooms": 15,
+        "bathrooms": 12,
+        "category": "gathering",
+        "thumbnail": "/images/fallback.webp",
+        "isFeatured": false,
+        "isActive": true,
+        "rating": "4.3",
+        "amenities": {
+            "private_pool": true,
+            "karaoke": true,
+            "wifi": true,
+            "water_heater": true,
+            "kitchen_set": true,
+            "alat_bbq": true,
+            "biliard": true,
+            "tenis": true,
+            "gathering_space": true,
+            "playground": true,
+            "floaties": true
+        },
+        "pricing": {
+            "weekday": 8000000,
+            "friday": 9500000,
+            "weekend": 12000000,
+            "discounts": [
+                {
+                    "id": "promo-007",
+                    "name": "Midweek Special",
+                    "promo_type": "general",
+                    "discount_type": "percentage",
+                    "discount_value": 12,
+                    "start_date": "2026-06-01",
+                    "end_date": "2026-08-15",
+                    "min_stay_days": 2
+                }
+            ]
+        },
+        "summaryPrice": 7040000,
+        "summaryOriginalPrice": 8000000,
+        "media": {
+            "gallery": [
+                "/images/fallback.webp"
+            ],
+            "thumbnail": "/images/fallback.webp"
+        },
+        "location": {
+            "area": "Puncak",
+            "regency": "Bogor",
+            "maps_text": "Villa Grand, Puncak, Bogor"
+        },
+        "pool": {
+            "length": "20.00",
+            "width": "10.00",
+            "depth_shallow": "100",
+            "depth_deep": "180"
+        },
+        "gallery_images": []
+    },
+    {
+        "id": "v-008",
+        "name": "Villa Delapan",
+        "slug": "villa-delapan",
+        "description": "Villa keluarga minimalis dengan desain modern. 4 kamar tidur, dapur lengkap, dan area bermain anak.",
+        "capacity": 20,
+        "bedrooms": 4,
+        "bathrooms": 3,
+        "category": "keluarga",
+        "thumbnail": "/images/fallback.webp",
+        "isFeatured": false,
+        "isActive": true,
+        "rating": "4.5",
+        "amenities": {
+            "private_pool": true,
+            "karaoke": true,
+            "wifi": true,
+            "water_heater": true,
+            "kitchen_set": true,
+            "alat_bbq": true,
+            "biliard": false,
+            "tenis": false,
+            "gathering_space": false,
+            "playground": true,
+            "floaties": true
+        },
+        "pricing": {
+            "weekday": 1800000,
+            "friday": 2100000,
+            "weekend": 2500000,
+            "discounts": []
+        },
+        "summaryPrice": 1800000,
+        "summaryOriginalPrice": null,
+        "media": {
+            "gallery": [
+                "/images/fallback.webp"
+            ],
+            "thumbnail": "/images/fallback.webp"
+        },
+        "location": {
+            "area": "Cipanas",
+            "regency": "Cianjur",
+            "maps_text": "Villa Harmoni, Cipanas, Cianjur"
+        },
+        "pool": {
+            "length": "8.00",
+            "width": "4.00",
+            "depth_shallow": "80",
+            "depth_deep": "130"
+        },
+        "gallery_images": []
+    },
+    {
+        "id": "v-009",
+        "name": "Villa Sembilan",
+        "slug": "villa-sembilan",
+        "description": "Villa terbaru kami dengan desain ultra-modern dan fasilitas premium. Segera hadir dengan harga spesial grand opening!",
+        "capacity": 30,
+        "bedrooms": 5,
+        "bathrooms": 4,
+        "category": "premium",
+        "thumbnail": "/images/fallback.webp",
+        "isFeatured": true,
+        "isActive": true,
+        "rating": null,
+        "opening_date": "2026-08-18T00:00:00",
+        "amenities": {
+            "private_pool": true,
+            "karaoke": true,
+            "wifi": true,
+            "water_heater": true,
+            "kitchen_set": true,
+            "alat_bbq": true,
+            "biliard": true,
+            "tenis": true,
+            "gathering_space": true,
+            "playground": true,
+            "floaties": true
+        },
+        "pricing": {
+            "weekday": 4000000,
+            "friday": 4800000,
+            "weekend": 5500000,
+            "discounts": [
+                {
+                    "id": "promo-009",
+                    "name": "Grand Opening Special",
+                    "promo_type": "general",
+                    "discount_type": "percentage",
+                    "discount_value": 50,
+                    "start_date": "2026-08-18",
+                    "end_date": "2026-09-30",
+                    "min_stay_days": 1
+                }
+            ]
+        },
+        "summaryPrice": 2000000,
+        "summaryOriginalPrice": 4000000,
+        "media": {
+            "gallery": [
+                "/images/fallback.webp"
+            ],
+            "thumbnail": "/images/fallback.webp"
+        },
+        "location": {
+            "area": "Puncak",
+            "regency": "Bogor",
+            "maps_text": "Villa New, Puncak, Bogor"
+        },
+        "pool": {
+            "length": "12.00",
+            "width": "6.00",
+            "depth_shallow": "90",
+            "depth_deep": "150"
+        },
+        "gallery_images": []
+    },
+    {
+        "id": "v-010",
+        "name": "Villa Sepuluh",
+        "slug": "villa-sepuluh",
+        "description": "Villa keluarga baru dengan konsep taman tropis. 4 kamar tidur, playground anak, dan kolam renang anak terpisah. Harga spesial pembukaan!",
+        "capacity": 20,
+        "bedrooms": 4,
+        "bathrooms": 3,
+        "category": "keluarga",
+        "thumbnail": "/images/fallback.webp",
+        "isFeatured": true,
+        "isActive": true,
+        "rating": null,
+        "opening_date": "2026-07-25T00:00:00",
+        "amenities": {
+            "private_pool": true,
+            "karaoke": true,
+            "wifi": true,
+            "water_heater": true,
+            "kitchen_set": true,
+            "alat_bbq": true,
+            "biliard": false,
+            "tenis": false,
+            "gathering_space": false,
+            "playground": true,
+            "floaties": true
+        },
+        "pricing": {
+            "weekday": 2200000,
+            "friday": 2600000,
+            "weekend": 3000000,
+            "discounts": [
+                {
+                    "id": "promo-010",
+                    "name": "Grand Opening",
+                    "promo_type": "general",
+                    "discount_type": "percentage",
+                    "discount_value": 50,
+                    "start_date": "2026-07-25",
+                    "end_date": "2026-08-31",
+                    "min_stay_days": 1
+                }
+            ]
+        },
+        "summaryPrice": 1100000,
+        "summaryOriginalPrice": 2200000,
+        "media": {
+            "gallery": [
+                "/images/fallback.webp"
+            ],
+            "thumbnail": "/images/fallback.webp"
+        },
+        "location": {
+            "area": "Cipanas",
+            "regency": "Cianjur",
+            "maps_text": "Villa Indah, Cipanas, Cianjur"
+        },
+        "pool": {
+            "length": "8.00",
+            "width": "5.00",
+            "depth_shallow": "60",
+            "depth_deep": "130"
+        },
+        "gallery_images": []
+    },
+    {
+        "id": "v-011",
+        "name": "Villa Sebelas",
+        "slug": "villa-sebelas",
+        "description": "Villa gathering terbaru dengan aula pertemuan indoor berkapasitas 80 orang, sound system profesional, dan area outdoor luas. Cocok untuk event besar!",
+        "capacity": 80,
+        "bedrooms": 8,
+        "bathrooms": 8,
+        "category": "gathering",
+        "thumbnail": "/images/fallback.webp",
+        "isFeatured": true,
+        "isActive": true,
+        "rating": null,
+        "opening_date": "2026-09-01T00:00:00",
+        "amenities": {
+            "private_pool": true,
+            "karaoke": true,
+            "wifi": true,
+            "water_heater": true,
+            "kitchen_set": true,
+            "alat_bbq": true,
+            "biliard": true,
+            "tenis": true,
+            "gathering_space": true,
+            "playground": true,
+            "floaties": true
+        },
+        "pricing": {
+            "weekday": 6500000,
+            "friday": 7500000,
+            "weekend": 9000000,
+            "discounts": [
+                {
+                    "id": "promo-011",
+                    "name": "Opening Promo",
+                    "promo_type": "general",
+                    "discount_type": "percentage",
+                    "discount_value": 50,
+                    "start_date": "2026-09-01",
+                    "end_date": "2026-10-31",
+                    "min_stay_days": 1
+                }
+            ]
+        },
+        "summaryPrice": 3250000,
+        "summaryOriginalPrice": 6500000,
+        "media": {
+            "gallery": [
+                "/images/fallback.webp"
+            ],
+            "thumbnail": "/images/fallback.webp"
+        },
+        "location": {
+            "area": "Puncak",
+            "regency": "Bogor",
+            "maps_text": "Villa Jade, Puncak, Bogor"
+        },
+        "pool": {
+            "length": "15.00",
+            "width": "8.00",
+            "depth_shallow": "90",
+            "depth_deep": "160"
+        },
+        "gallery_images": []
+    }
+]

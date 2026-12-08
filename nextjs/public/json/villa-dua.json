@@ -1,0 +1,64 @@
+{
+    "id": "v-002",
+    "name": "Villa Dua",
+    "slug": "villa-dua",
+    "description": "Villa romantis dengan suasana tenang, cocok untuk pasangan. Dilengkapi jacuzzi, pemandangan taman, dan dekorasi modern.",
+    "capacity": 8,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "category": "romantic",
+    "thumbnail": "/images/fallback.webp",
+    "isFeatured": true,
+    "isActive": true,
+    "rating": "4.8",
+    "amenities": {
+        "private_pool": true,
+        "karaoke": false,
+        "wifi": true,
+        "water_heater": true,
+        "kitchen_set": true,
+        "alat_bbq": false,
+        "biliard": false,
+        "tenis": false,
+        "gathering_space": false,
+        "playground": false,
+        "floaties": true
+    },
+    "pricing": {
+        "weekday": 950000,
+        "friday": 1100000,
+        "weekend": 1300000,
+        "discounts": [
+            {
+                "id": "promo-002",
+                "name": "Long Stay Discount",
+                "promo_type": "long_stay",
+                "discount_type": "percentage",
+                "discount_value": 7.56,
+                "start_date": "2026-06-01",
+                "end_date": "2026-09-30",
+                "min_stay_days": 3
+            }
+        ]
+    },
+    "summaryPrice": 878140,
+    "summaryOriginalPrice": 950000,
+    "media": {
+        "gallery": [
+            "/images/fallback.webp"
+        ],
+        "thumbnail": "/images/fallback.webp"
+    },
+    "location": {
+        "area": "Cipanas",
+        "regency": "Cianjur",
+        "maps_text": "Villa Bosa, Cipanas, Cianjur"
+    },
+    "pool": {
+        "length": "5.00",
+        "width": "3.00",
+        "depth_shallow": "80",
+        "depth_deep": "120"
+    },
+    "gallery_images": []
+}

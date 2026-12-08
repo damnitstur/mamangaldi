@@ -1,0 +1,160 @@
+/* ============================================
+   CUSTOMIZE ALGOLIA BRANDING (PoweredBy)
+   ============================================ */
+/* Style the "Powered by Algolia" branding */
+.ais-PoweredBy {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid hsl(var(--border));
+}
+
+.ais-PoweredBy-link {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  color: hsl(var(--muted-foreground));
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.ais-PoweredBy-link:hover {
+  color: hsl(var(--foreground));
+}
+
+.ais-PoweredBy-text {
+  font-size: 0.75rem;
+}
+
+.ais-PoweredBy-logo {
+  height: 1rem;
+  width: auto;
+}
+
+.ais-PoweredBy-logo svg {
+  fill: hsl(var(--muted-foreground)) !important;
+  transition: fill 0.2s ease;
+}
+
+.ais-PoweredBy-link:hover .ais-PoweredBy-logo svg {
+  fill: hsl(var(--foreground)) !important;
+}
+
+.ais-PoweredBy-logo svg path {
+  fill: hsl(var(--muted-foreground)) !important;
+}
+
+.ais-PoweredBy-link:hover .ais-PoweredBy-logo svg path {
+  fill: hsl(var(--foreground)) !important;
+}
+
+/* ============================================
+   CUSTOMIZE SEARCH BOX
+   ============================================ */
+.ais-SearchBox {
+  position: relative;
+}
+
+.ais-SearchBox-form {
+  position: relative;
+}
+
+.ais-SearchBox-form::after {
+  display: none !important;
+  content: none !important;
+}
+
+.ais-SearchBox-input {
+  width: 100%;
+  padding: 0.5rem 2.5rem 0.5rem 2.5rem;
+  border: 1px solid hsl(var(--border));
+  border-radius: 0.375rem;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-size: 0.875rem;
+  transition: all 0.2s ease;
+}
+
+.ais-SearchBox-input:focus {
+  outline: none;
+  ring: 2px;
+  ring-color: hsl(var(--ring));
+  border-color: hsl(var(--ring));
+}
+
+.ais-SearchBox-input::placeholder {
+  color: hsl(var(--muted-foreground));
+}
+
+.ais-SearchBox-submit {
+  display: none !important;
+}
+
+.ais-SearchBox-reset {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: hsl(var(--muted-foreground));
+  padding: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+}
+
+.ais-SearchBox-reset:hover {
+  color: hsl(var(--foreground));
+}
+
+.ais-SearchBox-loadingIndicator {
+  display: none !important;
+}
+
+/* ============================================
+   CUSTOMIZE HITS / RESULTS
+   ============================================ */
+.ais-Hits {
+  margin-top: 1rem;
+}
+
+.ais-Hits-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ais-Hits-item {
+  margin-bottom: 0;
+}
+
+/* ============================================
+   CUSTOMIZE STATS (optional)
+   ============================================ */
+.ais-Stats {
+  font-size: 0.75rem;
+  color: hsl(var(--muted-foreground));
+  margin-bottom: 0.5rem;
+}
+
+/* ============================================
+   HIDE OTHER ALGOLIA UI ELEMENTS (optional)
+   ============================================ */
+/* Hide pagination if not needed */
+/* .ais-Pagination {
+  display: none;
+} */
+
+/* Hide refinement lists if not needed */
+/* .ais-RefinementList {
+  display: none;
+} */

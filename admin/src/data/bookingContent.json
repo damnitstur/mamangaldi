@@ -1,0 +1,219 @@
+{
+  "step1": {
+    "title": "Pilih Tanggal & Kapasitas",
+    "description": "",
+    "checkin_label": "Tanggal Check-In",
+    "checkin_placeholder": "Pilih tanggal check-in",
+    "checkout_label": "Tanggal Check-Out",
+    "checkout_placeholder": "Pilih tanggal check-out",
+    "capacity_label": "Jumlah Tamu",
+    "capacity_helper": "",
+    "night_count": "malam",
+    "night_count_plural": "malam",
+    "duration_label": "Durasi:",
+    "button_prev": "Kembali",
+    "button_next": "Lanjut ke Data Tamu"
+  },
+  "step2": {
+    "title": "Informasi Tamu",
+    "subtitle": "Lengkapi data diri Anda untuk keperluan reservasi",
+    "google_login_hint": "Isi otomatis menggunakan Google atau isi secara manual",
+    "google_loading": "Memproses...",
+    "google_connected_badge": "Terhubung",
+    "google_phone_warning": "Akun Google tertaut. Silakan isi Nomor WhatsApp Anda untuk melanjutkan.",
+    "guest_name_label": "Nama Tamu",
+    "guest_name_placeholder": "Nama lengkap tamu utama",
+    "whatsapp_label": "Nomor WhatsApp",
+    "whatsapp_placeholder": "85123****",
+    "email_label": "Email",
+    "email_placeholder": "email@domain.com",
+    "divider_or": "Atau"
+  },
+  "step3": {
+    "payment_type_label": "Tipe Pembayaran",
+    "dp_option": "Down Payment (DP)",
+    "full_payment_option": "Pembayaran Penuh",
+    "dp_amount_label": "Jumlah DP",
+    "dp_amount_placeholder": "Masukkan jumlah DP",
+    "dp_amount_placeholder_required": "Masukkan jumlah DP (wajib diisi)",
+    "dp_min_label": "Minimal DP:",
+    "dp_remaining_label": "Sisa pembayaran:",
+    "dp_next_step_note": "Tanggal DP dan Pelunasan akan ditampilkan di step berikutnya",
+    "payment_calc_title": "Perhitungan Pembayaran",
+    "dp_label": "DP:",
+    "summary_title": "Ringkasan Booking",
+    "summary_villa_label": "Villa:",
+    "summary_checkin_label": "Check-in:",
+    "summary_checkout_label": "Check-out:",
+    "summary_duration_label": "Durasi:",
+    "summary_duration_unit": "malam",
+    "summary_total_label": "Total:",
+    "button_confirm": "Konfirmasi Pembayaran"
+  },
+  "step4": {
+    "title": "Konfirmasi Booking",
+    "subtitle": "Periksa data Anda sebelum mengkonfirmasi",
+    "villa_label": "Villa",
+    "checkin_label": "Check-in",
+    "checkout_label": "Check-out",
+    "guest_label": "Tamu",
+    "capacity_label": "Jumlah Orang",
+    "capacity_unit": "orang",
+    "total_price_label": "Total Harga:",
+    "dp_label": "DP (Down Payment):",
+    "remaining_label": "Sisa Pembayaran (saat check-in):",
+    "contact_section_title": "Data Kontak",
+    "email_label": "Email:",
+    "whatsapp_label": "WhatsApp:",
+    "terms_title": "Saya setuju dengan syarat dan ketentuan",
+    "terms_body": "Saya telah membaca dan menyetujui kebijakan pembatalan, syarat booking, dan privasi data.",
+    "button_back": "Kembali",
+    "button_submit": "Konfirmasi Booking",
+    "button_loading": "Memproses..."
+  },
+  "buttons": {
+    "next": "Lanjutkan",
+    "back": "← Kembali",
+    "previous": "Kembali",
+    "continue": "Lanjutkan",
+    "submit": "Selesaikan Pesanan",
+    "chat_admin": "Konfirmasi ke Admin"
+  },
+  "success": {
+    "title_paid": "Pembayaran Berhasil!",
+    "title_created": "Booking Berhasil Dibuat!",
+    "body_paid": "Kami telah menerima pembayaran Anda",
+    "body_created": "Tim kami sedang memproses data pemesanan Anda",
+    "booking_code_label": "Kode Booking Anda",
+    "copy_btn": "Salin Kode",
+    "copied_btn": "Disalin!",
+    "next_step_label": "Langkah Selanjutnya:",
+    "whatsapp_chat_btn": "Konfirmasi Via WhatsApp",
+    "whatsapp_chat_prefix": "Chat dengan",
+    "no_whatsapp_note": "Harap simpan kode pemesanan ini secara rahasia dan tunggu staf kami menghubungi Anda.",
+    "thanks_prefix": "Terima kasih telah mempercayakan liburan Anda bersama kami."
+  },
+  "terms": {
+    "title": "Syarat & Ketentuan Booking",
+    "content": "Dengan melanjutkan pesanan ini, Anda menyetujui seluruh syarat dan ketentuan yang berlaku di Kuy Village, termasuk kebijakan pembatalan dan aturan properti kami.",
+     "bookingRules": {
+      "title": "Booking Rules",
+      "description": "Ketentuan dan aturan untuk melakukan booking villa",
+      "dp": {
+        "title": "Down Payment (DP)",
+        "text": "DP sebesar 50% dari total harga villa"
+      },
+      "payment": {
+        "title": "Pelunasan",
+        "text": "Pelunasan maksimal H-7 sebelum menginap"
+      },
+      "noTransfer": {
+        "title": "Tukar Villa",
+        "text": "Tidak bisa pindah atau tukar villa"
+      },
+      "noRefund": {
+        "title": "Kebijakan Refund",
+        "text": "NO REFUNDABLE (Reservasi langsung dilakukan saat DP masuk)"
+      },
+      "lessThan7Days": {
+        "title": "Booking Kurang dari H-7",
+        "text": "Jika booking kurang dari H-7, Minimal DP 80% dan tidak bisa RESCHEDULE"
+      },
+      "transfer": {
+        "title": "Transfer Pembayaran",
+        "name": "Nama: Ari Rizki Ramadhan",
+        "bank": "Bank: Mandiri",
+        "account": "1330055555577"
+      }
+    },
+    "reschedulePolicy": {
+      "title": "Kebijakan RESCHEDULE",
+      "description": "Ketentuan untuk mengubah jadwal booking",
+      "rules": {
+        "1": "Reschedule maksimal H-7 sebelum tanggal check-in",
+        "2": "Reschedule hanya bisa dilakukan 1x",
+        "3": "Penentuan waktu reschedule maksimal 1x24 jam saat putusan reschedule",
+        "4": "Maksimal tanggal reschedule 1 bulan kedepan",
+        "5": "Reschedule dihari yang sama (Minggu-Kamis = Minggu-Kamis, Jum'at = Jum'at, Sabtu = Sabtu)",
+        "6": "Harga pindah tanggal mengikuti kebijakan kami"
+      }
+    },
+    "cancelRefund": {
+      "title": "Cancel / Refund",
+      "description": "Prosedur untuk pembatalan booking atau pengajuan refund:",
+      "steps": {
+        "1": "Hubungi admin terkait melalui WhatsApp untuk meminta link cancel.",
+        "2": "Isi dan submit kode booking kamu pada link tersebut.",
+        "3": "Tunggu konfirmasi dari admin mengenai status cancel/refund.",
+        "4": "Refund akan diproses sesuai dengan kebijakan refund yang berlaku."
+      },
+      "note": {
+        "title": "Catatan",
+        "text": "Proses refund membutuhkan waktu 1–3 hari kerja setelah verifikasi."
+      }
+    },
+    "checkInRules": {
+      "title": "Ketentuan Check-in",
+      "description": "Aturan dan ketentuan saat check-in",
+      "idDeposit": {
+        "title": "Data Diri / Deposit",
+        "text": "Saat check in WAJIB melampirkan data diri berupa KTP atau deposit sebesar Rp. 500.000 (Dikembalikan saat check out)"
+      },
+      "checkInTime": {
+        "title": "Jam Check-in",
+        "text": "Jam check in pukul: 14:00"
+      },
+      "checkOutTime": {
+        "title": "Jam Check-out",
+        "text": "Jam check out pukul: 12:00 (Kelonggaran 15 menit jika ingin melaksanakan shalat Dzuhur)"
+      },
+      "earlyCheckIn": {
+        "title": "Check-in Dini Hari",
+        "text": "Check in dini hari, maka terhitung sudah menginap dan dikenakan biaya menginap 2 malam."
+      },
+      "waitingArea": {
+        "title": "Area Menunggu",
+        "text": "Sebelum jam checkin tiba (harap menunggu di luar area villa). Mohon pengertiannya, sebelum jam check in dilarang masuk ke area villa, untuk menghindari pembersihan villa yang tidak maksimal."
+      }
+    },
+    "stayPolicy": {
+      "title": "Kebijakan Menginap",
+      "description": "Aturan dan kebijakan selama menginap di villa",
+      "prohibited": {
+        "title": "Larangan",
+        "alcohol": "DILARANG KERAS membawa minuman beralkohol / narkoba dan sejenisnya",
+        "nonHalal": "Dilarang memasak makanan non halal",
+        "pets": "Tidak diperkenankan membawa binatang peliharaan (kecuali mendapat persetujuan admin)"
+      },
+      "music": {
+        "title": "Musik / Karaoke",
+        "text": "Batas maksimal musik/ karaoke jam 11/12 malam (tergantung kebijakan masing-masing villa)"
+      },
+      "pool": {
+        "title": "Kolam Renang",
+        "text": "Menggunakan (sabun, shampo, terigu, dll) yang mengotori kolam renang Denda Rp. 2.000.000"
+      },
+      "facilities": {
+        "title": "Fasilitas Villa",
+        "text": "WAJIB menjaga seluruh fasilitas villa. WAJIB mengganti apabila ada fasilitas yang hilang atau rusak"
+      },
+      "cleaning": {
+        "title": "Kebersihan",
+        "text": "DENDA 300rb-1jt Apabila terdapat muntahan atau noda yang sulit dibersihkan di area properti villa"
+      },
+      "security": {
+        "title": "Keamanan",
+        "text": "Apabila terjadi kehilangan, diluar tanggung jawab pengelola villa. Kunci ganda dan pastikan barang berharga anda aman."
+      }
+    }
+  },
+  "footer": {
+"copyright": "© 2026 Villapuncak. All rights reserved."
+  },
+  "errors": {
+    "required": "Kolom ini wajib diisi",
+    "invalid_phone": "Format nomor WhatsApp tidak valid",
+    "invalid_email": "Format email tidak valid",
+    "min_dp": "Nominal DP kurang dari batas minimal"
+  }
+}

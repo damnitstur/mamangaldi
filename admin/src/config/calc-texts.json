@@ -1,0 +1,92 @@
+{
+  "title": "Manajemen Konfigurasi Harga",
+  "description": "Kelola struktur harga, kapasitas, dan ketersediaan villa.",
+
+  "availability": {
+    "checking": "Mohon tunggu...",
+    "available": "Tanggal yang dipilih tersedia.",
+    "unavailable": "Tanggal yang dipilih tidak tersedia."
+  },
+
+  "conflict": {
+    "title": "Konflik Booking Terdeteksi",
+    "description": "Periode tanggal yang dipilih bertabrakan dengan reservasi yang sudah terkonfirmasi.",
+    "pending": "Menunggu Persetujuan",
+    "approved": "Reservasi Terkonfirmasi"
+  },
+
+  "form": {
+    "checkinDate": "Tanggal Check-in",
+    "checkoutDate": "Tanggal Check-out",
+    "totalFixedPrice": "Total Harga Tetap",
+    "capacity": "Jumlah Tamu (maks.)",
+    "capacityPlaceholder": "Maks. jumlah tamu yang diizinkan",
+    "note": "Catatan Administratif",
+    "notePlaceholder": "Tambahkan catatan internal atau informasi operasional"
+  },
+
+  "summary": {
+    "title": "Ringkasan Alokasi Tanggal Reservasi",
+    "weekdaysLabel": "Hari Kerja",
+    "fridaysLabel": "Hari Jumat",
+    "weekendsLabel": "Akhir Pekan"
+  },
+
+  "pricing": {
+    "dailyPrices": "Alokasi Harga Harian",
+    "resetToSuggestion": "Pulihkan Rekomendasi Harga",
+    "weekdayPriceLabel": "Tarif Hari Kerja",
+    "fridayPriceLabel": "Tarif Hari Jumat",
+    "weekendPriceLabel": "Tarif Akhir Pekan",
+    "dailyTotal": "Total Akumulasi Harga"
+  },
+
+  "messages": {
+    "moreThanFixedPrice": "lebih tinggi dari nominal harga tetap yang ditentukan.",
+    "lessThanFixedPrice": "lebih rendah dari nominal harga tetap yang ditentukan."
+  },
+
+  "breakdown": {
+    "title": "Rincian Harga Harian",
+    "dateColumn": "Tanggal",
+    "dayColumn": "Hari",
+    "typeColumn": "Kategori",
+    "priceColumn": "Nominal Harga"
+  },
+
+  "dayType": {
+    "weekday": "Hari Kerja",
+    "friday": "Jumat",
+    "weekend": "Akhir Pekan"
+  },
+
+  "rules": {
+    "title": "Aturan Prioritas & Alokasi Harga",
+    "rule1": "Tarif akhir pekan memiliki prioritas tertinggi dalam struktur alokasi.",
+    "rule2": "Tarif hari Jumat diterapkan khusus untuk reservasi pada hari Jumat.",
+    "rule3": "Tarif hari kerja diterapkan untuk seluruh tanggal reservasi lainnya."
+  },
+
+  "actions": {
+    "clear": "Reset Konfigurasi",
+    "calculating": "Sedang memproses konfigurasi harga...",
+    "createPricing": "Publikasikan Harga"
+  },
+
+  "errors": {
+    "checkinDateRequired": "Tanggal check-in harus diisi",
+    "checkoutDateRequired": "Tanggal check-out harus diisi",
+    "totalPriceGreaterThanZero": "Total harga harus lebih dari 0",
+    "weekdayPricePositive": "Tarif hari kerja harus ≥ 0",
+    "fridayPricePositive": "Tarif hari Jumat harus ≥ 0",
+    "weekendPricePositive": "Tarif akhir pekan harus ≥ 0",
+    "weekdayPriceRequired": "Tarif hari kerja harus diisi karena termasuk dalam rentang tanggal yang dipilih",
+    "fridayPriceRequired": "Tarif hari Jumat harus diisi karena termasuk dalam rentang tanggal yang dipilih",
+    "weekendPriceRequired": "Tarif akhir pekan harus diisi karena termasuk dalam rentang tanggal yang dipilih",
+    "fridayPriceHigher": "Tarif hari Jumat harus lebih besar atau sama dengan tarif hari kerja",
+    "weekendPriceHigher": "Tarif akhir pekan harus lebih besar atau sama dengan tarif hari Jumat",
+    "dailyTotalMismatch": "Total akumulasi harian tidak sesuai dengan nominal harga tetap",
+    "fixHighlightedErrors": "Silakan perbaiki kesalahan yang ditandai sebelum melanjutkan",
+    "failedToCalculate": "Gagal menghitung rekomendasi harga"
+  }
+}

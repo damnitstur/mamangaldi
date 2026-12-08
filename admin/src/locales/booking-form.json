@@ -1,0 +1,57 @@
+{
+  "step1": {
+    "title": "Pilih Tanggal & Kapasitas",
+    "subtitle": "Cek ketersediaan villa untuk tanggal yang Anda inginkan",
+    "villa_label": "Pilih Villa",
+    "checkin_label": "Check-in",
+    "checkout_label": "Check-out",
+    "capacity_label": "Jumlah Tamu",
+    "btn_check_availability": "Cek Ketersediaan",
+    "error_villa_required": "Pilih villa terlebih dahulu",
+    "error_dates_required": "Pilih tanggal check-in dan check-out",
+    "error_invalid_dates": "Tanggal tidak valid",
+    "error_dates_order": "Tanggal check-out harus setelah check-in",
+    "availability_not_found": "Tanggal tidak tersedia"
+  },
+  "step2": {
+    "title": "Informasi Tamu",
+    "subtitle": "Isi data diri Anda",
+    "guest_name_label": "Nama Tamu",
+    "guest_name_placeholder": "Contoh: John Doe",
+    "email_label": "Email",
+    "email_placeholder": "contoh@email.com",
+    "phone_label": "Nomor WhatsApp",
+    "phone_placeholder": "+62 812 3456 7890",
+    "payment_type_label": "Tipe Pembayaran",
+    "payment_type_dp": "DP (Down Payment)",
+    "payment_type_full": "Pembayaran Penuh",
+    "dp_amount_label": "Jumlah DP",
+    "dp_amount_placeholder": "Minimal Rp1.000.000",
+    "error_guest_name": "Nama tamu tidak boleh kosong",
+    "error_phone": "Nomor WhatsApp tidak valid",
+    "error_dp_amount_min": "Jumlah DP minimal {{min}}"
+  },
+  "step3": {
+    "title": "Metode Pembayaran",
+    "subtitle": "Pilih cara pembayaran Anda",
+    "payment_method_transfer": "Transfer Bank",
+    "payment_method_midtrans": "Kartu Kredit / E-Wallet",
+    "btn_continue": "Lanjutkan"
+  },
+  "step4": {
+    "title": "Konfirmasi Booking",
+    "subtitle": "Periksa data Anda sebelum mengkonfirmasi",
+    "booking_summary": "Ringkasan Booking",
+    "terms_accept": "Saya telah membaca dan menyetujui syarat & ketentuan",
+    "terms_title": "Syarat & Ketentuan Kuy Village",
+    "btn_create_booking": "Buat Booking",
+    "btn_back": "Kembali"
+  },
+  "common": {
+    "loading": "Memproses...",
+    "error": "Terjadi kesalahan",
+    "success": "Berhasil",
+    "close": "Tutup",
+    "retry": "Coba Lagi"
+  }
+}

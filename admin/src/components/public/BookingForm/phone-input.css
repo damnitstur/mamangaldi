@@ -1,0 +1,19 @@
+/* Phone Input - Full Width Styling */
+
+.react-tel-input {
+    width: 100% !important;
+}
+
+.react-tel-input .form-control {
+    width: 100% !important;
+    background-color: var(--muted) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: var(--radius) !important;
+}
+
+.react-tel-input .flag-dropdown {
+    height: 100% !important;
+    background-color: var(--card) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: var(--radius) 0 0 var(--radius) !important;
+}

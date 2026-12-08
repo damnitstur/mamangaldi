@@ -1,0 +1,54 @@
+{
+    "invoicePage2": {
+        "header": [
+            {
+                "title": "Bukti Pembelian (RECEIPT)",
+                "invoiceNumberLabel": "Nomor",
+                "invoiceDateLabel": "Tanggal",
+                "iconRigt": "{vilarianLogo}"
+            }
+        ],
+        "Section1": [
+            {
+                "title": "Detail Pembayaran",
+                "no": "Bk NUMBER",
+                "paymentLabel": "PEMBAYARAN MELALUI",
+                "status": "DETAIL TRANSAKSI"
+            }
+        ],
+        "Section2": [
+            {
+                "title": "Detail Pemesanan",
+                "name": "Nama",
+                "email": "Email",
+                "telp": "No. Kontak"
+            }
+        ],
+        "Section3": [
+            {
+                "title": "Detail Villa",
+                "alamat": "Alamat",
+                "checkin": "Chek-in",
+                "durasi": "Durasi"
+            }
+        ],
+        "Section4TableHorizontal": [
+            {
+                "title": "Detail Pembelian",
+                "col1": "No",
+                "col2": "Deskripsi",
+                "col3": "Jml.",
+                "col4": "Harga satuan Rp",
+                "col5": "Total",
+                "row4Col4": "Dibayar dengan {payment_method}",
+                "row4Col4": "Jumlah Pembayaran"
+            }
+        ],
+        "Footer": [
+            {
+                "title": "untuk pertanyaan apa pun, Kunjungi  Kuy Village Help Center www.kuyvillapuncak.com/help",
+                "title1": "Syarat dan ketentuan berlaku silahkan lihat www.kuyvillapuncak.com/s&k"
+            }
+        ]
+    }
+}

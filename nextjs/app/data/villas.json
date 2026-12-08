@@ -1,0 +1,3329 @@
+[
+  {
+    "id": "bukit-maleo",
+    "numeric_id": 5,
+    "uuid": "a3099a7b-0a02-432c-b033-ba573c852270",
+    "slug": "bukit-maleo",
+    "name": "Villa Bukit Maleo",
+    "description": "Villa indah bernuansa alam terbuka dengan pemandangan pegunungan dan hanya 2 menit dari wisata Curug Cilember. Memiliki 5 kamar tidur ber-AC, 5 kamar mandi dengan water heater, kolam renang pribadi, meja billiard, alat BBQ, karaoke, Wifi kencang, Netflix, dan smart TV. Kapasitas nyaman hingga 30 orang.",
+    "category": "villa",
+    "capacity": 30,
+    "max_capacity": 30,
+    "recommended_guests": 30,
+    "extra_bed_capacity": 0,
+    "extra_bed_fee": 0,
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "isFeatured": true,
+    "isActive": true,
+    "rating": "5.00",
+    "review_count": 4,
+    "reviews_count": 4,
+    "reviews": [
+      {
+        "id": 127,
+        "author_name": "Mhmmd Hakimm18",
+        "name": "Mhmmd Hakimm18",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKMGj7yoIxAvICKJLkJspSzKiC3Sx93Mo-GTm97v0-ua4i3hg=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocKMGj7yoIxAvICKJLkJspSzKiC3Sx93Mo-GTm97v0-ua4i3hg=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-15T12:40:21.352Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s4ME1YRTRWMVkyWTE5V01scDJkVTlLT1hrNUxYYxAB!2m1!1s0x0:0x346ded03bd43999d!3m1!1s2@1:CAIQACodChtycF9oOk80MXE4V1Y2Y19WMlp2dU9KOXk5LXc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s4ME1YRTRWMVkyWTE5V01scDJkVTlLT1hrNUxYYxAB!2m1!1s0x0:0x346ded03bd43999d!3m1!1s2@1:CAIQACodChtycF9oOk80MXE4V1Y2Y19WMlp2dU9KOXk5LXc%7C%7C?hl=id"
+      },
+      {
+        "id": 126,
+        "author_name": "fadhil Muchlis",
+        "name": "fadhil Muchlis",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKArO-NWyqROg75N5668REZIUNx4EkAiWK6uhWfxSCAoK0-4g=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocKArO-NWyqROg75N5668REZIUNx4EkAiWK6uhWfxSCAoK0-4g=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-22T12:21:45.896Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOcFVrRnlOVXRLVVVGS2NqQTNZVVp5UTBkR2NuYxAB!2m1!1s0x0:0x346ded03bd43999d!3m1!1s2@1:CAIQACodChtycF9oOjNpUkFyNUtKUUFKcjA3YUZyQ0dGcnc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOcFVrRnlOVXRLVVVGS2NqQTNZVVp5UTBkR2NuYxAB!2m1!1s0x0:0x346ded03bd43999d!3m1!1s2@1:CAIQACodChtycF9oOjNpUkFyNUtKUUFKcjA3YUZyQ0dGcnc%7C%7C?hl=id"
+      },
+      {
+        "id": 125,
+        "author_name": "Iman Lukman",
+        "name": "Iman Lukman",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJmxGAe3JxJW7eky7XF3hAUbRhbEnXl7wgWR8Ub2tdxc97uow=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocJmxGAe3JxJW7eky7XF3hAUbRhbEnXl7wgWR8Ub2tdxc97uow=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Villa nya bener bener bagus",
+        "text": "Villa nya bener bener bagus",
+        "review_date": "4 bulan lalu",
+        "publishAt": "4 bulan lalu",
+        "published_at_date": "2026-04-22T12:53:35.575Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2sxTU5XMDNXbUZ0WTFRM2RVTnJPRTFCWVVGaWRIYxAB!2m1!1s0x0:0x346ded03bd43999d!3m1!1s2@1:CAIQACodChtycF9oOk1MNW03WmFtY1Q3dUNrOE1BYUFidHc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2sxTU5XMDNXbUZ0WTFRM2RVTnJPRTFCWVVGaWRIYxAB!2m1!1s0x0:0x346ded03bd43999d!3m1!1s2@1:CAIQACodChtycF9oOk1MNW03WmFtY1Q3dUNrOE1BYUFidHc%7C%7C?hl=id"
+      },
+      {
+        "id": 124,
+        "author_name": "Aduys Official",
+        "name": "Aduys Official",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVcbjQQZP3eM_nBd_qx30bjOQhHdgifXVkTGjKEK8em_HaRjpSl=s1920-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVcbjQQZP3eM_nBd_qx30bjOQhHdgifXVkTGjKEK8em_HaRjpSl=s1920-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "mantap",
+        "text": "mantap",
+        "review_date": "2 bulan lalu",
+        "publishAt": "2 bulan lalu",
+        "published_at_date": "2026-07-11T18:02:15.909Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tKRk1WQlFWeTB4WW1kNUxWRnlORXhJT0RkRFQxRRAB!2m1!1s0x0:0x346ded03bd43999d!3m1!1s2@1:CAIQACodChtycF9oOkJFMVBQVy0xYmd5LVFyNExIODdDT1E%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tKRk1WQlFWeTB4WW1kNUxWRnlORXhJT0RkRFQxRRAB!2m1!1s0x0:0x346ded03bd43999d!3m1!1s2@1:CAIQACodChtycF9oOkJFMVBQVy0xYmd5LVFyNExIODdDT1E%7C%7C?hl=id"
+      }
+    ],
+    "kelebihan": [],
+    "kekurangan": [],
+    "seo_title": "Villa Bukit Maleo",
+    "seo_description": "Villa indah bernuansa alam terbuka dengan pemandangan pegunungan dan hanya 2 menit dari wisata Curug Cilember. Memiliki 5 kamar tidur ber-AC, 5 kamar mandi dengan water heater, kolam renang pribadi, meja billiard, alat BBQ, karaoke, Wifi kencang, Netflix, dan smart TV. Kapasitas nyaman hingga 30 orang.",
+    "airbnb_link": "",
+    "thumbnail": "/images/villas/bukit-maleo/gallery-02.webp",
+    "media": {
+      "gallery": [
+        "/images/villas/bukit-maleo/gallery-01.webp",
+        "/images/villas/bukit-maleo/gallery-02.webp",
+        "/images/villas/bukit-maleo/gallery-03.webp",
+        "/images/villas/bukit-maleo/gallery-04.webp",
+        "/images/villas/bukit-maleo/gallery-05.webp",
+        "/images/villas/bukit-maleo/gallery-06.webp",
+        "/images/villas/bukit-maleo/gallery-07.webp",
+        "/images/villas/bukit-maleo/gallery-08.webp",
+        "/images/villas/bukit-maleo/gallery-09.webp",
+        "/images/villas/bukit-maleo/gallery-10.webp"
+      ],
+      "thumbnail": "/images/villas/bukit-maleo/gallery-02.webp",
+      "cover_image": {
+        "id": 40,
+        "title": "Thumbnail",
+        "image_url": "/images/villas/bukit-maleo/gallery-02.webp",
+        "category": "pool"
+      }
+    },
+    "gallery_images": [
+      {
+        "id": 39,
+        "title": "Villa Bukit Maleo foto 1",
+        "altText": "Villa Bukit Maleo foto 1",
+        "category": "bathroom",
+        "imageUrl": "/images/villas/bukit-maleo/gallery-01.webp",
+        "thumbnailUrl": "/images/villas/bukit-maleo/gallery-01.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/bukit-maleo/gallery-01.webp",
+          "medium": "/images/villas/bukit-maleo/gallery-01.webp",
+          "high": "/images/villas/bukit-maleo/gallery-01.webp",
+          "original": "/images/villas/bukit-maleo/gallery-01.webp"
+        }
+      },
+      {
+        "id": 40,
+        "title": "Thumbnail",
+        "altText": "Thumbnail",
+        "category": "pool",
+        "imageUrl": "/images/villas/bukit-maleo/gallery-02.webp",
+        "thumbnailUrl": "/images/villas/bukit-maleo/gallery-02.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/bukit-maleo/gallery-02.webp",
+          "medium": "/images/villas/bukit-maleo/gallery-02.webp",
+          "high": "/images/villas/bukit-maleo/gallery-02.webp",
+          "original": "/images/villas/bukit-maleo/gallery-02.webp"
+        }
+      },
+      {
+        "id": 41,
+        "title": "Villa Bukit Maleo foto 3",
+        "altText": "Villa Bukit Maleo foto 3",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/bukit-maleo/gallery-03.webp",
+        "thumbnailUrl": "/images/villas/bukit-maleo/gallery-03.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/bukit-maleo/gallery-03.webp",
+          "medium": "/images/villas/bukit-maleo/gallery-03.webp",
+          "high": "/images/villas/bukit-maleo/gallery-03.webp",
+          "original": "/images/villas/bukit-maleo/gallery-03.webp"
+        }
+      },
+      {
+        "id": 42,
+        "title": "Villa Bukit Maleo foto 4",
+        "altText": "Villa Bukit Maleo foto 4",
+        "category": "other",
+        "imageUrl": "/images/villas/bukit-maleo/gallery-04.webp",
+        "thumbnailUrl": "/images/villas/bukit-maleo/gallery-04.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/bukit-maleo/gallery-04.webp",
+          "medium": "/images/villas/bukit-maleo/gallery-04.webp",
+          "high": "/images/villas/bukit-maleo/gallery-04.webp",
+          "original": "/images/villas/bukit-maleo/gallery-04.webp"
+        }
+      },
+      {
+        "id": 43,
+        "title": "Villa Bukit Maleo foto 5",
+        "altText": "Villa Bukit Maleo foto 5",
+        "category": "bedroom",
+        "imageUrl": "/images/villas/bukit-maleo/gallery-05.webp",
+        "thumbnailUrl": "/images/villas/bukit-maleo/gallery-05.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/bukit-maleo/gallery-05.webp",
+          "medium": "/images/villas/bukit-maleo/gallery-05.webp",
+          "high": "/images/villas/bukit-maleo/gallery-05.webp",
+          "original": "/images/villas/bukit-maleo/gallery-05.webp"
+        }
+      },
+      {
+        "id": 44,
+        "title": "Villa Bukit Maleo foto 6",
+        "altText": "Villa Bukit Maleo foto 6",
+        "category": "pool",
+        "imageUrl": "/images/villas/bukit-maleo/gallery-06.webp",
+        "thumbnailUrl": "/images/villas/bukit-maleo/gallery-06.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/bukit-maleo/gallery-06.webp",
+          "medium": "/images/villas/bukit-maleo/gallery-06.webp",
+          "high": "/images/villas/bukit-maleo/gallery-06.webp",
+          "original": "/images/villas/bukit-maleo/gallery-06.webp"
+        }
+      },
+      {
+        "id": 45,
+        "title": "Villa Bukit Maleo foto 7",
+        "altText": "Villa Bukit Maleo foto 7",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/bukit-maleo/gallery-07.webp",
+        "thumbnailUrl": "/images/villas/bukit-maleo/gallery-07.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/bukit-maleo/gallery-07.webp",
+          "medium": "/images/villas/bukit-maleo/gallery-07.webp",
+          "high": "/images/villas/bukit-maleo/gallery-07.webp",
+          "original": "/images/villas/bukit-maleo/gallery-07.webp"
+        }
+      },
+      {
+        "id": 46,
+        "title": "Villa Bukit Maleo foto 8",
+        "altText": "Villa Bukit Maleo foto 8",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/bukit-maleo/gallery-08.webp",
+        "thumbnailUrl": "/images/villas/bukit-maleo/gallery-08.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/bukit-maleo/gallery-08.webp",
+          "medium": "/images/villas/bukit-maleo/gallery-08.webp",
+          "high": "/images/villas/bukit-maleo/gallery-08.webp",
+          "original": "/images/villas/bukit-maleo/gallery-08.webp"
+        }
+      },
+      {
+        "id": 47,
+        "title": "Villa Bukit Maleo foto 9",
+        "altText": "Villa Bukit Maleo foto 9",
+        "category": "bedroom",
+        "imageUrl": "/images/villas/bukit-maleo/gallery-09.webp",
+        "thumbnailUrl": "/images/villas/bukit-maleo/gallery-09.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/bukit-maleo/gallery-09.webp",
+          "medium": "/images/villas/bukit-maleo/gallery-09.webp",
+          "high": "/images/villas/bukit-maleo/gallery-09.webp",
+          "original": "/images/villas/bukit-maleo/gallery-09.webp"
+        }
+      },
+      {
+        "id": 48,
+        "title": "Villa Bukit Maleo foto 10",
+        "altText": "Villa Bukit Maleo foto 10",
+        "category": "living",
+        "imageUrl": "/images/villas/bukit-maleo/gallery-10.webp",
+        "thumbnailUrl": "/images/villas/bukit-maleo/gallery-10.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/bukit-maleo/gallery-10.webp",
+          "medium": "/images/villas/bukit-maleo/gallery-10.webp",
+          "high": "/images/villas/bukit-maleo/gallery-10.webp",
+          "original": "/images/villas/bukit-maleo/gallery-10.webp"
+        }
+      }
+    ],
+    "pricing": {
+      "weekday": 1850000,
+      "friday": 2500000,
+      "weekend": 3750000,
+      "discounts": []
+    },
+    "diskon": [],
+    "discounts": [],
+    "public_base_price": {
+      "price_weekday": 1850000,
+      "price_friday": 2500000,
+      "price_weekend": 3750000
+    },
+    "base_price": {
+      "price_weekday": 1850000,
+      "price_friday": 2500000,
+      "price_weekend": 3750000
+    },
+    "prices": {
+      "prices_minggu_kamis": 1850000,
+      "prices_jumat": 2500000,
+      "prices_sabtu": 3750000
+    },
+    "harga_minggu_kamis": 1850000,
+    "harga_jumat": 2500000,
+    "harga_sabtu": 3750000,
+    "price_weekday": 1850000,
+    "price_friday": 2500000,
+    "price_weekend": 3750000,
+    "summaryPrice": 1850000,
+    "summaryOriginalPrice": 1850000,
+    "property_type": "villa",
+    "timezone": "Asia/Jakarta",
+    "kapasitas": 30,
+    "kapasitas_max": 30,
+    "kapasitas_rekomendasi": 30,
+    "biaya_extrabed": 0,
+    "max_extrabed": 0,
+    "rooms": [],
+    "room_configurations": [],
+    "bed_configuration": [
+      {
+        "type": "double",
+        "count": 1,
+        "size": "120x200cm"
+      }
+    ],
+    "alamat": "Jln. Curug Cilember No.27, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "address": "Jln. Curug Cilember No.27, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "maps_text": "Bukit Maleo",
+    "gmaps_text": "Bukit Maleo",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Bukit%20Maleo&query_place_id=ChIJtWHxMwC3aS4RnZlDvQPtbTQ",
+    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Bukit%20Maleo&query_place_id=ChIJtWHxMwC3aS4RnZlDvQPtbTQ",
+    "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.862141637825!2d106.9428595!3d-6.664001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b70033f161b5%3A0x346ded03bd43999d!2sBukit%20Maleo!5e0!3m2!1sen!2sid!4v1789288970756!5m2!1sen!2sid\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+    "latitude": "-6.66400100",
+    "longitude": "106.94285950",
+    "dari_jalan_utama": "",
+    "distance_from_main_road": "",
+    "parkir": "",
+    "parking": "",
+    "parking_cars": 0,
+    "parking_motorcycles": 0,
+    "parkir_mobil": 0,
+    "parkir_motor": 0,
+    "pemandangan": "",
+    "view_type": "",
+    "pool_type": "none",
+    "pool_length": "7.50",
+    "pool_width": "3.50",
+    "pool_depth_shallow": "80",
+    "pool_depth_deep": "140",
+    "pool_rules": "",
+    "floaties_included": false,
+    "floaties_is_free": true,
+    "floaties_fee": 0,
+    "luas_total": "",
+    "total_area": "",
+    "jumlah_bangunan": "1",
+    "building_count": "1",
+    "jumlah_lantai": "1",
+    "floor_count": "1",
+    "bedroom": 5,
+    "bathroom": 5,
+    "private_pool": true,
+    "wifi": true,
+    "kitchen_set": true,
+    "karaoke": true,
+    "water_heater": true,
+    "alat_bbq": true,
+    "biliard": true,
+    "tenis": false,
+    "gathering_space": true,
+    "playground": false,
+    "floaties": true,
+    "smart_tv": true,
+    "rooftop": false,
+    "mountain_view": false,
+    "custom_amenities": [],
+    "custom_facilities": [],
+    "checkin_time": "14:00",
+    "checkout_time": "12:00",
+    "pic_name": "",
+    "pic_phone": "",
+    "house_rules": "",
+    "cancellation_policy": "",
+    "additional": "",
+    "additional_notes": "",
+    "tentang_villa": "Villa indah bernuansa alam terbuka dengan pemandangan pegunungan dan hanya 2 menit dari wisata Curug Cilember. Memiliki 5 kamar tidur ber-AC, 5 kamar mandi dengan water heater, kolam renang pribadi, meja billiard, alat BBQ, karaoke, Wifi kencang, Netflix, dan smart TV. Kapasitas nyaman hingga 30 orang.",
+    "location": {
+      "area": "Megamendung / Cilember",
+      "city": "Megamendung / Cilember",
+      "regency": "Bogor",
+      "address": "Jln. Curug Cilember No.27, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+      "maps_text": "Bukit Maleo",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Bukit%20Maleo&query_place_id=ChIJtWHxMwC3aS4RnZlDvQPtbTQ",
+      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Bukit%20Maleo&query_place_id=ChIJtWHxMwC3aS4RnZlDvQPtbTQ",
+      "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.862141637825!2d106.9428595!3d-6.664001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b70033f161b5%3A0x346ded03bd43999d!2sBukit%20Maleo!5e0!3m2!1sen!2sid!4v1789288970756!5m2!1sen!2sid\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+      "latitude": "-6.66400100",
+      "longitude": "106.94285950",
+      "dari_jalan_utama": "",
+      "parkir": "",
+      "parking": "",
+      "parking_cars": 0,
+      "parking_motorcycles": 0,
+      "pemandangan": "",
+      "view_type": ""
+    },
+    "pool": {
+      "type": "none",
+      "length": "7.50",
+      "width": "3.50",
+      "depth_shallow": "80",
+      "depth_deep": "140",
+      "rules": "",
+      "floaties_included": false,
+      "floaties_is_free": true,
+      "floaties_fee": 0
+    },
+    "property": {
+      "jumlah_bangunan": "1",
+      "luas_total": null,
+      "jumlah_lantai": "1",
+      "detail_lantai": [],
+      "rooms": []
+    },
+    "amenities": {
+      "private_pool": true,
+      "karaoke": true,
+      "wifi": true,
+      "water_heater": true,
+      "kitchen_set": true,
+      "alat_bbq": true,
+      "biliard": true,
+      "gathering_space": true,
+      "floaties": true,
+      "smart_tv": true
+    },
+    "operational": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "operations": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "rules": {
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": null
+    },
+    "details": {
+      "about": "Villa indah bernuansa alam terbuka dengan pemandangan pegunungan dan hanya 2 menit dari wisata Curug Cilember. Memiliki 5 kamar tidur ber-AC, 5 kamar mandi dengan water heater, kolam renang pribadi, meja billiard, alat BBQ, karaoke, Wifi kencang, Netflix, dan smart TV. Kapasitas nyaman hingga 30 orang.",
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": null
+    },
+    "capacity_detail": {
+      "default_capacity": 30,
+      "recommended_guests": 30,
+      "max_guests": 30,
+      "extra_bed_capacity": 0,
+      "extra_bed_fee": 0
+    },
+    "reviewCount": 4,
+    "info": {
+      "rating": "5.00",
+      "review_count": 4
+    },
+    "bookedDates": [
+      "2026-09-26",
+      "2026-09-04",
+      "2026-09-05",
+      "2026-09-06",
+      "2026-09-07",
+      "2026-09-08",
+      "2026-09-10",
+      "2026-09-11",
+      "2026-09-12",
+      "2026-09-18",
+      "2026-09-19",
+      "2026-09-02"
+    ],
+    "booked_dates": [
+      "2026-09-26",
+      "2026-09-04",
+      "2026-09-05",
+      "2026-09-06",
+      "2026-09-07",
+      "2026-09-08",
+      "2026-09-10",
+      "2026-09-11",
+      "2026-09-12",
+      "2026-09-18",
+      "2026-09-19",
+      "2026-09-02"
+    ],
+    "maintenanceDates": [
+      "2026-09-09",
+      "2026-08-31",
+      "2026-09-01",
+      "2026-09-03"
+    ],
+    "maintenance_dates": [
+      "2026-09-09",
+      "2026-08-31",
+      "2026-09-01",
+      "2026-09-03"
+    ],
+    "unavailable_dates": [
+      "2026-09-26",
+      "2026-09-04",
+      "2026-09-05",
+      "2026-09-06",
+      "2026-09-07",
+      "2026-09-08",
+      "2026-09-09",
+      "2026-09-10",
+      "2026-09-11",
+      "2026-09-12",
+      "2026-09-18",
+      "2026-09-19",
+      "2026-08-31",
+      "2026-09-01",
+      "2026-09-02",
+      "2026-09-03"
+    ],
+    "unavailable_details": [
+      {
+        "date": "2026-09-26",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-04",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-05",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-06",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-07",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-08",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-09",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Maintenance"
+      },
+      {
+        "date": "2026-09-10",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-11",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-12",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-18",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-19",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-08-31",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Maintenance"
+      },
+      {
+        "date": "2026-09-01",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Maintenance"
+      },
+      {
+        "date": "2026-09-02",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-03",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Maintenance"
+      }
+    ],
+    "faqs": [],
+    "airbnb_url": "",
+    "ical_url": "",
+    "ical_export_url": "/api/v1/calendar/ical/bukit-maleo.ics",
+    "ota_channels": [],
+    "lastCalendarUpdate": "2026-09-15T11:12:09.695Z",
+    "last_calendar_update": "2026-09-15T11:12:09.695Z",
+    "updated_at": "2026-09-15T11:12:09.695Z"
+  },
+  {
+    "id": "elhafz-1",
+    "numeric_id": 1,
+    "uuid": "fe19a43d-31a3-41b7-98ed-5f5dea10e029",
+    "slug": "elhafz-1",
+    "name": "Mamang Aldi ",
+    "description": "Villa mewah dan luas dengan 7 kamar tidur dan 7 kamar mandi di Puncak. Dilengkapi kolam renang pribadi, billiard, karaoke, Netflix, rooftop dengan pemandangan pegunungan asri, living room luas, dan area parkir hingga 10 mobil. Pilihan sempurna untuk reuni keluarga besar, acara kantor, atau rombongan gathering.",
+    "category": "villa",
+    "capacity": 40,
+    "max_capacity": 40,
+    "recommended_guests": 40,
+    "extra_bed_capacity": 0,
+    "extra_bed_fee": 0,
+    "bedrooms": 7,
+    "bathrooms": 7,
+    "isFeatured": true,
+    "isActive": true,
+    "rating": "4.50",
+    "review_count": 165,
+    "reviews_count": 165,
+    "reviews": [
+      {
+        "id": 137,
+        "author_name": "Erlangga Syarif",
+        "name": "Erlangga Syarif",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ3ZPn4qd6YyS5VwHZhZEnNMgzfrBGCA8SpuCrA8YhUSe-RcQ=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ3ZPn4qd6YyS5VwHZhZEnNMgzfrBGCA8SpuCrA8YhUSe-RcQ=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "villa enak sekali bikin betah sampe gamau pulang🥵🥵",
+        "text": "villa enak sekali bikin betah sampe gamau pulang🥵🥵",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-22T12:21:38.227Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aMGNqVktiRlJKUWpjNFgycHdhVFpYT1dkRVEzYxAB!2m1!1s0x0:0x30ce1219fc2ae87!3m1!1s2@1:CAIQACodChtycF9oOnZ0cjVKbFRJQjc4X2pwaTZXOWdEQ3c%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aMGNqVktiRlJKUWpjNFgycHdhVFpYT1dkRVEzYxAB!2m1!1s0x0:0x30ce1219fc2ae87!3m1!1s2@1:CAIQACodChtycF9oOnZ0cjVKbFRJQjc4X2pwaTZXOWdEQ3c%7C%7C?hl=id"
+      },
+      {
+        "id": 136,
+        "author_name": "Bilal Nafi",
+        "name": "Bilal Nafi",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI-0LZGN5rP61dIrLtIUN4DgLfMLCFWfAConYJCptgU3ZhbxA=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocI-0LZGN5rP61dIrLtIUN4DgLfMLCFWfAConYJCptgU3ZhbxA=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "pelayanan oke banget kamar bersih intinya puas banget dah",
+        "text": "pelayanan oke banget kamar bersih intinya puas banget dah",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-22T12:24:14.873Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pWSGNsQktXRVExU0dOMVIwWk1ORTlWZW1FeGFWRRAB!2m1!1s0x0:0x30ce1219fc2ae87!3m1!1s2@1:CAIQACodChtycF9oOjVHclBKWEQ1SGN1R0ZMNE9VemExaVE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pWSGNsQktXRVExU0dOMVIwWk1ORTlWZW1FeGFWRRAB!2m1!1s0x0:0x30ce1219fc2ae87!3m1!1s2@1:CAIQACodChtycF9oOjVHclBKWEQ1SGN1R0ZMNE9VemExaVE%7C%7C?hl=id"
+      },
+      {
+        "id": 135,
+        "author_name": "Keisya Putri",
+        "name": "Keisya Putri",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIZvp8tkPwGZXG7SnzD9FjIrfWhEC_m96RpfDNslmGKwfMftg=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocIZvp8tkPwGZXG7SnzD9FjIrfWhEC_m96RpfDNslmGKwfMftg=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "kamar nya bagus, pokonya tidur nyenyak deh, lokasi nya juga strategis",
+        "text": "kamar nya bagus, pokonya tidur nyenyak deh, lokasi nya juga strategis",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-22T12:34:42.743Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xoQmFHOUVSSGRMZGs5NFdESk1iblkyY1RGZmNFRRAB!2m1!1s0x0:0x30ce1219fc2ae87!3m1!1s2@1:CAIQACodChtycF9oOlhBaG9ERHdLdk94WDJMbnY2cTFfcEE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xoQmFHOUVSSGRMZGs5NFdESk1iblkyY1RGZmNFRRAB!2m1!1s0x0:0x30ce1219fc2ae87!3m1!1s2@1:CAIQACodChtycF9oOlhBaG9ERHdLdk94WDJMbnY2cTFfcEE%7C%7C?hl=id"
+      },
+      {
+        "id": 134,
+        "author_name": "Daffa Khairul imam",
+        "name": "Daffa Khairul imam",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUnGWuEtSkenqwIxpKOWIxawBogfJEjftxJ8oDDLambjqouomqR=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUnGWuEtSkenqwIxpKOWIxawBogfJEjftxJ8oDDLambjqouomqR=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "lokasi nya strategis, layanan villa nya juga memuaskan dan sopan sopan penjaga nya, cocok buat acara keluarga, kapan kapan saya bakal kesini lagi",
+        "text": "lokasi nya strategis, layanan villa nya juga memuaskan dan sopan sopan penjaga nya, cocok buat acara keluarga, kapan kapan saya bakal kesini lagi",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-22T12:43:03.705Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25saVdtMVVaakZmTUdwbVkyaE5NV3hGZG0xRFozYxAB!2m1!1s0x0:0x30ce1219fc2ae87!3m1!1s2@1:CAIQACodChtycF9oOnliWm1UZjFfMGpmY2hNMWxFdm1DZ3c%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25saVdtMVVaakZmTUdwbVkyaE5NV3hGZG0xRFozYxAB!2m1!1s0x0:0x30ce1219fc2ae87!3m1!1s2@1:CAIQACodChtycF9oOnliWm1UZjFfMGpmY2hNMWxFdm1DZ3c%7C%7C?hl=id"
+      },
+      {
+        "id": 133,
+        "author_name": "fitri miyanto",
+        "name": "fitri miyanto",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjX6DcHU-JQN6MXImMCo5Ul_GpM7KPFMq_5oanTEorURliOXBsqU=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjX6DcHU-JQN6MXImMCo5Ul_GpM7KPFMq_5oanTEorURliOXBsqU=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Recommended buat acara keluarga besar ataupun kumpul temen2\nResponsif\nDeket Curug Cilember\nCari makan lumayan gampang\nDeket masjid parkiran lega muat bus gede",
+        "text": "Recommended buat acara keluarga besar ataupun kumpul temen2\nResponsif\nDeket Curug Cilember\nCari makan lumayan gampang\nDeket masjid parkiran lega muat bus gede",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-24T07:09:50.833Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25NeFNYRXlVMFZrY2trdFpGUktOR1pMVFhGbWRXYxAB!2m1!1s0x0:0x30ce1219fc2ae87!3m1!1s2@1:CAIQACodChtycF9oOnMxSXEyU0VkckktZFRKNGZLTXFmdWc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25NeFNYRXlVMFZrY2trdFpGUktOR1pMVFhGbWRXYxAB!2m1!1s0x0:0x30ce1219fc2ae87!3m1!1s2@1:CAIQACodChtycF9oOnMxSXEyU0VkckktZFRKNGZLTXFmdWc%7C%7C?hl=id"
+      }
+    ],
+    "kelebihan": [],
+    "kekurangan": [],
+    "seo_title": "Mamang Aldi 1 (7 Kamar)",
+    "seo_description": "Villa mewah dan luas dengan 7 kamar tidur dan 7 kamar mandi di Puncak. Dilengkapi kolam renang pribadi, billiard, karaoke, Netflix, rooftop dengan pemandangan pegunungan asri, living room luas, dan area parkir hingga 10 mobil. Pilihan sempurna untuk reuni keluarga besar, acara kantor, atau rombongan gathering.",
+    "airbnb_link": "https://www.airbnb.co.id/rooms/794053599032939468/amenities?source_impression_id=p3_1789294451_P33Kpm3QYxEeQjgx",
+    "thumbnail": "/images/villas/elhafz-1/gallery-01.webp",
+    "media": {
+      "gallery": [
+        "/images/villas/elhafz-1/gallery-01.webp",
+        "/images/villas/elhafz-1/gallery-02.webp",
+        "/images/villas/elhafz-1/gallery-03.webp",
+        "/images/villas/elhafz-1/gallery-04.webp",
+        "/images/villas/elhafz-1/gallery-05.webp",
+        "/images/villas/elhafz-1/gallery-06.webp",
+        "/images/villas/elhafz-1/gallery-07.webp",
+        "/images/villas/elhafz-1/gallery-08.webp"
+      ],
+      "thumbnail": "/images/villas/elhafz-1/gallery-01.webp",
+      "cover_image": {
+        "id": 1,
+        "title": "Mamang Aldi 1 (7 Kamar) foto 1",
+        "image_url": "/images/villas/elhafz-1/gallery-01.webp",
+        "category": "pool"
+      }
+    },
+    "gallery_images": [
+      {
+        "id": 1,
+        "title": "Mamang Aldi 1 (7 Kamar) foto 1",
+        "altText": "Mamang Aldi 1 (7 Kamar) foto 1",
+        "category": "pool",
+        "imageUrl": "/images/villas/elhafz-1/gallery-01.webp",
+        "thumbnailUrl": "/images/villas/elhafz-1/gallery-01.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-1/gallery-01.webp",
+          "medium": "/images/villas/elhafz-1/gallery-01.webp",
+          "high": "/images/villas/elhafz-1/gallery-01.webp",
+          "original": "/images/villas/elhafz-1/gallery-01.webp"
+        }
+      },
+      {
+        "id": 2,
+        "title": "Mamang Aldi 1 (7 Kamar) foto 2",
+        "altText": "Mamang Aldi 1 (7 Kamar) foto 2",
+        "category": "bedroom",
+        "imageUrl": "/images/villas/elhafz-1/gallery-02.webp",
+        "thumbnailUrl": "/images/villas/elhafz-1/gallery-02.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-1/gallery-02.webp",
+          "medium": "/images/villas/elhafz-1/gallery-02.webp",
+          "high": "/images/villas/elhafz-1/gallery-02.webp",
+          "original": "/images/villas/elhafz-1/gallery-02.webp"
+        }
+      },
+      {
+        "id": 3,
+        "title": "Mamang Aldi 1 (7 Kamar) foto 3",
+        "altText": "Mamang Aldi 1 (7 Kamar) foto 3",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-1/gallery-03.webp",
+        "thumbnailUrl": "/images/villas/elhafz-1/gallery-03.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-1/gallery-03.webp",
+          "medium": "/images/villas/elhafz-1/gallery-03.webp",
+          "high": "/images/villas/elhafz-1/gallery-03.webp",
+          "original": "/images/villas/elhafz-1/gallery-03.webp"
+        }
+      },
+      {
+        "id": 4,
+        "title": "Mamang Aldi 1 (7 Kamar) foto 4",
+        "altText": "Mamang Aldi 1 (7 Kamar) foto 4",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-1/gallery-04.webp",
+        "thumbnailUrl": "/images/villas/elhafz-1/gallery-04.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-1/gallery-04.webp",
+          "medium": "/images/villas/elhafz-1/gallery-04.webp",
+          "high": "/images/villas/elhafz-1/gallery-04.webp",
+          "original": "/images/villas/elhafz-1/gallery-04.webp"
+        }
+      },
+      {
+        "id": 5,
+        "title": "Mamang Aldi 1 (7 Kamar) foto 5",
+        "altText": "Mamang Aldi 1 (7 Kamar) foto 5",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-1/gallery-05.webp",
+        "thumbnailUrl": "/images/villas/elhafz-1/gallery-05.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-1/gallery-05.webp",
+          "medium": "/images/villas/elhafz-1/gallery-05.webp",
+          "high": "/images/villas/elhafz-1/gallery-05.webp",
+          "original": "/images/villas/elhafz-1/gallery-05.webp"
+        }
+      },
+      {
+        "id": 6,
+        "title": "Mamang Aldi 1 (7 Kamar) foto 6",
+        "altText": "Mamang Aldi 1 (7 Kamar) foto 6",
+        "category": "pool",
+        "imageUrl": "/images/villas/elhafz-1/gallery-06.webp",
+        "thumbnailUrl": "/images/villas/elhafz-1/gallery-06.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-1/gallery-06.webp",
+          "medium": "/images/villas/elhafz-1/gallery-06.webp",
+          "high": "/images/villas/elhafz-1/gallery-06.webp",
+          "original": "/images/villas/elhafz-1/gallery-06.webp"
+        }
+      },
+      {
+        "id": 7,
+        "title": "Mamang Aldi 1 (7 Kamar) foto 7",
+        "altText": "Mamang Aldi 1 (7 Kamar) foto 7",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-1/gallery-07.webp",
+        "thumbnailUrl": "/images/villas/elhafz-1/gallery-07.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-1/gallery-07.webp",
+          "medium": "/images/villas/elhafz-1/gallery-07.webp",
+          "high": "/images/villas/elhafz-1/gallery-07.webp",
+          "original": "/images/villas/elhafz-1/gallery-07.webp"
+        }
+      },
+      {
+        "id": 8,
+        "title": "Mamang Aldi 1 (7 Kamar) foto 8",
+        "altText": "Mamang Aldi 1 (7 Kamar) foto 8",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-1/gallery-08.webp",
+        "thumbnailUrl": "/images/villas/elhafz-1/gallery-08.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-1/gallery-08.webp",
+          "medium": "/images/villas/elhafz-1/gallery-08.webp",
+          "high": "/images/villas/elhafz-1/gallery-08.webp",
+          "original": "/images/villas/elhafz-1/gallery-08.webp"
+        }
+      }
+    ],
+    "pricing": {
+      "weekday": 2500000,
+      "friday": 3000000,
+      "weekend": 4500000,
+      "discounts": []
+    },
+    "diskon": [],
+    "discounts": [],
+    "public_base_price": {
+      "price_weekday": 2500000,
+      "price_friday": 3000000,
+      "price_weekend": 4500000
+    },
+    "base_price": {
+      "price_weekday": 2500000,
+      "price_friday": 3000000,
+      "price_weekend": 4500000
+    },
+    "prices": {
+      "prices_minggu_kamis": 2500000,
+      "prices_jumat": 3000000,
+      "prices_sabtu": 4500000
+    },
+    "harga_minggu_kamis": 2500000,
+    "harga_jumat": 3000000,
+    "harga_sabtu": 4500000,
+    "price_weekday": 2500000,
+    "price_friday": 3000000,
+    "price_weekend": 4500000,
+    "summaryPrice": 2500000,
+    "summaryOriginalPrice": 2500000,
+    "property_type": "villa",
+    "timezone": "Asia/Jakarta",
+    "kapasitas": 40,
+    "kapasitas_max": 40,
+    "kapasitas_rekomendasi": 40,
+    "biaya_extrabed": 0,
+    "max_extrabed": 0,
+    "rooms": [],
+    "room_configurations": [],
+    "bed_configuration": [
+      {
+        "type": "double",
+        "count": 1,
+        "size": "120x200cm"
+      }
+    ],
+    "alamat": "Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "address": "Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "maps_text": "Villa El Hafz",
+    "gmaps_text": "Villa El Hafz",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20El%20Hafz&query_place_id=ChIJFR4mZYi3aS4Rh67CnyHhDAM",
+    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20El%20Hafz&query_place_id=ChIJFR4mZYi3aS4Rh67CnyHhDAM",
+    "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.8529447703872!2d106.93601387475456!3d-6.665138993329799!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b78865261e15%3A0x30ce1219fc2ae87!2sVilla%20El%20Hafz!5e0!3m2!1sid!2sus!4v1789233159421!5m2!1sid!2sus\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+    "latitude": "-6.66513900",
+    "longitude": "106.93858880",
+    "dari_jalan_utama": "",
+    "distance_from_main_road": "",
+    "parkir": "",
+    "parking": "",
+    "parking_cars": 0,
+    "parking_motorcycles": 0,
+    "parkir_mobil": 0,
+    "parkir_motor": 0,
+    "pemandangan": "",
+    "view_type": "",
+    "pool_type": "none",
+    "pool_length": "8.00",
+    "pool_width": "4.00",
+    "pool_depth_shallow": "90",
+    "pool_depth_deep": "150",
+    "pool_rules": "",
+    "floaties_included": false,
+    "floaties_is_free": true,
+    "floaties_fee": 0,
+    "luas_total": "",
+    "total_area": "",
+    "jumlah_bangunan": "1",
+    "building_count": "1",
+    "jumlah_lantai": "1",
+    "floor_count": "1",
+    "bedroom": 7,
+    "bathroom": 7,
+    "private_pool": true,
+    "wifi": true,
+    "kitchen_set": true,
+    "karaoke": true,
+    "water_heater": true,
+    "alat_bbq": true,
+    "biliard": true,
+    "tenis": false,
+    "gathering_space": true,
+    "playground": false,
+    "floaties": true,
+    "smart_tv": true,
+    "rooftop": false,
+    "mountain_view": false,
+    "custom_amenities": [],
+    "custom_facilities": [],
+    "checkin_time": "14:00",
+    "checkout_time": "12:00",
+    "pic_name": "",
+    "pic_phone": "",
+    "house_rules": "",
+    "cancellation_policy": "",
+    "additional": "Setiap pemesanan di properti ini mendapatkan voucher diskon 10% untuk makan & minum di Kopi Nu Sae Puncak (1x per masa menginap).",
+    "additional_notes": "Setiap pemesanan di properti ini mendapatkan voucher diskon 10% untuk makan & minum di Kopi Nu Sae Puncak (1x per masa menginap).",
+    "tentang_villa": "Villa mewah dan luas dengan 7 kamar tidur dan 7 kamar mandi di Puncak. Dilengkapi kolam renang pribadi, billiard, karaoke, Netflix, rooftop dengan pemandangan pegunungan asri, living room luas, dan area parkir hingga 10 mobil. Pilihan sempurna untuk reuni keluarga besar, acara kantor, atau rombongan gathering.",
+    "location": {
+      "area": "Puncak",
+      "city": "Puncak",
+      "regency": "Bogor",
+      "address": "Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+      "maps_text": "Villa El Hafz",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20El%20Hafz&query_place_id=ChIJFR4mZYi3aS4Rh67CnyHhDAM",
+      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20El%20Hafz&query_place_id=ChIJFR4mZYi3aS4Rh67CnyHhDAM",
+      "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.8529447703872!2d106.93601387475456!3d-6.665138993329799!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b78865261e15%3A0x30ce1219fc2ae87!2sVilla%20El%20Hafz!5e0!3m2!1sid!2sus!4v1789233159421!5m2!1sid!2sus\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+      "latitude": "-6.66513900",
+      "longitude": "106.93858880",
+      "dari_jalan_utama": "",
+      "parkir": "",
+      "parking": "",
+      "parking_cars": 0,
+      "parking_motorcycles": 0,
+      "pemandangan": "",
+      "view_type": ""
+    },
+    "pool": {
+      "type": "none",
+      "length": "8.00",
+      "width": "4.00",
+      "depth_shallow": "90",
+      "depth_deep": "150",
+      "rules": "",
+      "floaties_included": false,
+      "floaties_is_free": true,
+      "floaties_fee": 0
+    },
+    "property": {
+      "jumlah_bangunan": "1",
+      "luas_total": null,
+      "jumlah_lantai": "1",
+      "detail_lantai": [],
+      "rooms": []
+    },
+    "amenities": {
+      "private_pool": true,
+      "karaoke": true,
+      "wifi": true,
+      "water_heater": true,
+      "kitchen_set": true,
+      "alat_bbq": true,
+      "biliard": true,
+      "gathering_space": true,
+      "floaties": true,
+      "smart_tv": true
+    },
+    "operational": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "operations": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "rules": {
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": "Setiap pemesanan di properti ini mendapatkan voucher diskon 10% untuk makan & minum di Kopi Nu Sae Puncak (1x per masa menginap)."
+    },
+    "details": {
+      "about": "Villa mewah dan luas dengan 7 kamar tidur dan 7 kamar mandi di Puncak. Dilengkapi kolam renang pribadi, billiard, karaoke, Netflix, rooftop dengan pemandangan pegunungan asri, living room luas, dan area parkir hingga 10 mobil. Pilihan sempurna untuk reuni keluarga besar, acara kantor, atau rombongan gathering.",
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": "Setiap pemesanan di properti ini mendapatkan voucher diskon 10% untuk makan & minum di Kopi Nu Sae Puncak (1x per masa menginap)."
+    },
+    "capacity_detail": {
+      "default_capacity": 40,
+      "recommended_guests": 40,
+      "max_guests": 40,
+      "extra_bed_capacity": 0,
+      "extra_bed_fee": 0
+    },
+    "reviewCount": 165,
+    "info": {
+      "rating": "4.50",
+      "review_count": 165
+    },
+    "bookedDates": [
+      "2026-09-10",
+      "2026-09-11",
+      "2026-09-12",
+      "2026-09-13",
+      "2026-09-20",
+      "2026-09-25",
+      "2026-09-26",
+      "2026-09-27",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-09-04",
+      "2026-09-05",
+      "2026-09-06",
+      "2026-09-08",
+      "2026-09-15",
+      "2026-09-18",
+      "2026-09-19"
+    ],
+    "booked_dates": [
+      "2026-09-10",
+      "2026-09-11",
+      "2026-09-12",
+      "2026-09-13",
+      "2026-09-20",
+      "2026-09-25",
+      "2026-09-26",
+      "2026-09-27",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-09-04",
+      "2026-09-05",
+      "2026-09-06",
+      "2026-09-08",
+      "2026-09-15",
+      "2026-09-18",
+      "2026-09-19"
+    ],
+    "maintenanceDates": [
+      "2026-09-09",
+      "2026-10-15",
+      "2026-10-16",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-09-01",
+      "2026-09-02",
+      "2026-09-03",
+      "2026-09-07",
+      "2026-10-17"
+    ],
+    "maintenance_dates": [
+      "2026-09-09",
+      "2026-10-15",
+      "2026-10-16",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-09-01",
+      "2026-09-02",
+      "2026-09-03",
+      "2026-09-07",
+      "2026-10-17"
+    ],
+    "unavailable_dates": [
+      "2026-09-09",
+      "2026-09-10",
+      "2026-09-11",
+      "2026-09-12",
+      "2026-09-13",
+      "2026-09-20",
+      "2026-09-25",
+      "2026-09-26",
+      "2026-09-27",
+      "2026-10-15",
+      "2026-10-16",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-09-01",
+      "2026-09-02",
+      "2026-09-03",
+      "2026-09-04",
+      "2026-09-05",
+      "2026-09-06",
+      "2026-09-07",
+      "2026-09-08",
+      "2026-09-15",
+      "2026-09-18",
+      "2026-09-19",
+      "2026-10-17"
+    ],
+    "unavailable_details": [
+      {
+        "date": "2026-09-09",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Maintenance"
+      },
+      {
+        "date": "2026-09-10",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-11",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-12",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-13",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-20",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-25",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-26",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-27",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-10-15",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Perbaikan Kolam Renang"
+      },
+      {
+        "date": "2026-10-16",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Perbaikan Kolam Renang"
+      },
+      {
+        "date": "2026-11-20",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Kuras Kolam Renang"
+      },
+      {
+        "date": "2026-11-21",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Kuras Kolam Renang"
+      },
+      {
+        "date": "2026-11-25",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Tutup Acara Owner"
+      },
+      {
+        "date": "2026-11-26",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Tutup Acara Owner"
+      },
+      {
+        "date": "2026-12-13",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: Maintenance"
+      },
+      {
+        "date": "2026-12-14",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: Maintenance"
+      },
+      {
+        "date": "2026-09-01",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Maintenance"
+      },
+      {
+        "date": "2026-09-02",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Maintenance"
+      },
+      {
+        "date": "2026-09-03",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Maintenance"
+      },
+      {
+        "date": "2026-09-04",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-05",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-06",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-07",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Maintenance"
+      },
+      {
+        "date": "2026-09-08",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-15",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-18",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-09-19",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual"
+      },
+      {
+        "date": "2026-10-17",
+        "reason": "maintenance",
+        "notes": "[MAINTENANCE] Mamang Aldi: [MAINTENANCE] Mamang Aldi: Perbaikan Kolam Renang"
+      }
+    ],
+    "faqs": [],
+    "airbnb_url": "https://www.airbnb.co.id/rooms/794053599032939468/amenities?source_impression_id=p3_1789294451_P33Kpm3QYxEeQjgx",
+    "ical_url": "",
+    "ical_export_url": "/api/v1/calendar/ical/elhafz-1.ics",
+    "ota_channels": [],
+    "lastCalendarUpdate": "2026-09-15T11:12:09.700Z",
+    "last_calendar_update": "2026-09-15T11:12:09.700Z",
+    "updated_at": "2026-09-15T11:12:09.700Z"
+  },
+  {
+    "id": "elhafz-2",
+    "numeric_id": 2,
+    "uuid": "dff648ea-6916-485c-83fa-ff9b1c068303",
+    "slug": "elhafz-2",
+    "name": "Mamang Aldi 2",
+    "description": "Villa modern, nyaman dan privat dengan 3 kamar tidur dan 4 kamar mandi. Dilengkapi kolam renang pribadi, meja billiard, karaoke, Netflix, wifi kencang, water heater, ruang santai hangout space kekinian, dan sistem keamanan CCTV 24 jam. Pas untuk liburan keluarga atau teman 12-15 orang.",
+    "category": "villa",
+    "capacity": 15,
+    "max_capacity": 15,
+    "recommended_guests": 15,
+    "extra_bed_capacity": 0,
+    "extra_bed_fee": 0,
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "isFeatured": true,
+    "isActive": true,
+    "rating": "3.90",
+    "review_count": 48,
+    "reviews_count": 48,
+    "reviews": [
+      {
+        "id": 104,
+        "author_name": "Novela Tha",
+        "name": "Novela Tha",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU9HthnEBFGHAkR1VTM4F9ORnczeoLq5XZvugu_7hGnSl_Ca6c=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjU9HthnEBFGHAkR1VTM4F9ORnczeoLq5XZvugu_7hGnSl_Ca6c=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Trima kasih  vila elhafz2...tempat nyaman,aman,bersih,wangi,kolam nya jg bersih..smua fasilitas aman...klo ada kesempatan sy balik lg...",
+        "text": "Trima kasih  vila elhafz2...tempat nyaman,aman,bersih,wangi,kolam nya jg bersih..smua fasilitas aman...klo ada kesempatan sy balik lg...",
+        "review_date": "sebulan lalu",
+        "publishAt": "sebulan lalu",
+        "published_at_date": "2026-08-06T07:08:15.466Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pVNVQwUkhSblZUVFVKeVRUUnhRMlZGYVRkTVlrRRAB!2m1!1s0x0:0x9bcb1b14c88c02fa!3m1!1s2@1:CAIQACodChtycF9oOjU5T0RHRnVTTUJyTTRxQ2VFaTdMYkE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pVNVQwUkhSblZUVFVKeVRUUnhRMlZGYVRkTVlrRRAB!2m1!1s0x0:0x9bcb1b14c88c02fa!3m1!1s2@1:CAIQACodChtycF9oOjU5T0RHRnVTTUJyTTRxQ2VFaTdMYkE%7C%7C?hl=id"
+      },
+      {
+        "id": 103,
+        "author_name": "Daffa Khairul imam",
+        "name": "Daffa Khairul imam",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUnGWuEtSkenqwIxpKOWIxawBogfJEjftxJ8oDDLambjqouomqR=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUnGWuEtSkenqwIxpKOWIxawBogfJEjftxJ8oDDLambjqouomqR=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "okee banget villa jujur mau ke sini lagii, sangat bersihh dann enak view nya",
+        "text": "okee banget villa jujur mau ke sini lagii, sangat bersihh dann enak view nya",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-22T12:50:14.449Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wcU5HVkVXSHBMVG5remRDMWtXWFpGZDJ0SmRWRRAB!2m1!1s0x0:0x9bcb1b14c88c02fa!3m1!1s2@1:CAIQACodChtycF9oOmpqNGVEWHpLTnkzdC1kWXZFd2tJdVE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wcU5HVkVXSHBMVG5remRDMWtXWFpGZDJ0SmRWRRAB!2m1!1s0x0:0x9bcb1b14c88c02fa!3m1!1s2@1:CAIQACodChtycF9oOmpqNGVEWHpLTnkzdC1kWXZFd2tJdVE%7C%7C?hl=id"
+      },
+      {
+        "id": 102,
+        "author_name": "Keisya Putri",
+        "name": "Keisya Putri",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIZvp8tkPwGZXG7SnzD9FjIrfWhEC_m96RpfDNslmGKwfMftg=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocIZvp8tkPwGZXG7SnzD9FjIrfWhEC_m96RpfDNslmGKwfMftg=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "ini tepat rekomendasi banget buat barudak barudak, karena apa? VILLA NYA BERKELAS BOSS",
+        "text": "ini tepat rekomendasi banget buat barudak barudak, karena apa? VILLA NYA BERKELAS BOSS",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-22T12:27:29.775Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xVMGVVVjVSV05WYTI1aWQxTXdNWEkyTFhrdGVtYxAB!2m1!1s0x0:0x9bcb1b14c88c02fa!3m1!1s2@1:CAIQACodChtycF9oOlU0eUV5RWNVa25id1MwMXI2LXktemc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xVMGVVVjVSV05WYTI1aWQxTXdNWEkyTFhrdGVtYxAB!2m1!1s0x0:0x9bcb1b14c88c02fa!3m1!1s2@1:CAIQACodChtycF9oOlU0eUV5RWNVa25id1MwMXI2LXktemc%7C%7C?hl=id"
+      },
+      {
+        "id": 101,
+        "author_name": "Erlangga Syarif",
+        "name": "Erlangga Syarif",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ3ZPn4qd6YyS5VwHZhZEnNMgzfrBGCA8SpuCrA8YhUSe-RcQ=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocJ3ZPn4qd6YyS5VwHZhZEnNMgzfrBGCA8SpuCrA8YhUSe-RcQ=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "villa nya enak banget nyaman dan ga ngeboseninn pokonyaa ajib pisann euyy🥵🥵",
+        "text": "villa nya enak banget nyaman dan ga ngeboseninn pokonyaa ajib pisann euyy🥵🥵",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-22T12:27:28.077Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pkbFUwRnFaMjlMVEd4NVEwTmtXVTlRZERadU5tYxAB!2m1!1s0x0:0x9bcb1b14c88c02fa!3m1!1s2@1:CAIQACodChtycF9oOjdlU0FqZ29LTGx5Q0NkWU9QdDZuNmc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pkbFUwRnFaMjlMVEd4NVEwTmtXVTlRZERadU5tYxAB!2m1!1s0x0:0x9bcb1b14c88c02fa!3m1!1s2@1:CAIQACodChtycF9oOjdlU0FqZ29LTGx5Q0NkWU9QdDZuNmc%7C%7C?hl=id"
+      },
+      {
+        "id": 100,
+        "author_name": "Bilal Nafi",
+        "name": "Bilal Nafi",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI-0LZGN5rP61dIrLtIUN4DgLfMLCFWfAConYJCptgU3ZhbxA=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocI-0LZGN5rP61dIrLtIUN4DgLfMLCFWfAConYJCptgU3ZhbxA=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "bagus banget",
+        "text": "bagus banget",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-22T12:22:15.210Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25GellsRTNNM0JVUW1OSFpIWkVOV1ZOZWkxUldVRRAB!2m1!1s0x0:0x9bcb1b14c88c02fa!3m1!1s2@1:CAIQACodChtycF9oOnFzYlE3M3BUQmNHZHZENWVNei1RWUE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25GellsRTNNM0JVUW1OSFpIWkVOV1ZOZWkxUldVRRAB!2m1!1s0x0:0x9bcb1b14c88c02fa!3m1!1s2@1:CAIQACodChtycF9oOnFzYlE3M3BUQmNHZHZENWVNei1RWUE%7C%7C?hl=id"
+      }
+    ],
+    "kelebihan": [],
+    "kekurangan": [],
+    "seo_title": "Mamang Aldi 2",
+    "seo_description": "Villa modern, nyaman dan privat dengan 3 kamar tidur dan 4 kamar mandi. Dilengkapi kolam renang pribadi, meja billiard, karaoke, Netflix, wifi kencang, water heater, ruang santai hangout space kekinian, dan sistem keamanan CCTV 24 jam. Pas untuk liburan keluarga atau teman 12-15 orang.",
+    "airbnb_link": "",
+    "thumbnail": "/images/villas/elhafz-2/gallery-01.webp",
+    "media": {
+      "gallery": [
+        "/images/villas/elhafz-2/gallery-01.webp",
+        "/images/villas/elhafz-2/gallery-02.webp",
+        "/images/villas/elhafz-2/gallery-03.webp",
+        "/images/villas/elhafz-2/gallery-04.webp",
+        "/images/villas/elhafz-2/gallery-05.webp",
+        "/images/villas/elhafz-2/gallery-06.webp",
+        "/images/villas/elhafz-2/gallery-07.webp",
+        "/images/villas/elhafz-2/gallery-08.webp",
+        "/images/villas/elhafz-2/gallery-09.webp",
+        "/images/villas/elhafz-2/gallery-10.webp"
+      ],
+      "thumbnail": "/images/villas/elhafz-2/gallery-01.webp",
+      "cover_image": {
+        "id": 9,
+        "title": "Mamang Aldi 2 foto 1",
+        "image_url": "/images/villas/elhafz-2/gallery-01.webp",
+        "category": "pool"
+      }
+    },
+    "gallery_images": [
+      {
+        "id": 9,
+        "title": "Mamang Aldi 2 foto 1",
+        "altText": "Mamang Aldi 2 foto 1",
+        "category": "pool",
+        "imageUrl": "/images/villas/elhafz-2/gallery-01.webp",
+        "thumbnailUrl": "/images/villas/elhafz-2/gallery-01.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-2/gallery-01.webp",
+          "medium": "/images/villas/elhafz-2/gallery-01.webp",
+          "high": "/images/villas/elhafz-2/gallery-01.webp",
+          "original": "/images/villas/elhafz-2/gallery-01.webp"
+        }
+      },
+      {
+        "id": 10,
+        "title": "Mamang Aldi 2 foto 2",
+        "altText": "Mamang Aldi 2 foto 2",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-2/gallery-02.webp",
+        "thumbnailUrl": "/images/villas/elhafz-2/gallery-02.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-2/gallery-02.webp",
+          "medium": "/images/villas/elhafz-2/gallery-02.webp",
+          "high": "/images/villas/elhafz-2/gallery-02.webp",
+          "original": "/images/villas/elhafz-2/gallery-02.webp"
+        }
+      },
+      {
+        "id": 11,
+        "title": "Mamang Aldi 2 foto 3",
+        "altText": "Mamang Aldi 2 foto 3",
+        "category": "bedroom",
+        "imageUrl": "/images/villas/elhafz-2/gallery-03.webp",
+        "thumbnailUrl": "/images/villas/elhafz-2/gallery-03.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-2/gallery-03.webp",
+          "medium": "/images/villas/elhafz-2/gallery-03.webp",
+          "high": "/images/villas/elhafz-2/gallery-03.webp",
+          "original": "/images/villas/elhafz-2/gallery-03.webp"
+        }
+      },
+      {
+        "id": 12,
+        "title": "Mamang Aldi 2 foto 4",
+        "altText": "Mamang Aldi 2 foto 4",
+        "category": "kitchen",
+        "imageUrl": "/images/villas/elhafz-2/gallery-04.webp",
+        "thumbnailUrl": "/images/villas/elhafz-2/gallery-04.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-2/gallery-04.webp",
+          "medium": "/images/villas/elhafz-2/gallery-04.webp",
+          "high": "/images/villas/elhafz-2/gallery-04.webp",
+          "original": "/images/villas/elhafz-2/gallery-04.webp"
+        }
+      },
+      {
+        "id": 13,
+        "title": "Mamang Aldi 2 foto 5",
+        "altText": "Mamang Aldi 2 foto 5",
+        "category": "bedroom",
+        "imageUrl": "/images/villas/elhafz-2/gallery-05.webp",
+        "thumbnailUrl": "/images/villas/elhafz-2/gallery-05.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-2/gallery-05.webp",
+          "medium": "/images/villas/elhafz-2/gallery-05.webp",
+          "high": "/images/villas/elhafz-2/gallery-05.webp",
+          "original": "/images/villas/elhafz-2/gallery-05.webp"
+        }
+      },
+      {
+        "id": 14,
+        "title": "Mamang Aldi 2 foto 6",
+        "altText": "Mamang Aldi 2 foto 6",
+        "category": "pool",
+        "imageUrl": "/images/villas/elhafz-2/gallery-06.webp",
+        "thumbnailUrl": "/images/villas/elhafz-2/gallery-06.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-2/gallery-06.webp",
+          "medium": "/images/villas/elhafz-2/gallery-06.webp",
+          "high": "/images/villas/elhafz-2/gallery-06.webp",
+          "original": "/images/villas/elhafz-2/gallery-06.webp"
+        }
+      },
+      {
+        "id": 15,
+        "title": "Mamang Aldi 2 foto 7",
+        "altText": "Mamang Aldi 2 foto 7",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-2/gallery-07.webp",
+        "thumbnailUrl": "/images/villas/elhafz-2/gallery-07.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-2/gallery-07.webp",
+          "medium": "/images/villas/elhafz-2/gallery-07.webp",
+          "high": "/images/villas/elhafz-2/gallery-07.webp",
+          "original": "/images/villas/elhafz-2/gallery-07.webp"
+        }
+      },
+      {
+        "id": 16,
+        "title": "Mamang Aldi 2 foto 8",
+        "altText": "Mamang Aldi 2 foto 8",
+        "category": "bedroom",
+        "imageUrl": "/images/villas/elhafz-2/gallery-08.webp",
+        "thumbnailUrl": "/images/villas/elhafz-2/gallery-08.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-2/gallery-08.webp",
+          "medium": "/images/villas/elhafz-2/gallery-08.webp",
+          "high": "/images/villas/elhafz-2/gallery-08.webp",
+          "original": "/images/villas/elhafz-2/gallery-08.webp"
+        }
+      },
+      {
+        "id": 17,
+        "title": "Mamang Aldi 2 foto 9",
+        "altText": "Mamang Aldi 2 foto 9",
+        "category": "other",
+        "imageUrl": "/images/villas/elhafz-2/gallery-09.webp",
+        "thumbnailUrl": "/images/villas/elhafz-2/gallery-09.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-2/gallery-09.webp",
+          "medium": "/images/villas/elhafz-2/gallery-09.webp",
+          "high": "/images/villas/elhafz-2/gallery-09.webp",
+          "original": "/images/villas/elhafz-2/gallery-09.webp"
+        }
+      },
+      {
+        "id": 18,
+        "title": "Mamang Aldi 2 foto 10",
+        "altText": "Mamang Aldi 2 foto 10",
+        "category": "pool",
+        "imageUrl": "/images/villas/elhafz-2/gallery-10.webp",
+        "thumbnailUrl": "/images/villas/elhafz-2/gallery-10.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-2/gallery-10.webp",
+          "medium": "/images/villas/elhafz-2/gallery-10.webp",
+          "high": "/images/villas/elhafz-2/gallery-10.webp",
+          "original": "/images/villas/elhafz-2/gallery-10.webp"
+        }
+      }
+    ],
+    "pricing": {
+      "weekday": 1450000,
+      "friday": 1950000,
+      "weekend": 2750000,
+      "discounts": []
+    },
+    "diskon": [],
+    "discounts": [],
+    "public_base_price": {
+      "price_weekday": 1450000,
+      "price_friday": 1950000,
+      "price_weekend": 2750000
+    },
+    "base_price": {
+      "price_weekday": 1450000,
+      "price_friday": 1950000,
+      "price_weekend": 2750000
+    },
+    "prices": {
+      "prices_minggu_kamis": 1450000,
+      "prices_jumat": 1950000,
+      "prices_sabtu": 2750000
+    },
+    "harga_minggu_kamis": 1450000,
+    "harga_jumat": 1950000,
+    "harga_sabtu": 2750000,
+    "price_weekday": 1450000,
+    "price_friday": 1950000,
+    "price_weekend": 2750000,
+    "summaryPrice": 1450000,
+    "summaryOriginalPrice": 1450000,
+    "property_type": "villa",
+    "timezone": "Asia/Jakarta",
+    "kapasitas": 15,
+    "kapasitas_max": 15,
+    "kapasitas_rekomendasi": 15,
+    "biaya_extrabed": 0,
+    "max_extrabed": 0,
+    "rooms": [],
+    "room_configurations": [],
+    "bed_configuration": [
+      {
+        "type": "double",
+        "count": 1,
+        "size": "120x200cm"
+      }
+    ],
+    "alamat": "8WPQ+4G7, Jl. Jogjogan, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "address": "8WPQ+4G7, Jl. Jogjogan, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "maps_text": "Mamang Aldi2",
+    "gmaps_text": "Mamang Aldi2",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Elhafz2&query_place_id=ChIJiW-RfSC3aS4R-gKMyBQby5s",
+    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Elhafz2&query_place_id=ChIJiW-RfSC3aS4R-gKMyBQby5s",
+    "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.8561525560763!2d106.93619617475463!3d-6.664742093330212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b7207d916f89%3A0x9bcb1b14c88c02fa!2sVilla%20Elhafz2!5e0!3m2!1sid!2sus!4v1789233327609!5m2!1sid!2sus\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+    "latitude": "-6.66474210",
+    "longitude": "106.93877110",
+    "dari_jalan_utama": "",
+    "distance_from_main_road": "",
+    "parkir": "",
+    "parking": "",
+    "parking_cars": 0,
+    "parking_motorcycles": 0,
+    "parkir_mobil": 0,
+    "parkir_motor": 0,
+    "pemandangan": "",
+    "view_type": "",
+    "pool_type": "none",
+    "pool_length": "6.00",
+    "pool_width": "3.50",
+    "pool_depth_shallow": "80",
+    "pool_depth_deep": "140",
+    "pool_rules": "",
+    "floaties_included": false,
+    "floaties_is_free": true,
+    "floaties_fee": 0,
+    "luas_total": "",
+    "total_area": "",
+    "jumlah_bangunan": "1",
+    "building_count": "1",
+    "jumlah_lantai": "1",
+    "floor_count": "1",
+    "bedroom": 3,
+    "bathroom": 4,
+    "private_pool": true,
+    "wifi": true,
+    "kitchen_set": true,
+    "karaoke": true,
+    "water_heater": true,
+    "alat_bbq": true,
+    "biliard": true,
+    "tenis": false,
+    "gathering_space": true,
+    "playground": false,
+    "floaties": true,
+    "smart_tv": true,
+    "rooftop": false,
+    "mountain_view": false,
+    "custom_amenities": [],
+    "custom_facilities": [],
+    "checkin_time": "14:00",
+    "checkout_time": "12:00",
+    "pic_name": "",
+    "pic_phone": "",
+    "house_rules": "",
+    "cancellation_policy": "",
+    "additional": "",
+    "additional_notes": "",
+    "tentang_villa": "Villa modern, nyaman dan privat dengan 3 kamar tidur dan 4 kamar mandi. Dilengkapi kolam renang pribadi, meja billiard, karaoke, Netflix, wifi kencang, water heater, ruang santai hangout space kekinian, dan sistem keamanan CCTV 24 jam. Pas untuk liburan keluarga atau teman 12-15 orang.",
+    "location": {
+      "area": "Puncak",
+      "city": "Puncak",
+      "regency": "Bogor",
+      "address": "8WPQ+4G7, Jl. Jogjogan, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+      "maps_text": "Mamang Aldi2",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Elhafz2&query_place_id=ChIJiW-RfSC3aS4R-gKMyBQby5s",
+      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Elhafz2&query_place_id=ChIJiW-RfSC3aS4R-gKMyBQby5s",
+      "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.8561525560763!2d106.93619617475463!3d-6.664742093330212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b7207d916f89%3A0x9bcb1b14c88c02fa!2sVilla%20Elhafz2!5e0!3m2!1sid!2sus!4v1789233327609!5m2!1sid!2sus\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+      "latitude": "-6.66474210",
+      "longitude": "106.93877110",
+      "dari_jalan_utama": "",
+      "parkir": "",
+      "parking": "",
+      "parking_cars": 0,
+      "parking_motorcycles": 0,
+      "pemandangan": "",
+      "view_type": ""
+    },
+    "pool": {
+      "type": "none",
+      "length": "6.00",
+      "width": "3.50",
+      "depth_shallow": "80",
+      "depth_deep": "140",
+      "rules": "",
+      "floaties_included": false,
+      "floaties_is_free": true,
+      "floaties_fee": 0
+    },
+    "property": {
+      "jumlah_bangunan": "1",
+      "luas_total": null,
+      "jumlah_lantai": "1",
+      "detail_lantai": [],
+      "rooms": []
+    },
+    "amenities": {
+      "private_pool": true,
+      "karaoke": true,
+      "wifi": true,
+      "water_heater": true,
+      "kitchen_set": true,
+      "alat_bbq": true,
+      "biliard": true,
+      "gathering_space": true,
+      "floaties": true,
+      "smart_tv": true
+    },
+    "operational": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "operations": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "rules": {
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": null
+    },
+    "details": {
+      "about": "Villa modern, nyaman dan privat dengan 3 kamar tidur dan 4 kamar mandi. Dilengkapi kolam renang pribadi, meja billiard, karaoke, Netflix, wifi kencang, water heater, ruang santai hangout space kekinian, dan sistem keamanan CCTV 24 jam. Pas untuk liburan keluarga atau teman 12-15 orang.",
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": null
+    },
+    "capacity_detail": {
+      "default_capacity": 15,
+      "recommended_guests": 15,
+      "max_guests": 15,
+      "extra_bed_capacity": 0,
+      "extra_bed_fee": 0
+    },
+    "reviewCount": 48,
+    "info": {
+      "rating": "3.90",
+      "review_count": 48
+    },
+    "bookedDates": [],
+    "booked_dates": [],
+    "maintenanceDates": [],
+    "maintenance_dates": [],
+    "unavailable_dates": [],
+    "unavailable_details": [],
+    "faqs": [],
+    "airbnb_url": "",
+    "ical_url": "",
+    "ical_export_url": "/api/v1/calendar/ical/elhafz-2.ics",
+    "ota_channels": [],
+    "lastCalendarUpdate": "2026-09-15T11:12:09.701Z",
+    "last_calendar_update": "2026-09-15T11:12:09.701Z",
+    "updated_at": "2026-09-15T11:12:09.701Z"
+  },
+  {
+    "id": "elhafz-3-safari",
+    "numeric_id": 3,
+    "uuid": "0ea609d7-6700-4687-840e-61474eddf1ee",
+    "slug": "elhafz-3-safari",
+    "name": "Mamang Aldi 3 Safari",
+    "description": "Villa sejuk berlokasi super strategis hanya 3 menit dari Taman Safari Indonesia! Memiliki 4 kamar tidur dengan 7 tempat tidur ukuran 160 cm dan 4 kamar mandi. Dilengkapi kolam renang privat, fasilitas karaoke, billiard, Netflix, Wifi, alat BBQ, water heater, dan view pemandangan pegunungan asri. Menampung kapasitas 20 hingga 35 orang.",
+    "category": "villa",
+    "capacity": 35,
+    "max_capacity": 35,
+    "recommended_guests": 35,
+    "extra_bed_capacity": 0,
+    "extra_bed_fee": 0,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "isFeatured": true,
+    "isActive": true,
+    "rating": "3.50",
+    "review_count": 24,
+    "reviews_count": 24,
+    "reviews": [
+      {
+        "id": 109,
+        "author_name": "Rizki Maulana",
+        "name": "Rizki Maulana",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKwQ94DX-yoFdjteg1FZfuXbdWM_ilGsOk87c2PNpqHP0cJfA=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocKwQ94DX-yoFdjteg1FZfuXbdWM_ilGsOk87c2PNpqHP0cJfA=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Keren dan bagus recomende",
+        "text": "Keren dan bagus recomende",
+        "review_date": "setahun lalu",
+        "publishAt": "setahun lalu",
+        "published_at_date": "2025-01-24T11:21:12.487Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURfbnBTR19RRRAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CIHM0ogKEICAgID_npSG_QE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURfbnBTR19RRRAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CIHM0ogKEICAgID_npSG_QE%7C%7C?hl=id"
+      },
+      {
+        "id": 108,
+        "author_name": "Anggi Firmansyah Nhs",
+        "name": "Anggi Firmansyah Nhs",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVoLVtuuKiVeGeAP7JvrWgAgCedyrV4TNuzwBDpGdBlh4aLZa5BnQ=s1920-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVoLVtuuKiVeGeAP7JvrWgAgCedyrV4TNuzwBDpGdBlh4aLZa5BnQ=s1920-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "setahun lalu",
+        "publishAt": "setahun lalu",
+        "published_at_date": "2025-05-11T17:42:22.183Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VQSEE5cUhCcjllZVpnEAE!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CIHM0ogKEPHA9qHBr9eeZg%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VQSEE5cUhCcjllZVpnEAE!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CIHM0ogKEPHA9qHBr9eeZg%7C%7C?hl=id"
+      },
+      {
+        "id": 107,
+        "author_name": "Dha 1987",
+        "name": "Dha 1987",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI-GfRppD69b8ACMXl1-Z-2ts7DhXZCFX4_ZoRkLPW7r4HTQHI=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocI-GfRppD69b8ACMXl1-Z-2ts7DhXZCFX4_ZoRkLPW7r4HTQHI=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "10 bulan lalu",
+        "publishAt": "10 bulan lalu",
+        "published_at_date": "2025-10-29T03:39:18.692Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21sSVRqTjJXbVpLY0hkVk1uSjRSV1ZMVFVWR2QyYxAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CAIQACodChtycF9oOmlITjN2WmZKcHdVMnJ4RWVLTUVGd2c%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21sSVRqTjJXbVpLY0hkVk1uSjRSV1ZMVFVWR2QyYxAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CAIQACodChtycF9oOmlITjN2WmZKcHdVMnJ4RWVLTUVGd2c%7C%7C?hl=id"
+      },
+      {
+        "id": 106,
+        "author_name": "Lesvi",
+        "name": "Lesvi",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKTQU0qp9RQ35AZ6-NpGrIjMVoHmil57O04ngsXchGv7M1XnQ=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocKTQU0qp9RQ35AZ6-NpGrIjMVoHmil57O04ngsXchGv7M1XnQ=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "8 bulan lalu",
+        "publishAt": "8 bulan lalu",
+        "published_at_date": "2025-12-18T04:45:27.496Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGWmJWOVJSWEJzYlU1a1NWWmxSRVp1VWtsRGEzYxAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CAIQACodChtycF9oOjFZbV9RRXBsbU5kSVZlREZuUklDa3c%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGWmJWOVJSWEJzYlU1a1NWWmxSRVp1VWtsRGEzYxAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CAIQACodChtycF9oOjFZbV9RRXBsbU5kSVZlREZuUklDa3c%7C%7C?hl=id"
+      },
+      {
+        "id": 105,
+        "author_name": "TITIN YULISTINA",
+        "name": "TITIN YULISTINA",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWoZ7xCbMLS5dmth-Q-vTT_tIRnaAxAS4Km67UI0HqE6q6dInqI=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWoZ7xCbMLS5dmth-Q-vTT_tIRnaAxAS4Km67UI0HqE6q6dInqI=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "8 bulan lalu",
+        "publishAt": "8 bulan lalu",
+        "published_at_date": "2026-01-04T00:23:54.665Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214bUxVbHpNaTF6Y0U5NFdEQnZXRXRvVjJsek5XYxAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CAIQACodChtycF9oOmxmLUlzMi1zcE94WDBvWEtoV2lzNWc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214bUxVbHpNaTF6Y0U5NFdEQnZXRXRvVjJsek5XYxAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CAIQACodChtycF9oOmxmLUlzMi1zcE94WDBvWEtoV2lzNWc%7C%7C?hl=id"
+      }
+    ],
+    "kelebihan": [],
+    "kekurangan": [],
+    "seo_title": "Mamang Aldi 3 Safari",
+    "seo_description": "Villa sejuk berlokasi super strategis hanya 3 menit dari Taman Safari Indonesia! Memiliki 4 kamar tidur dengan 7 tempat tidur ukuran 160 cm dan 4 kamar mandi. Dilengkapi kolam renang privat, fasilitas karaoke, billiard, Netflix, Wifi, alat BBQ, water heater, dan view pemandangan pegunungan asri. Menampung kapasitas 20 hingga 35 orang.",
+    "airbnb_link": "",
+    "thumbnail": "/images/villas/elhafz-3-safari/gallery-01.webp",
+    "media": {
+      "gallery": [
+        "/images/villas/elhafz-3-safari/gallery-01.webp",
+        "/images/villas/elhafz-3-safari/gallery-02.webp",
+        "/images/villas/elhafz-3-safari/gallery-03.webp",
+        "/images/villas/elhafz-3-safari/gallery-04.webp",
+        "/images/villas/elhafz-3-safari/gallery-05.webp",
+        "/images/villas/elhafz-3-safari/gallery-06.webp",
+        "/images/villas/elhafz-3-safari/gallery-07.webp",
+        "/images/villas/elhafz-3-safari/gallery-08.webp",
+        "/images/villas/elhafz-3-safari/gallery-09.webp",
+        "/images/villas/elhafz-3-safari/gallery-10.webp"
+      ],
+      "thumbnail": "/images/villas/elhafz-3-safari/gallery-01.webp",
+      "cover_image": {
+        "id": 19,
+        "title": "Mamang Aldi 3 Safari foto 1",
+        "image_url": "/images/villas/elhafz-3-safari/gallery-01.webp",
+        "category": "bedroom"
+      }
+    },
+    "gallery_images": [
+      {
+        "id": 19,
+        "title": "Mamang Aldi 3 Safari foto 1",
+        "altText": "Mamang Aldi 3 Safari foto 1",
+        "category": "bedroom",
+        "imageUrl": "/images/villas/elhafz-3-safari/gallery-01.webp",
+        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-01.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-3-safari/gallery-01.webp",
+          "medium": "/images/villas/elhafz-3-safari/gallery-01.webp",
+          "high": "/images/villas/elhafz-3-safari/gallery-01.webp",
+          "original": "/images/villas/elhafz-3-safari/gallery-01.webp"
+        }
+      },
+      {
+        "id": 20,
+        "title": "Mamang Aldi 3 Safari foto 2",
+        "altText": "Mamang Aldi 3 Safari foto 2",
+        "category": "pool",
+        "imageUrl": "/images/villas/elhafz-3-safari/gallery-02.webp",
+        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-02.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-3-safari/gallery-02.webp",
+          "medium": "/images/villas/elhafz-3-safari/gallery-02.webp",
+          "high": "/images/villas/elhafz-3-safari/gallery-02.webp",
+          "original": "/images/villas/elhafz-3-safari/gallery-02.webp"
+        }
+      },
+      {
+        "id": 21,
+        "title": "Mamang Aldi 3 Safari foto 3",
+        "altText": "Mamang Aldi 3 Safari foto 3",
+        "category": "pool",
+        "imageUrl": "/images/villas/elhafz-3-safari/gallery-03.webp",
+        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-03.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-3-safari/gallery-03.webp",
+          "medium": "/images/villas/elhafz-3-safari/gallery-03.webp",
+          "high": "/images/villas/elhafz-3-safari/gallery-03.webp",
+          "original": "/images/villas/elhafz-3-safari/gallery-03.webp"
+        }
+      },
+      {
+        "id": 22,
+        "title": "Mamang Aldi 3 Safari foto 4",
+        "altText": "Mamang Aldi 3 Safari foto 4",
+        "category": "living",
+        "imageUrl": "/images/villas/elhafz-3-safari/gallery-04.webp",
+        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-04.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-3-safari/gallery-04.webp",
+          "medium": "/images/villas/elhafz-3-safari/gallery-04.webp",
+          "high": "/images/villas/elhafz-3-safari/gallery-04.webp",
+          "original": "/images/villas/elhafz-3-safari/gallery-04.webp"
+        }
+      },
+      {
+        "id": 23,
+        "title": "Mamang Aldi 3 Safari foto 5",
+        "altText": "Mamang Aldi 3 Safari foto 5",
+        "category": "bedroom",
+        "imageUrl": "/images/villas/elhafz-3-safari/gallery-05.webp",
+        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-05.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-3-safari/gallery-05.webp",
+          "medium": "/images/villas/elhafz-3-safari/gallery-05.webp",
+          "high": "/images/villas/elhafz-3-safari/gallery-05.webp",
+          "original": "/images/villas/elhafz-3-safari/gallery-05.webp"
+        }
+      },
+      {
+        "id": 24,
+        "title": "Mamang Aldi 3 Safari foto 6",
+        "altText": "Mamang Aldi 3 Safari foto 6",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-3-safari/gallery-06.webp",
+        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-06.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-3-safari/gallery-06.webp",
+          "medium": "/images/villas/elhafz-3-safari/gallery-06.webp",
+          "high": "/images/villas/elhafz-3-safari/gallery-06.webp",
+          "original": "/images/villas/elhafz-3-safari/gallery-06.webp"
+        }
+      },
+      {
+        "id": 25,
+        "title": "Mamang Aldi 3 Safari foto 7",
+        "altText": "Mamang Aldi 3 Safari foto 7",
+        "category": "other",
+        "imageUrl": "/images/villas/elhafz-3-safari/gallery-07.webp",
+        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-07.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-3-safari/gallery-07.webp",
+          "medium": "/images/villas/elhafz-3-safari/gallery-07.webp",
+          "high": "/images/villas/elhafz-3-safari/gallery-07.webp",
+          "original": "/images/villas/elhafz-3-safari/gallery-07.webp"
+        }
+      },
+      {
+        "id": 26,
+        "title": "Mamang Aldi 3 Safari foto 8",
+        "altText": "Mamang Aldi 3 Safari foto 8",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-3-safari/gallery-08.webp",
+        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-08.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-3-safari/gallery-08.webp",
+          "medium": "/images/villas/elhafz-3-safari/gallery-08.webp",
+          "high": "/images/villas/elhafz-3-safari/gallery-08.webp",
+          "original": "/images/villas/elhafz-3-safari/gallery-08.webp"
+        }
+      },
+      {
+        "id": 27,
+        "title": "Mamang Aldi 3 Safari foto 9",
+        "altText": "Mamang Aldi 3 Safari foto 9",
+        "category": "bedroom",
+        "imageUrl": "/images/villas/elhafz-3-safari/gallery-09.webp",
+        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-09.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-3-safari/gallery-09.webp",
+          "medium": "/images/villas/elhafz-3-safari/gallery-09.webp",
+          "high": "/images/villas/elhafz-3-safari/gallery-09.webp",
+          "original": "/images/villas/elhafz-3-safari/gallery-09.webp"
+        }
+      },
+      {
+        "id": 28,
+        "title": "Mamang Aldi 3 Safari foto 10",
+        "altText": "Mamang Aldi 3 Safari foto 10",
+        "category": "pool",
+        "imageUrl": "/images/villas/elhafz-3-safari/gallery-10.webp",
+        "thumbnailUrl": "/images/villas/elhafz-3-safari/gallery-10.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-3-safari/gallery-10.webp",
+          "medium": "/images/villas/elhafz-3-safari/gallery-10.webp",
+          "high": "/images/villas/elhafz-3-safari/gallery-10.webp",
+          "original": "/images/villas/elhafz-3-safari/gallery-10.webp"
+        }
+      }
+    ],
+    "pricing": {
+      "weekday": 850000,
+      "friday": 1500000,
+      "weekend": 2500000,
+      "discounts": []
+    },
+    "diskon": [],
+    "discounts": [],
+    "public_base_price": {
+      "price_weekday": 850000,
+      "price_friday": 1500000,
+      "price_weekend": 2500000
+    },
+    "base_price": {
+      "price_weekday": 850000,
+      "price_friday": 1500000,
+      "price_weekend": 2500000
+    },
+    "prices": {
+      "prices_minggu_kamis": 850000,
+      "prices_jumat": 1500000,
+      "prices_sabtu": 2500000
+    },
+    "harga_minggu_kamis": 850000,
+    "harga_jumat": 1500000,
+    "harga_sabtu": 2500000,
+    "price_weekday": 850000,
+    "price_friday": 1500000,
+    "price_weekend": 2500000,
+    "summaryPrice": 850000,
+    "summaryOriginalPrice": 850000,
+    "property_type": "villa",
+    "timezone": "Asia/Jakarta",
+    "kapasitas": 35,
+    "kapasitas_max": 35,
+    "kapasitas_rekomendasi": 35,
+    "biaya_extrabed": 0,
+    "max_extrabed": 0,
+    "rooms": [],
+    "room_configurations": [],
+    "bed_configuration": [
+      {
+        "type": "double",
+        "count": 1,
+        "size": "120x200cm"
+      }
+    ],
+    "alamat": "7WRV+FC3, Cibeureum, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "address": "7WRV+FC3, Cibeureum, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "maps_text": "VILLAELHAFZ3",
+    "gmaps_text": "VILLAELHAFZ3",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=VILLAELHAFZ3&query_place_id=ChIJu3ezWQC1aS4Rq5SuuckymKU",
+    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=VILLAELHAFZ3&query_place_id=ChIJu3ezWQC1aS4Rq5SuuckymKU",
+    "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.498305102562!2d106.94098207475501!3d-6.708874493286848!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b50059b377bb%3A0xa59832c9b9ae94ab!2sVILLAELHAFZ3!5e0!3m2!1sen!2sid!4v1789233412482!5m2!1sen!2sid\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+    "latitude": "-6.70887450",
+    "longitude": "106.94355700",
+    "dari_jalan_utama": "",
+    "distance_from_main_road": "",
+    "parkir": "",
+    "parking": "",
+    "parking_cars": 0,
+    "parking_motorcycles": 0,
+    "parkir_mobil": 0,
+    "parkir_motor": 0,
+    "pemandangan": "",
+    "view_type": "",
+    "pool_type": "none",
+    "pool_length": "7.00",
+    "pool_width": "3.50",
+    "pool_depth_shallow": "80",
+    "pool_depth_deep": "140",
+    "pool_rules": "",
+    "floaties_included": false,
+    "floaties_is_free": true,
+    "floaties_fee": 0,
+    "luas_total": "",
+    "total_area": "",
+    "jumlah_bangunan": "1",
+    "building_count": "1",
+    "jumlah_lantai": "1",
+    "floor_count": "1",
+    "bedroom": 4,
+    "bathroom": 4,
+    "private_pool": true,
+    "wifi": true,
+    "kitchen_set": true,
+    "karaoke": true,
+    "water_heater": true,
+    "alat_bbq": true,
+    "biliard": true,
+    "tenis": false,
+    "gathering_space": true,
+    "playground": false,
+    "floaties": true,
+    "smart_tv": true,
+    "rooftop": false,
+    "mountain_view": false,
+    "custom_amenities": [],
+    "custom_facilities": [],
+    "checkin_time": "14:00",
+    "checkout_time": "12:00",
+    "pic_name": "",
+    "pic_phone": "",
+    "house_rules": "",
+    "cancellation_policy": "",
+    "additional": "",
+    "additional_notes": "",
+    "tentang_villa": "Villa sejuk berlokasi super strategis hanya 3 menit dari Taman Safari Indonesia! Memiliki 4 kamar tidur dengan 7 tempat tidur ukuran 160 cm dan 4 kamar mandi. Dilengkapi kolam renang privat, fasilitas karaoke, billiard, Netflix, Wifi, alat BBQ, water heater, dan view pemandangan pegunungan asri. Menampung kapasitas 20 hingga 35 orang.",
+    "location": {
+      "area": "Cibeureum / Safari",
+      "city": "Cibeureum / Safari",
+      "regency": "Bogor",
+      "address": "7WRV+FC3, Cibeureum, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+      "maps_text": "VILLAELHAFZ3",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=VILLAELHAFZ3&query_place_id=ChIJu3ezWQC1aS4Rq5SuuckymKU",
+      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=VILLAELHAFZ3&query_place_id=ChIJu3ezWQC1aS4Rq5SuuckymKU",
+      "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.498305102562!2d106.94098207475501!3d-6.708874493286848!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b50059b377bb%3A0xa59832c9b9ae94ab!2sVILLAELHAFZ3!5e0!3m2!1sen!2sid!4v1789233412482!5m2!1sen!2sid\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+      "latitude": "-6.70887450",
+      "longitude": "106.94355700",
+      "dari_jalan_utama": "",
+      "parkir": "",
+      "parking": "",
+      "parking_cars": 0,
+      "parking_motorcycles": 0,
+      "pemandangan": "",
+      "view_type": ""
+    },
+    "pool": {
+      "type": "none",
+      "length": "7.00",
+      "width": "3.50",
+      "depth_shallow": "80",
+      "depth_deep": "140",
+      "rules": "",
+      "floaties_included": false,
+      "floaties_is_free": true,
+      "floaties_fee": 0
+    },
+    "property": {
+      "jumlah_bangunan": "1",
+      "luas_total": null,
+      "jumlah_lantai": "1",
+      "detail_lantai": [],
+      "rooms": []
+    },
+    "amenities": {
+      "private_pool": true,
+      "karaoke": true,
+      "wifi": true,
+      "water_heater": true,
+      "kitchen_set": true,
+      "alat_bbq": true,
+      "biliard": true,
+      "gathering_space": true,
+      "floaties": true,
+      "smart_tv": true
+    },
+    "operational": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "operations": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "rules": {
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": null
+    },
+    "details": {
+      "about": "Villa sejuk berlokasi super strategis hanya 3 menit dari Taman Safari Indonesia! Memiliki 4 kamar tidur dengan 7 tempat tidur ukuran 160 cm dan 4 kamar mandi. Dilengkapi kolam renang privat, fasilitas karaoke, billiard, Netflix, Wifi, alat BBQ, water heater, dan view pemandangan pegunungan asri. Menampung kapasitas 20 hingga 35 orang.",
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": null
+    },
+    "capacity_detail": {
+      "default_capacity": 35,
+      "recommended_guests": 35,
+      "max_guests": 35,
+      "extra_bed_capacity": 0,
+      "extra_bed_fee": 0
+    },
+    "reviewCount": 24,
+    "info": {
+      "rating": "3.50",
+      "review_count": 24
+    },
+    "bookedDates": [],
+    "booked_dates": [],
+    "maintenanceDates": [],
+    "maintenance_dates": [],
+    "unavailable_dates": [],
+    "unavailable_details": [],
+    "faqs": [],
+    "airbnb_url": "",
+    "ical_url": "",
+    "ical_export_url": "/api/v1/calendar/ical/elhafz-3-safari.ics",
+    "ota_channels": [],
+    "lastCalendarUpdate": "2026-09-15T11:12:09.702Z",
+    "last_calendar_update": "2026-09-15T11:12:09.702Z",
+    "updated_at": "2026-09-15T11:12:09.702Z"
+  },
+  {
+    "id": "elhafz-hills-safari",
+    "numeric_id": 4,
+    "uuid": "2a2c7e9f-d3b5-4994-bfdc-b53bbc295011",
+    "slug": "elhafz-hills-safari",
+    "name": "Mamang Aldi Hills Safari",
+    "description": "Villa megah dan mewah di kawasan perbukitan sejuk dekat Taman Safari. Terdiri dari 5 kamar tidur ber-AC penuh, 6 kamar mandi, mushola pribadi, kolam renang private, smart TV, karaoke, wifi, dapur lengkap, alat BBQ, balkon private & sharing dengan panorama pegunungan mempesona, serta kapasitas parkir hingga 10 mobil.",
+    "category": "villa",
+    "capacity": 35,
+    "max_capacity": 35,
+    "recommended_guests": 35,
+    "extra_bed_capacity": 0,
+    "extra_bed_fee": 0,
+    "bedrooms": 5,
+    "bathrooms": 6,
+    "isFeatured": true,
+    "isActive": true,
+    "rating": "3.50",
+    "review_count": 24,
+    "reviews_count": 24,
+    "reviews": [
+      {
+        "id": 114,
+        "author_name": "TITIN YULISTINA",
+        "name": "TITIN YULISTINA",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWoZ7xCbMLS5dmth-Q-vTT_tIRnaAxAS4Km67UI0HqE6q6dInqI=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWoZ7xCbMLS5dmth-Q-vTT_tIRnaAxAS4Km67UI0HqE6q6dInqI=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "8 bulan lalu",
+        "publishAt": "8 bulan lalu",
+        "published_at_date": "2026-01-04T00:23:54.665Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214bUxVbHpNaTF6Y0U5NFdEQnZXRXRvVjJsek5XYxAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CAIQACodChtycF9oOmxmLUlzMi1zcE94WDBvWEtoV2lzNWc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214bUxVbHpNaTF6Y0U5NFdEQnZXRXRvVjJsek5XYxAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CAIQACodChtycF9oOmxmLUlzMi1zcE94WDBvWEtoV2lzNWc%7C%7C?hl=id"
+      },
+      {
+        "id": 113,
+        "author_name": "Lesvi",
+        "name": "Lesvi",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKTQU0qp9RQ35AZ6-NpGrIjMVoHmil57O04ngsXchGv7M1XnQ=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocKTQU0qp9RQ35AZ6-NpGrIjMVoHmil57O04ngsXchGv7M1XnQ=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "8 bulan lalu",
+        "publishAt": "8 bulan lalu",
+        "published_at_date": "2025-12-18T04:45:27.496Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGWmJWOVJSWEJzYlU1a1NWWmxSRVp1VWtsRGEzYxAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CAIQACodChtycF9oOjFZbV9RRXBsbU5kSVZlREZuUklDa3c%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGWmJWOVJSWEJzYlU1a1NWWmxSRVp1VWtsRGEzYxAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CAIQACodChtycF9oOjFZbV9RRXBsbU5kSVZlREZuUklDa3c%7C%7C?hl=id"
+      },
+      {
+        "id": 112,
+        "author_name": "Dha 1987",
+        "name": "Dha 1987",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI-GfRppD69b8ACMXl1-Z-2ts7DhXZCFX4_ZoRkLPW7r4HTQHI=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocI-GfRppD69b8ACMXl1-Z-2ts7DhXZCFX4_ZoRkLPW7r4HTQHI=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "10 bulan lalu",
+        "publishAt": "10 bulan lalu",
+        "published_at_date": "2025-10-29T03:39:18.692Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21sSVRqTjJXbVpLY0hkVk1uSjRSV1ZMVFVWR2QyYxAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CAIQACodChtycF9oOmlITjN2WmZKcHdVMnJ4RWVLTUVGd2c%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21sSVRqTjJXbVpLY0hkVk1uSjRSV1ZMVFVWR2QyYxAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CAIQACodChtycF9oOmlITjN2WmZKcHdVMnJ4RWVLTUVGd2c%7C%7C?hl=id"
+      },
+      {
+        "id": 111,
+        "author_name": "Anggi Firmansyah Nhs",
+        "name": "Anggi Firmansyah Nhs",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVoLVtuuKiVeGeAP7JvrWgAgCedyrV4TNuzwBDpGdBlh4aLZa5BnQ=s1920-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVoLVtuuKiVeGeAP7JvrWgAgCedyrV4TNuzwBDpGdBlh4aLZa5BnQ=s1920-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "setahun lalu",
+        "publishAt": "setahun lalu",
+        "published_at_date": "2025-05-11T17:42:22.183Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VQSEE5cUhCcjllZVpnEAE!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CIHM0ogKEPHA9qHBr9eeZg%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VQSEE5cUhCcjllZVpnEAE!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CIHM0ogKEPHA9qHBr9eeZg%7C%7C?hl=id"
+      },
+      {
+        "id": 110,
+        "author_name": "Rizki Maulana",
+        "name": "Rizki Maulana",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKwQ94DX-yoFdjteg1FZfuXbdWM_ilGsOk87c2PNpqHP0cJfA=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocKwQ94DX-yoFdjteg1FZfuXbdWM_ilGsOk87c2PNpqHP0cJfA=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Keren dan bagus recomende",
+        "text": "Keren dan bagus recomende",
+        "review_date": "setahun lalu",
+        "publishAt": "setahun lalu",
+        "published_at_date": "2025-01-24T11:21:12.487Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURfbnBTR19RRRAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CIHM0ogKEICAgID_npSG_QE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURfbnBTR19RRRAB!2m1!1s0x0:0xa59832c9b9ae94ab!3m1!1s2@1:CIHM0ogKEICAgID_npSG_QE%7C%7C?hl=id"
+      }
+    ],
+    "kelebihan": [],
+    "kekurangan": [],
+    "seo_title": "Mamang Aldi Hills Safari",
+    "seo_description": "Villa megah dan mewah di kawasan perbukitan sejuk dekat Taman Safari. Terdiri dari 5 kamar tidur ber-AC penuh, 6 kamar mandi, mushola pribadi, kolam renang private, smart TV, karaoke, wifi, dapur lengkap, alat BBQ, balkon private & sharing dengan panorama pegunungan mempesona, serta kapasitas parkir hingga 10 mobil.",
+    "airbnb_link": "",
+    "thumbnail": "/images/villas/elhafz-hills-safari/gallery-08.webp",
+    "media": {
+      "gallery": [
+        "/images/villas/elhafz-hills-safari/gallery-01.webp",
+        "/images/villas/elhafz-hills-safari/gallery-02.webp",
+        "/images/villas/elhafz-hills-safari/gallery-03.webp",
+        "/images/villas/elhafz-hills-safari/gallery-04.webp",
+        "/images/villas/elhafz-hills-safari/gallery-05.webp",
+        "/images/villas/elhafz-hills-safari/gallery-06.webp",
+        "/images/villas/elhafz-hills-safari/gallery-07.webp",
+        "/images/villas/elhafz-hills-safari/gallery-08.webp",
+        "/images/villas/elhafz-hills-safari/gallery-09.webp",
+        "/images/villas/elhafz-hills-safari/gallery-10.webp"
+      ],
+      "thumbnail": "/images/villas/elhafz-hills-safari/gallery-08.webp",
+      "cover_image": {
+        "id": 36,
+        "title": "Thumbnail",
+        "image_url": "/images/villas/elhafz-hills-safari/gallery-08.webp",
+        "category": "pool"
+      }
+    },
+    "gallery_images": [
+      {
+        "id": 29,
+        "title": "Mamang Aldi Hills Safari foto 1",
+        "altText": "Mamang Aldi Hills Safari foto 1",
+        "category": "bathroom",
+        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-01.webp",
+        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-01.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-01.webp",
+          "medium": "/images/villas/elhafz-hills-safari/gallery-01.webp",
+          "high": "/images/villas/elhafz-hills-safari/gallery-01.webp",
+          "original": "/images/villas/elhafz-hills-safari/gallery-01.webp"
+        }
+      },
+      {
+        "id": 30,
+        "title": "Mamang Aldi Hills Safari foto 2",
+        "altText": "Mamang Aldi Hills Safari foto 2",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-02.webp",
+        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-02.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-02.webp",
+          "medium": "/images/villas/elhafz-hills-safari/gallery-02.webp",
+          "high": "/images/villas/elhafz-hills-safari/gallery-02.webp",
+          "original": "/images/villas/elhafz-hills-safari/gallery-02.webp"
+        }
+      },
+      {
+        "id": 31,
+        "title": "Mamang Aldi Hills Safari foto 3",
+        "altText": "Mamang Aldi Hills Safari foto 3",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-03.webp",
+        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-03.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-03.webp",
+          "medium": "/images/villas/elhafz-hills-safari/gallery-03.webp",
+          "high": "/images/villas/elhafz-hills-safari/gallery-03.webp",
+          "original": "/images/villas/elhafz-hills-safari/gallery-03.webp"
+        }
+      },
+      {
+        "id": 32,
+        "title": "Mamang Aldi Hills Safari foto 4",
+        "altText": "Mamang Aldi Hills Safari foto 4",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-04.webp",
+        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-04.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-04.webp",
+          "medium": "/images/villas/elhafz-hills-safari/gallery-04.webp",
+          "high": "/images/villas/elhafz-hills-safari/gallery-04.webp",
+          "original": "/images/villas/elhafz-hills-safari/gallery-04.webp"
+        }
+      },
+      {
+        "id": 33,
+        "title": "Mamang Aldi Hills Safari foto 5",
+        "altText": "Mamang Aldi Hills Safari foto 5",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-05.webp",
+        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-05.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-05.webp",
+          "medium": "/images/villas/elhafz-hills-safari/gallery-05.webp",
+          "high": "/images/villas/elhafz-hills-safari/gallery-05.webp",
+          "original": "/images/villas/elhafz-hills-safari/gallery-05.webp"
+        }
+      },
+      {
+        "id": 34,
+        "title": "Mamang Aldi Hills Safari foto 6",
+        "altText": "Mamang Aldi Hills Safari foto 6",
+        "category": "pool",
+        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-06.webp",
+        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-06.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-06.webp",
+          "medium": "/images/villas/elhafz-hills-safari/gallery-06.webp",
+          "high": "/images/villas/elhafz-hills-safari/gallery-06.webp",
+          "original": "/images/villas/elhafz-hills-safari/gallery-06.webp"
+        }
+      },
+      {
+        "id": 35,
+        "title": "Mamang Aldi Hills Safari foto 7",
+        "altText": "Mamang Aldi Hills Safari foto 7",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-07.webp",
+        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-07.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-07.webp",
+          "medium": "/images/villas/elhafz-hills-safari/gallery-07.webp",
+          "high": "/images/villas/elhafz-hills-safari/gallery-07.webp",
+          "original": "/images/villas/elhafz-hills-safari/gallery-07.webp"
+        }
+      },
+      {
+        "id": 36,
+        "title": "Thumbnail",
+        "altText": "Thumbnail",
+        "category": "pool",
+        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-08.webp",
+        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-08.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-08.webp",
+          "medium": "/images/villas/elhafz-hills-safari/gallery-08.webp",
+          "high": "/images/villas/elhafz-hills-safari/gallery-08.webp",
+          "original": "/images/villas/elhafz-hills-safari/gallery-08.webp"
+        }
+      },
+      {
+        "id": 37,
+        "title": "Mamang Aldi Hills Safari foto 9",
+        "altText": "Mamang Aldi Hills Safari foto 9",
+        "category": "outdoor",
+        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-09.webp",
+        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-09.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-09.webp",
+          "medium": "/images/villas/elhafz-hills-safari/gallery-09.webp",
+          "high": "/images/villas/elhafz-hills-safari/gallery-09.webp",
+          "original": "/images/villas/elhafz-hills-safari/gallery-09.webp"
+        }
+      },
+      {
+        "id": 38,
+        "title": "Mamang Aldi Hills Safari foto 10",
+        "altText": "Mamang Aldi Hills Safari foto 10",
+        "category": "kitchen",
+        "imageUrl": "/images/villas/elhafz-hills-safari/gallery-10.webp",
+        "thumbnailUrl": "/images/villas/elhafz-hills-safari/gallery-10.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/elhafz-hills-safari/gallery-10.webp",
+          "medium": "/images/villas/elhafz-hills-safari/gallery-10.webp",
+          "high": "/images/villas/elhafz-hills-safari/gallery-10.webp",
+          "original": "/images/villas/elhafz-hills-safari/gallery-10.webp"
+        }
+      }
+    ],
+    "pricing": {
+      "weekday": 5500000,
+      "friday": 7000000,
+      "weekend": 8500000,
+      "discounts": []
+    },
+    "diskon": [],
+    "discounts": [],
+    "public_base_price": {
+      "price_weekday": 5500000,
+      "price_friday": 7000000,
+      "price_weekend": 8500000
+    },
+    "base_price": {
+      "price_weekday": 5500000,
+      "price_friday": 7000000,
+      "price_weekend": 8500000
+    },
+    "prices": {
+      "prices_minggu_kamis": 5500000,
+      "prices_jumat": 7000000,
+      "prices_sabtu": 8500000
+    },
+    "harga_minggu_kamis": 5500000,
+    "harga_jumat": 7000000,
+    "harga_sabtu": 8500000,
+    "price_weekday": 5500000,
+    "price_friday": 7000000,
+    "price_weekend": 8500000,
+    "summaryPrice": 5500000,
+    "summaryOriginalPrice": 5500000,
+    "property_type": "villa",
+    "timezone": "Asia/Jakarta",
+    "kapasitas": 35,
+    "kapasitas_max": 35,
+    "kapasitas_rekomendasi": 35,
+    "biaya_extrabed": 0,
+    "max_extrabed": 0,
+    "rooms": [],
+    "room_configurations": [],
+    "bed_configuration": [
+      {
+        "type": "double",
+        "count": 1,
+        "size": "120x200cm"
+      }
+    ],
+    "alamat": "7WRV+FC3, Cibeureum, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "address": "7WRV+FC3, Cibeureum, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "maps_text": "VILLAELHAFZ3",
+    "gmaps_text": "VILLAELHAFZ3",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=VILLAELHAFZ3&query_place_id=ChIJu3ezWQC1aS4Rq5SuuckymKU",
+    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=VILLAELHAFZ3&query_place_id=ChIJu3ezWQC1aS4Rq5SuuckymKU",
+    "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.498305102562!2d106.94098207475501!3d-6.708874493286848!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b50059b377bb%3A0xa59832c9b9ae94ab!2sVILLAELHAFZ3!5e0!3m2!1sen!2sid!4v1789233412482!5m2!1sen!2sid\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+    "latitude": "-6.70887450",
+    "longitude": "106.94355700",
+    "dari_jalan_utama": "",
+    "distance_from_main_road": "",
+    "parkir": "",
+    "parking": "",
+    "parking_cars": 0,
+    "parking_motorcycles": 0,
+    "parkir_mobil": 0,
+    "parkir_motor": 0,
+    "pemandangan": "",
+    "view_type": "",
+    "pool_type": "none",
+    "pool_length": "8.50",
+    "pool_width": "4.00",
+    "pool_depth_shallow": "90",
+    "pool_depth_deep": "150",
+    "pool_rules": "",
+    "floaties_included": false,
+    "floaties_is_free": true,
+    "floaties_fee": 0,
+    "luas_total": "",
+    "total_area": "",
+    "jumlah_bangunan": "1",
+    "building_count": "1",
+    "jumlah_lantai": "1",
+    "floor_count": "1",
+    "bedroom": 5,
+    "bathroom": 6,
+    "private_pool": true,
+    "wifi": true,
+    "kitchen_set": true,
+    "karaoke": true,
+    "water_heater": true,
+    "alat_bbq": true,
+    "biliard": false,
+    "tenis": false,
+    "gathering_space": true,
+    "playground": false,
+    "floaties": true,
+    "smart_tv": true,
+    "rooftop": false,
+    "mountain_view": false,
+    "custom_amenities": [],
+    "custom_facilities": [],
+    "checkin_time": "14:00",
+    "checkout_time": "12:00",
+    "pic_name": "",
+    "pic_phone": "",
+    "house_rules": "",
+    "cancellation_policy": "",
+    "additional": "",
+    "additional_notes": "",
+    "tentang_villa": "Villa megah dan mewah di kawasan perbukitan sejuk dekat Taman Safari. Terdiri dari 5 kamar tidur ber-AC penuh, 6 kamar mandi, mushola pribadi, kolam renang private, smart TV, karaoke, wifi, dapur lengkap, alat BBQ, balkon private & sharing dengan panorama pegunungan mempesona, serta kapasitas parkir hingga 10 mobil.",
+    "location": {
+      "area": "Cibeureum / Safari",
+      "city": "Cibeureum / Safari",
+      "regency": "Bogor",
+      "address": "7WRV+FC3, Cibeureum, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+      "maps_text": "VILLAELHAFZ3",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=VILLAELHAFZ3&query_place_id=ChIJu3ezWQC1aS4Rq5SuuckymKU",
+      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=VILLAELHAFZ3&query_place_id=ChIJu3ezWQC1aS4Rq5SuuckymKU",
+      "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.498305102562!2d106.94098207475501!3d-6.708874493286848!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b50059b377bb%3A0xa59832c9b9ae94ab!2sVILLAELHAFZ3!5e0!3m2!1sen!2sid!4v1789233412482!5m2!1sen!2sid\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+      "latitude": "-6.70887450",
+      "longitude": "106.94355700",
+      "dari_jalan_utama": "",
+      "parkir": "",
+      "parking": "",
+      "parking_cars": 0,
+      "parking_motorcycles": 0,
+      "pemandangan": "",
+      "view_type": ""
+    },
+    "pool": {
+      "type": "none",
+      "length": "8.50",
+      "width": "4.00",
+      "depth_shallow": "90",
+      "depth_deep": "150",
+      "rules": "",
+      "floaties_included": false,
+      "floaties_is_free": true,
+      "floaties_fee": 0
+    },
+    "property": {
+      "jumlah_bangunan": "1",
+      "luas_total": null,
+      "jumlah_lantai": "1",
+      "detail_lantai": [],
+      "rooms": []
+    },
+    "amenities": {
+      "private_pool": true,
+      "karaoke": true,
+      "wifi": true,
+      "water_heater": true,
+      "kitchen_set": true,
+      "alat_bbq": true,
+      "gathering_space": true,
+      "floaties": true,
+      "smart_tv": true
+    },
+    "operational": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "operations": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "rules": {
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": null
+    },
+    "details": {
+      "about": "Villa megah dan mewah di kawasan perbukitan sejuk dekat Taman Safari. Terdiri dari 5 kamar tidur ber-AC penuh, 6 kamar mandi, mushola pribadi, kolam renang private, smart TV, karaoke, wifi, dapur lengkap, alat BBQ, balkon private & sharing dengan panorama pegunungan mempesona, serta kapasitas parkir hingga 10 mobil.",
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": null
+    },
+    "capacity_detail": {
+      "default_capacity": 35,
+      "recommended_guests": 35,
+      "max_guests": 35,
+      "extra_bed_capacity": 0,
+      "extra_bed_fee": 0
+    },
+    "reviewCount": 24,
+    "info": {
+      "rating": "3.50",
+      "review_count": 24
+    },
+    "bookedDates": [],
+    "booked_dates": [],
+    "maintenanceDates": [],
+    "maintenance_dates": [],
+    "unavailable_dates": [],
+    "unavailable_details": [],
+    "faqs": [],
+    "airbnb_url": "",
+    "ical_url": "",
+    "ical_export_url": "/api/v1/calendar/ical/elhafz-hills-safari.ics",
+    "ota_channels": [],
+    "lastCalendarUpdate": "2026-09-15T11:12:09.702Z",
+    "last_calendar_update": "2026-09-15T11:12:09.702Z",
+    "updated_at": "2026-09-15T11:12:09.702Z"
+  },
+  {
+    "id": "villa-maleo",
+    "numeric_id": 6,
+    "uuid": "73372273-df2a-410c-aba0-ed6df45ceb56",
+    "slug": "villa-maleo",
+    "name": "Villa Maleo",
+    "description": "Villa cantik dengan Infinity Pool yang langsung menghadap pemandangan pegunungan Puncak. Memiliki 3 kamar tidur luas, 2 kamar mandi water heater, meja billiard, Wifi, karaoke, Netflix, alat BBQ lengkap, serta area parkir luas hingga 6 mobil. Cocok untuk acara santai bersama keluarga atau sahabat hingga 20 orang.",
+    "category": "villa",
+    "capacity": 20,
+    "max_capacity": 20,
+    "recommended_guests": 20,
+    "extra_bed_capacity": 0,
+    "extra_bed_fee": 0,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "isFeatured": true,
+    "isActive": true,
+    "rating": "4.70",
+    "review_count": 107,
+    "reviews_count": 107,
+    "reviews": [
+      {
+        "id": 142,
+        "author_name": "Ria Juariah",
+        "name": "Ria Juariah",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLTkHICTYdmhZW9EfIq7xgqYMvSc_oYDz91gPUu-mOuWk4hFA=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocLTkHICTYdmhZW9EfIq7xgqYMvSc_oYDz91gPUu-mOuWk4hFA=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Tmpt ny nyaman",
+        "text": "Tmpt ny nyaman",
+        "review_date": "Diedit 2 bulan lalu",
+        "publishAt": "Diedit 2 bulan lalu",
+        "published_at_date": "2026-06-16T11:06:16.091Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xONGJUSnJjSFptYVhJMmQyVkxkVmhMVWtzNFIyYxAB!2m1!1s0x0:0x641ed260cf6c1667!3m1!1s2@1:CAIQACodChtycF9oOlN4bTJrcHZmaXI2d2VLdVhLUks4R2c%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xONGJUSnJjSFptYVhJMmQyVkxkVmhMVWtzNFIyYxAB!2m1!1s0x0:0x641ed260cf6c1667!3m1!1s2@1:CAIQACodChtycF9oOlN4bTJrcHZmaXI2d2VLdVhLUks4R2c%7C%7C?hl=id"
+      },
+      {
+        "id": 141,
+        "author_name": "Adli Firdaus",
+        "name": "Adli Firdaus",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVSZQaE6YhwsC7x5-tHl7L432PcrRtFIOCl-ypsbeVxksx8PQf0HQ=s1920-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVSZQaE6YhwsC7x5-tHl7L432PcrRtFIOCl-ypsbeVxksx8PQf0HQ=s1920-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Mantap, nyaman, cocok buat acar bersama, best jg vibenya",
+        "text": "Mantap, nyaman, cocok buat acar bersama, best jg vibenya",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-06-08T03:48:48.680Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwNk5VeFFSSEp3WnpjelFsRnFNekV4YmtkelVGRRAB!2m1!1s0x0:0x641ed260cf6c1667!3m1!1s2@1:CAIQACodChtycF9oOlp6NUxQRHJwZzczQlFqMzExbkdzUFE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwNk5VeFFSSEp3WnpjelFsRnFNekV4YmtkelVGRRAB!2m1!1s0x0:0x641ed260cf6c1667!3m1!1s2@1:CAIQACodChtycF9oOlp6NUxQRHJwZzczQlFqMzExbkdzUFE%7C%7C?hl=id"
+      },
+      {
+        "id": 140,
+        "author_name": "Daffa Khairul imam",
+        "name": "Daffa Khairul imam",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUnGWuEtSkenqwIxpKOWIxawBogfJEjftxJ8oDDLambjqouomqR=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUnGWuEtSkenqwIxpKOWIxawBogfJEjftxJ8oDDLambjqouomqR=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "villa nya kerenn banget, pemandangannya asri kaya di pegunungan gitu, kolam renangnya bersih jernih dan fasilitasnya lengkap lengkap, VILLA NYA 100% revomended",
+        "text": "villa nya kerenn banget, pemandangannya asri kaya di pegunungan gitu, kolam renangnya bersih jernih dan fasilitasnya lengkap lengkap, VILLA NYA 100% revomended",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-22T12:47:06.241Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pKTVowSmtUVTFvY3pkMFJESnBUa1ZsWVMxRlNsRRAB!2m1!1s0x0:0x641ed260cf6c1667!3m1!1s2@1:CAIQACodChtycF9oOjJMZ0JkTU1oczd0RDJpTkVlYS1FSlE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pKTVowSmtUVTFvY3pkMFJESnBUa1ZsWVMxRlNsRRAB!2m1!1s0x0:0x641ed260cf6c1667!3m1!1s2@1:CAIQACodChtycF9oOjJMZ0JkTU1oczd0RDJpTkVlYS1FSlE%7C%7C?hl=id"
+      },
+      {
+        "id": 139,
+        "author_name": "Keisya Putri",
+        "name": "Keisya Putri",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIZvp8tkPwGZXG7SnzD9FjIrfWhEC_m96RpfDNslmGKwfMftg=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocIZvp8tkPwGZXG7SnzD9FjIrfWhEC_m96RpfDNslmGKwfMftg=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "menurut saya villa maleo ini bagus, karena tempatnya strategis, nyaman buat karaoke, yang saya suka dari villa ini kolam renangnya yang bersih dan air nya dinginnnn, enak buat santai santai",
+        "text": "menurut saya villa maleo ini bagus, karena tempatnya strategis, nyaman buat karaoke, yang saya suka dari villa ini kolam renangnya yang bersih dan air nya dinginnnn, enak buat santai santai",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-22T12:36:29.477Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCd1dVSlJUMVo0VFdJNWF6RlhVSEV6UVRGYWFsRRAB!2m1!1s0x0:0x641ed260cf6c1667!3m1!1s2@1:CAIQACodChtycF9oOjBwWUJRT1Z4TWI5azFXUHEzQTFaalE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCd1dVSlJUMVo0VFdJNWF6RlhVSEV6UVRGYWFsRRAB!2m1!1s0x0:0x641ed260cf6c1667!3m1!1s2@1:CAIQACodChtycF9oOjBwWUJRT1Z4TWI5azFXUHEzQTFaalE%7C%7C?hl=id"
+      },
+      {
+        "id": 138,
+        "author_name": "Bilal Nafi",
+        "name": "Bilal Nafi",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI-0LZGN5rP61dIrLtIUN4DgLfMLCFWfAConYJCptgU3ZhbxA=s1920-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocI-0LZGN5rP61dIrLtIUN4DgLfMLCFWfAConYJCptgU3ZhbxA=s1920-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "pelayanannya puas banget, pemandangan oke dll",
+        "text": "pelayanannya puas banget, pemandangan oke dll",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-05-22T12:25:33.723Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCcmJGRjBaVmcwU1RORmEyVnNlSEpOVkU1TlpIYxAB!2m1!1s0x0:0x641ed260cf6c1667!3m1!1s2@1:CAIQACodChtycF9oOjBrbFF0ZVg0STNFa2VseHJNVE5NZHc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCcmJGRjBaVmcwU1RORmEyVnNlSEpOVkU1TlpIYxAB!2m1!1s0x0:0x641ed260cf6c1667!3m1!1s2@1:CAIQACodChtycF9oOjBrbFF0ZVg0STNFa2VseHJNVE5NZHc%7C%7C?hl=id"
+      }
+    ],
+    "kelebihan": [],
+    "kekurangan": [],
+    "seo_title": "Villa Maleo",
+    "seo_description": "Villa cantik dengan Infinity Pool yang langsung menghadap pemandangan pegunungan Puncak. Memiliki 3 kamar tidur luas, 2 kamar mandi water heater, meja billiard, Wifi, karaoke, Netflix, alat BBQ lengkap, serta area parkir luas hingga 6 mobil. Cocok untuk acara santai bersama keluarga atau sahabat hingga 20 orang.",
+    "airbnb_link": "https://www.airbnb.co.id/rooms/794053599032939468/amenities?source_impression_id=p3_1789294451_P33Kpm3QYxEeQjgx",
+    "thumbnail": "/images/villas/villa-maleo/gallery-01.webp",
+    "media": {
+      "gallery": [
+        "/images/villas/villa-maleo/gallery-01.webp",
+        "/images/villas/villa-maleo/gallery-02.webp",
+        "/images/villas/villa-maleo/gallery-03.webp",
+        "/images/villas/villa-maleo/gallery-04.webp",
+        "/images/villas/villa-maleo/gallery-05.webp",
+        "/images/villas/villa-maleo/gallery-06.webp",
+        "/images/villas/villa-maleo/gallery-07.webp",
+        "/images/villas/villa-maleo/gallery-08.webp",
+        "/images/villas/villa-maleo/gallery-09.webp",
+        "/images/villas/villa-maleo/gallery-10.webp"
+      ],
+      "thumbnail": "/images/villas/villa-maleo/gallery-01.webp",
+      "cover_image": {
+        "id": 49,
+        "title": "Villa Maleo foto 1",
+        "image_url": "/images/villas/villa-maleo/gallery-01.webp",
+        "category": "pool"
+      }
+    },
+    "gallery_images": [
+      {
+        "id": 49,
+        "title": "Villa Maleo foto 1",
+        "altText": "Villa Maleo foto 1",
+        "category": "pool",
+        "imageUrl": "/images/villas/villa-maleo/gallery-01.webp",
+        "thumbnailUrl": "/images/villas/villa-maleo/gallery-01.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/villa-maleo/gallery-01.webp",
+          "medium": "/images/villas/villa-maleo/gallery-01.webp",
+          "high": "/images/villas/villa-maleo/gallery-01.webp",
+          "original": "/images/villas/villa-maleo/gallery-01.webp"
+        }
+      },
+      {
+        "id": 50,
+        "title": "Villa Maleo foto 2",
+        "altText": "Villa Maleo foto 2",
+        "category": "other",
+        "imageUrl": "/images/villas/villa-maleo/gallery-02.webp",
+        "thumbnailUrl": "/images/villas/villa-maleo/gallery-02.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/villa-maleo/gallery-02.webp",
+          "medium": "/images/villas/villa-maleo/gallery-02.webp",
+          "high": "/images/villas/villa-maleo/gallery-02.webp",
+          "original": "/images/villas/villa-maleo/gallery-02.webp"
+        }
+      },
+      {
+        "id": 51,
+        "title": "Villa Maleo foto 3",
+        "altText": "Villa Maleo foto 3",
+        "category": "pool",
+        "imageUrl": "/images/villas/villa-maleo/gallery-03.webp",
+        "thumbnailUrl": "/images/villas/villa-maleo/gallery-03.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/villa-maleo/gallery-03.webp",
+          "medium": "/images/villas/villa-maleo/gallery-03.webp",
+          "high": "/images/villas/villa-maleo/gallery-03.webp",
+          "original": "/images/villas/villa-maleo/gallery-03.webp"
+        }
+      },
+      {
+        "id": 52,
+        "title": "Villa Maleo foto 4",
+        "altText": "Villa Maleo foto 4",
+        "category": "other",
+        "imageUrl": "/images/villas/villa-maleo/gallery-04.webp",
+        "thumbnailUrl": "/images/villas/villa-maleo/gallery-04.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/villa-maleo/gallery-04.webp",
+          "medium": "/images/villas/villa-maleo/gallery-04.webp",
+          "high": "/images/villas/villa-maleo/gallery-04.webp",
+          "original": "/images/villas/villa-maleo/gallery-04.webp"
+        }
+      },
+      {
+        "id": 53,
+        "title": "Villa Maleo foto 5",
+        "altText": "Villa Maleo foto 5",
+        "category": "pool",
+        "imageUrl": "/images/villas/villa-maleo/gallery-05.webp",
+        "thumbnailUrl": "/images/villas/villa-maleo/gallery-05.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/villa-maleo/gallery-05.webp",
+          "medium": "/images/villas/villa-maleo/gallery-05.webp",
+          "high": "/images/villas/villa-maleo/gallery-05.webp",
+          "original": "/images/villas/villa-maleo/gallery-05.webp"
+        }
+      },
+      {
+        "id": 54,
+        "title": "Villa Maleo foto 6",
+        "altText": "Villa Maleo foto 6",
+        "category": "living",
+        "imageUrl": "/images/villas/villa-maleo/gallery-06.webp",
+        "thumbnailUrl": "/images/villas/villa-maleo/gallery-06.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/villa-maleo/gallery-06.webp",
+          "medium": "/images/villas/villa-maleo/gallery-06.webp",
+          "high": "/images/villas/villa-maleo/gallery-06.webp",
+          "original": "/images/villas/villa-maleo/gallery-06.webp"
+        }
+      },
+      {
+        "id": 55,
+        "title": "Villa Maleo foto 7",
+        "altText": "Villa Maleo foto 7",
+        "category": "pool",
+        "imageUrl": "/images/villas/villa-maleo/gallery-07.webp",
+        "thumbnailUrl": "/images/villas/villa-maleo/gallery-07.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/villa-maleo/gallery-07.webp",
+          "medium": "/images/villas/villa-maleo/gallery-07.webp",
+          "high": "/images/villas/villa-maleo/gallery-07.webp",
+          "original": "/images/villas/villa-maleo/gallery-07.webp"
+        }
+      },
+      {
+        "id": 56,
+        "title": "Villa Maleo foto 8",
+        "altText": "Villa Maleo foto 8",
+        "category": "bathroom",
+        "imageUrl": "/images/villas/villa-maleo/gallery-08.webp",
+        "thumbnailUrl": "/images/villas/villa-maleo/gallery-08.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/villa-maleo/gallery-08.webp",
+          "medium": "/images/villas/villa-maleo/gallery-08.webp",
+          "high": "/images/villas/villa-maleo/gallery-08.webp",
+          "original": "/images/villas/villa-maleo/gallery-08.webp"
+        }
+      },
+      {
+        "id": 57,
+        "title": "Villa Maleo foto 9",
+        "altText": "Villa Maleo foto 9",
+        "category": "bedroom",
+        "imageUrl": "/images/villas/villa-maleo/gallery-09.webp",
+        "thumbnailUrl": "/images/villas/villa-maleo/gallery-09.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/villa-maleo/gallery-09.webp",
+          "medium": "/images/villas/villa-maleo/gallery-09.webp",
+          "high": "/images/villas/villa-maleo/gallery-09.webp",
+          "original": "/images/villas/villa-maleo/gallery-09.webp"
+        }
+      },
+      {
+        "id": 58,
+        "title": "Villa Maleo foto 10",
+        "altText": "Villa Maleo foto 10",
+        "category": "bedroom",
+        "imageUrl": "/images/villas/villa-maleo/gallery-10.webp",
+        "thumbnailUrl": "/images/villas/villa-maleo/gallery-10.webp",
+        "sizes": {
+          "thumbnail": "/images/villas/villa-maleo/gallery-10.webp",
+          "medium": "/images/villas/villa-maleo/gallery-10.webp",
+          "high": "/images/villas/villa-maleo/gallery-10.webp",
+          "original": "/images/villas/villa-maleo/gallery-10.webp"
+        }
+      }
+    ],
+    "pricing": {
+      "weekday": 1500000,
+      "friday": 2000000,
+      "weekend": 3500000,
+      "discounts": []
+    },
+    "diskon": [],
+    "discounts": [],
+    "public_base_price": {
+      "price_weekday": 1500000,
+      "price_friday": 2000000,
+      "price_weekend": 3500000
+    },
+    "base_price": {
+      "price_weekday": 1500000,
+      "price_friday": 2000000,
+      "price_weekend": 3500000
+    },
+    "prices": {
+      "prices_minggu_kamis": 1500000,
+      "prices_jumat": 2000000,
+      "prices_sabtu": 3500000
+    },
+    "harga_minggu_kamis": 1500000,
+    "harga_jumat": 2000000,
+    "harga_sabtu": 3500000,
+    "price_weekday": 1500000,
+    "price_friday": 2000000,
+    "price_weekend": 3500000,
+    "summaryPrice": 1500000,
+    "summaryOriginalPrice": 1500000,
+    "property_type": "villa",
+    "timezone": "Asia/Jakarta",
+    "kapasitas": 20,
+    "kapasitas_max": 20,
+    "kapasitas_rekomendasi": 20,
+    "biaya_extrabed": 0,
+    "max_extrabed": 0,
+    "rooms": [
+      {
+        "id": 3,
+        "name": "Kamar 1 (Lantai 1)",
+        "floor": 1,
+        "capacity": 20,
+        "bathroom_type": "ensuite",
+        "notes": null,
+        "beds": [
+          {
+            "id": 3,
+            "bed_type": "double",
+            "type": "double",
+            "quantity": 1,
+            "count": 1,
+            "size": "120x200cm"
+          }
+        ],
+        "bed_configuration": [
+          {
+            "id": 3,
+            "bed_type": "double",
+            "type": "double",
+            "quantity": 1,
+            "count": 1,
+            "size": "120x200cm"
+          }
+        ]
+      }
+    ],
+    "room_configurations": [
+      {
+        "id": 3,
+        "name": "Kamar 1 (Lantai 1)",
+        "floor": 1,
+        "capacity": 20,
+        "bathroom_type": "ensuite",
+        "notes": null,
+        "beds": [
+          {
+            "id": 3,
+            "bed_type": "double",
+            "type": "double",
+            "quantity": 1,
+            "count": 1,
+            "size": "120x200cm"
+          }
+        ],
+        "bed_configuration": [
+          {
+            "id": 3,
+            "bed_type": "double",
+            "type": "double",
+            "quantity": 1,
+            "count": 1,
+            "size": "120x200cm"
+          }
+        ]
+      }
+    ],
+    "bed_configuration": [
+      {
+        "type": "double",
+        "count": 1,
+        "size": "120x200cm"
+      }
+    ],
+    "alamat": "8WQR+6WV, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "address": "8WQR+6WV, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "maps_text": "Villa Maleo",
+    "gmaps_text": "Villa Maleo",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Maleo&query_place_id=ChIJOQRSF123aS4RZxZsz2DSHmQ",
+    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Maleo&query_place_id=ChIJOQRSF123aS4RZxZsz2DSHmQ",
+    "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.8789175461807!2d106.94229659999999!3d-6.661924699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b75d17520439%3A0x641ed260cf6c1667!2sVilla%20Maleo!5e0!3m2!1sen!2sid!4v1789250595115!5m2!1sen!2sid\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+    "latitude": "-6.66192470",
+    "longitude": "106.94229660",
+    "dari_jalan_utama": "300 meter",
+    "distance_from_main_road": "300 meter",
+    "parkir": "8 mobil",
+    "parking": "8 mobil",
+    "parking_cars": 0,
+    "parking_motorcycles": 0,
+    "parkir_mobil": 0,
+    "parkir_motor": 0,
+    "pemandangan": "Pemandangan Gunung dan Lembah Hijau",
+    "view_type": "Pemandangan Gunung dan Lembah Hijau",
+    "pool_type": "none",
+    "pool_length": "7.00",
+    "pool_width": "3.50",
+    "pool_depth_shallow": "90",
+    "pool_depth_deep": "150",
+    "pool_rules": "",
+    "floaties_included": false,
+    "floaties_is_free": true,
+    "floaties_fee": 0,
+    "luas_total": "",
+    "total_area": "",
+    "jumlah_bangunan": "1",
+    "building_count": "1",
+    "jumlah_lantai": "1",
+    "floor_count": "1",
+    "bedroom": 3,
+    "bathroom": 2,
+    "private_pool": false,
+    "wifi": true,
+    "kitchen_set": true,
+    "karaoke": true,
+    "water_heater": true,
+    "alat_bbq": true,
+    "biliard": true,
+    "tenis": false,
+    "gathering_space": true,
+    "playground": false,
+    "floaties": false,
+    "smart_tv": true,
+    "rooftop": false,
+    "mountain_view": false,
+    "custom_amenities": [],
+    "custom_facilities": [],
+    "checkin_time": "14:00",
+    "checkout_time": "12:00",
+    "pic_name": "",
+    "pic_phone": "",
+    "house_rules": "",
+    "cancellation_policy": "",
+    "additional": "Setiap pemesanan di properti ini mendapatkan voucher diskon 10% untuk makan & minum di Kopi Nu Sae Puncak (1x per masa menginap).",
+    "additional_notes": "Setiap pemesanan di properti ini mendapatkan voucher diskon 10% untuk makan & minum di Kopi Nu Sae Puncak (1x per masa menginap).",
+    "tentang_villa": "Villa cantik dengan Infinity Pool yang langsung menghadap pemandangan pegunungan Puncak. Memiliki 3 kamar tidur luas, 2 kamar mandi water heater, meja billiard, Wifi, karaoke, Netflix, alat BBQ lengkap, serta area parkir luas hingga 6 mobil. Cocok untuk acara santai bersama keluarga atau sahabat hingga 20 orang.",
+    "location": {
+      "area": "Cisarua",
+      "city": "Cisarua",
+      "regency": "Bogor",
+      "address": "8WQR+6WV, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+      "maps_text": "Villa Maleo",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Maleo&query_place_id=ChIJOQRSF123aS4RZxZsz2DSHmQ",
+      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Maleo&query_place_id=ChIJOQRSF123aS4RZxZsz2DSHmQ",
+      "gmaps": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.8789175461807!2d106.94229659999999!3d-6.661924699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69b75d17520439%3A0x641ed260cf6c1667!2sVilla%20Maleo!5e0!3m2!1sen!2sid!4v1789250595115!5m2!1sen!2sid\" width=\"400\" height=\"300\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+      "latitude": "-6.66192470",
+      "longitude": "106.94229660",
+      "dari_jalan_utama": "300 meter",
+      "parkir": "8 mobil",
+      "parking": "8 mobil",
+      "parking_cars": 0,
+      "parking_motorcycles": 0,
+      "pemandangan": "Pemandangan Gunung dan Lembah Hijau",
+      "view_type": "Pemandangan Gunung dan Lembah Hijau"
+    },
+    "pool": {
+      "type": "none",
+      "length": "7.00",
+      "width": "3.50",
+      "depth_shallow": "90",
+      "depth_deep": "150",
+      "rules": "",
+      "floaties_included": false,
+      "floaties_is_free": true,
+      "floaties_fee": 0
+    },
+    "property": {
+      "jumlah_bangunan": "1",
+      "luas_total": null,
+      "jumlah_lantai": "1",
+      "detail_lantai": [
+        {
+          "id": 3,
+          "name": "Kamar 1 (Lantai 1)",
+          "floor": 1,
+          "capacity": 20,
+          "bathroom_type": "ensuite",
+          "notes": null,
+          "beds": [
+            {
+              "id": 3,
+              "bed_type": "double",
+              "type": "double",
+              "quantity": 1,
+              "count": 1,
+              "size": "120x200cm"
+            }
+          ],
+          "bed_configuration": [
+            {
+              "id": 3,
+              "bed_type": "double",
+              "type": "double",
+              "quantity": 1,
+              "count": 1,
+              "size": "120x200cm"
+            }
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "id": 3,
+          "name": "Kamar 1 (Lantai 1)",
+          "floor": 1,
+          "capacity": 20,
+          "bathroom_type": "ensuite",
+          "notes": null,
+          "beds": [
+            {
+              "id": 3,
+              "bed_type": "double",
+              "type": "double",
+              "quantity": 1,
+              "count": 1,
+              "size": "120x200cm"
+            }
+          ],
+          "bed_configuration": [
+            {
+              "id": 3,
+              "bed_type": "double",
+              "type": "double",
+              "quantity": 1,
+              "count": 1,
+              "size": "120x200cm"
+            }
+          ]
+        }
+      ]
+    },
+    "amenities": {
+      "karaoke": true,
+      "wifi": true,
+      "water_heater": true,
+      "kitchen_set": true,
+      "alat_bbq": true,
+      "biliard": true,
+      "gathering_space": true,
+      "smart_tv": true
+    },
+    "operational": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "operations": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "rules": {
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": "Setiap pemesanan di properti ini mendapatkan voucher diskon 10% untuk makan & minum di Kopi Nu Sae Puncak (1x per masa menginap)."
+    },
+    "details": {
+      "about": "Villa cantik dengan Infinity Pool yang langsung menghadap pemandangan pegunungan Puncak. Memiliki 3 kamar tidur luas, 2 kamar mandi water heater, meja billiard, Wifi, karaoke, Netflix, alat BBQ lengkap, serta area parkir luas hingga 6 mobil. Cocok untuk acara santai bersama keluarga atau sahabat hingga 20 orang.",
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": "Setiap pemesanan di properti ini mendapatkan voucher diskon 10% untuk makan & minum di Kopi Nu Sae Puncak (1x per masa menginap)."
+    },
+    "capacity_detail": {
+      "default_capacity": 20,
+      "recommended_guests": 20,
+      "max_guests": 20,
+      "extra_bed_capacity": 0,
+      "extra_bed_fee": 0
+    },
+    "reviewCount": 107,
+    "info": {
+      "rating": "4.70",
+      "review_count": 107
+    },
+    "bookedDates": [
+      "2026-09-01",
+      "2026-09-02"
+    ],
+    "booked_dates": [
+      "2026-09-01",
+      "2026-09-02"
+    ],
+    "maintenanceDates": [],
+    "maintenance_dates": [],
+    "unavailable_dates": [
+      "2026-09-01",
+      "2026-09-02"
+    ],
+    "unavailable_details": [
+      {
+        "date": "2026-09-01",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual / Offline"
+      },
+      {
+        "date": "2026-09-02",
+        "reason": "booked",
+        "notes": "[BLOCK] Mamang Aldi: [BLOCK] Mamang Aldi: Booked Manual / Offline"
+      }
+    ],
+    "faqs": [],
+    "airbnb_url": "https://www.airbnb.co.id/rooms/794053599032939468/amenities?source_impression_id=p3_1789294451_P33Kpm3QYxEeQjgx",
+    "ical_url": "",
+    "ical_export_url": "/api/v1/calendar/ical/villa-maleo.ics",
+    "ota_channels": [],
+    "lastCalendarUpdate": "2026-09-15T11:12:09.704Z",
+    "last_calendar_update": "2026-09-15T11:12:09.704Z",
+    "updated_at": "2026-09-15T11:12:09.704Z"
+  }
+]

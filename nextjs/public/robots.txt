@@ -1,0 +1,50 @@
+# Allow all crawlers by default
+User-agent: *
+Allow: /
+Allow: /id/
+Allow: /en/
+Allow: /ar/
+Allow: /id/villa/*
+Allow: /en/villa/*
+Allow: /ar/villa/*
+Allow: /llms.txt
+Allow: /api/feeds/*
+
+# Explicitly allow AI search bots & LLM scrapers for GEO (Generative Engine Optimization)
+User-agent: Google-Extended
+Allow: /
+Allow: /llms.txt
+
+User-agent: GPTBot
+Allow: /
+Allow: /llms.txt
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /llms.txt
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /llms.txt
+
+User-agent: Applebot-Extended
+Allow: /
+Allow: /llms.txt
+
+User-agent: cohere-ai
+Allow: /
+Allow: /llms.txt
+
+# Block private admin & auth sections
+Disallow: /admin
+Disallow: /admin/
+Disallow: /api/admin
+Disallow: /api/admin/
+Disallow: /auth
+Disallow: /auth/
+Disallow: /dashboard
+Disallow: /dashboard/
+
+# Sitemaps & LLMs Index
+Sitemap: https://villaelhafz.com/sitemap.xml
+Sitemap: https://villaelhafz.com/image-sitemap.xml

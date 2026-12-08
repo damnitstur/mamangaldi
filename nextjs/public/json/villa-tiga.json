@@ -1,0 +1,53 @@
+{
+    "id": "v-003",
+    "name": "Villa Tiga",
+    "slug": "villa-tiga",
+    "description": "Villa besar untuk gathering dan acara kantor. Kapasitas hingga 60 orang dengan aula pertemuan dan area BBQ luas.",
+    "capacity": 60,
+    "bedrooms": 10,
+    "bathrooms": 10,
+    "category": "gathering",
+    "thumbnail": "/images/fallback.webp",
+    "isFeatured": true,
+    "isActive": true,
+    "rating": "4.4",
+    "amenities": {
+        "private_pool": true,
+        "karaoke": true,
+        "wifi": true,
+        "water_heater": true,
+        "kitchen_set": true,
+        "alat_bbq": true,
+        "biliard": true,
+        "tenis": true,
+        "gathering_space": true,
+        "playground": true,
+        "floaties": true
+    },
+    "pricing": {
+        "weekday": 5500000,
+        "friday": 6500000,
+        "weekend": 7500000,
+        "discounts": []
+    },
+    "summaryPrice": 5500000,
+    "summaryOriginalPrice": null,
+    "media": {
+        "gallery": [
+            "/images/fallback.webp"
+        ],
+        "thumbnail": "/images/fallback.webp"
+    },
+    "location": {
+        "area": "Puncak",
+        "regency": "Bogor",
+        "maps_text": "Villa Cemara, Puncak, Bogor"
+    },
+    "pool": {
+        "length": "15.00",
+        "width": "8.00",
+        "depth_shallow": "90",
+        "depth_deep": "160"
+    },
+    "gallery_images": []
+}

@@ -1,0 +1,65 @@
+{
+    "header": {
+        "title": "Buat Link",
+        "breadcrumb": "Link Booking"
+    },
+    "standardTab": {
+        "title": "Main Link",
+        "formCard": {
+            "title": "Opsi Pembuatan",
+            "description": "Pilih villa dan konfigurasi pengaturan link"
+        },
+        "whatsapp": {
+            "label": "Nomor WhatsApp (Opsional)",
+            "placeholder": "6281234567890",
+            "help": "Format: 10-15 digit tanpa spasi"
+        },
+        "isActive": {
+            "label": "Aktifkan Link Segera",
+            "activeText": "Link akan aktif segera",
+            "inactiveText": "Link akan dibuat namun tidak aktif"
+        },
+        "generateButton": "Buat Link",
+        "villaSelection": {
+            "title": "Pilih Villa",
+            "description": "Pilih villa mana untuk membuat link"
+        },
+        "selectAll": "Pilih Semua",
+        "loading": "Memuat villa...",
+        "noVillas": "Tidak ada villa tersedia",
+        "results": {
+            "title": "Link Berhasil Dibuat",
+            "created": "Dibuat",
+            "updated": "Diperbarui",
+            "failed": "Gagal",
+            "generatedLinks": "Link yang Dibuat",
+            "unknownVilla": "Villa Tidak Diketahui",
+            "done": "Selesai"
+        },
+        "validation": {
+            "selectAtLeast": "Silakan pilih minimal satu villa",
+            "invalidWhatsApp": "Nomor WhatsApp harus 10-15 digit",
+            "failedGenerate": "Gagal membuat link"
+        }
+    },
+    "fixedPriceTab": {
+        "title": "Link Harga Tetap",
+        "description": "Tetapkan harga spesifik untuk rentang tanggal. Pelanggan akan melihat harga yang sudah diisi sebelumnya saat membuka link.",
+        "villaSelection": {
+            "title": "Pilih Villa",
+            "description": "Pilih villa untuk harga tetap"
+        },
+        "loading": "Memuat villa...",
+        "noVillas": "Tidak ada villa tersedia",
+        "selectPrompt": "Pilih villa untuk membuat harga tetap",
+        "validation": {
+            "noVilla": "Tidak ada villa yang dipilih",
+            "noLink": "Link booking tidak ditemukan untuk villa ini. Silakan buat link terlebih dahulu.",
+            "failedCreate": "Gagal membuat harga tetap",
+            "success": "Harga tetap berhasil dibuat! Link booking:"
+        }
+    },
+    "errors": {
+        "failedLoad": "Gagal memuat villa"
+    }
+}

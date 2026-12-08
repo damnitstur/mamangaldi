@@ -1,0 +1,35 @@
+{
+  "name": "mamangaldi-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "db:push": "bun x drizzle-kit push",
+    "db:studio": "bun x drizzle-kit studio",
+    "seed": "bun src/seed/seed.ts",
+    "change-password": "bun src/scripts/change-password.ts",
+    "sync-images": "bun src/scripts/sync-images-to-r2.ts",
+    "sync-invoice-assets": "bun src/scripts/sync-invoice-assets.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.758.0",
+    "@hono/zod-validator": "^0.4.3",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "drizzle-orm": "^0.39.3",
+    "googleapis": "^182.0.0",
+    "hono": "^4.7.1",
+    "pdfkit": "^0.20.2",
+    "postgres": "^3.4.5",
+    "telegraf": "^4.16.3",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/bun": "latest",
+    "@types/pdfkit": "^0.17.6",
+    "drizzle-kit": "^0.30.4",
+    "typescript": "^5.7.3"
+  }
+}

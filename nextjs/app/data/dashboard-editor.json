@@ -1,0 +1,113 @@
+{
+    "StatCards": {
+        "card1": {
+            "title": "Chat / Messages",
+            "description": "Total chat bulan ini",
+            "metrics": {
+                "current": "{{totalChatThisMonth}}",
+                "previous": "{{totalChatLastMonth}}",
+                "changePercent": "{{percentageChange}}",
+                "trend": "up|down|neutral"
+            },
+            "display": "Bulan ini: {{totalChatThisMonth}} | Bulan lalu: {{totalChatLastMonth}}"
+        },
+        "card2": {
+            "title": "Top Villa (Chat Terbanyak)",
+            "description": "Villa dengan interaksi tertinggi",
+            "metrics": {
+                "villaName": "{{villaName}}",
+                "countThisMonth": "{{countThisMonth}}",
+                "countLastMonth": "{{countLastMonth}}",
+                "changePercent": "{{percentageChange}}",
+                "trend": "up|down|neutral"
+            },
+            "display": "{{villaName}}: {{countThisMonth}} chat | Bulan lalu: {{countLastMonth}}"
+        },
+        "card3": {
+            "title": "Top Customer",
+            "description": "Customer dengan chat terbanyak",
+            "metrics": {
+                "customerName": "{{customerName}}",
+                "totalChats": "{{totalChats}}",
+                "chatFrequency": "sering|medium|jarang"
+            },
+            "display": "{{customerName}}: {{totalChats}} inquiries"
+        },
+        "card4": {
+            "title": "Top Admin (Paling Dipilih)",
+            "description": "Admin yang sering ditugaskan customer",
+            "metrics": {
+                "adminName": "{{adminName}}",
+                "selectionCount": "{{selectionCount}}",
+                "appointmentRate": "{{percentageRate}}&percnt;",
+                "trend": "up|down|neutral"
+            },
+            "display": "{{adminName}}: {{selectionCount}} kali dipilih"
+        }
+    },
+    "ChatHistoryTable": {
+        "description": "Riwayat semua chat/inquiry tentang villa bulan ini",
+        "filters": {
+            "customerName": "Filter by customer",
+            "villaName": "Filter by villa",
+            "adminResponsible": "Filter by admin",
+            "dateRange": "Select date range (bulan ini / custom)",
+            "action": "Apply"
+        },
+        "columns": {
+            "no": "No.",
+            "date": "Tanggal",
+            "customer": "Nama Customer",
+            "villa": "Villa",
+            "admin": "Admin Assign",
+            "checkInOut": "Check-in / Check-out",
+            "guests": "Jumlah Tamu",
+            "lastUpdate": "Update Terakhir"
+        },
+        "defaultSort": "date_desc",
+        "pageSize": 10
+    },
+    "DataSources": {
+        "card1": {
+            "query": "Count bookings/messages WHERE createdAt >= firstDayOfMonth AND createdAt < firstDayOfCurrentMonth",
+            "compare": "Count bookings/messages WHERE createdAt >= firstDayOfLastMonth AND createdAt < firstDayOfMonth"
+        },
+        "card2": {
+            "query": "SELECT villa_id, COUNT(*) as count FROM bookings WHERE createdAt >= firstDayOfMonth AND createdAt < today GROUP BY villa_id ORDER BY count DESC LIMIT 1",
+            "compare": "SELECT COUNT(*) FROM bookings WHERE villa_id = {{topVillaThisMonth.id}} AND createdAt >= firstDayOfLastMonth AND createdAt < firstDayOfMonth"
+        },
+        "card3": {
+            "query": "SELECT customer_name, COUNT(*) as totalChats FROM bookings WHERE createdAt >= firstDayOfMonth GROUP BY customer_name ORDER BY totalChats DESC LIMIT 1"
+        },
+        "card4": {
+            "query": "SELECT admin_id, admin_name, COUNT(*) as selectionCount FROM bookings WHERE createdAt >= firstDayOfMonth AND admin_id IS NOT NULL GROUP BY admin_id ORDER BY selectionCount DESC LIMIT 1"
+        }
+    },
+    "UI": {
+        "pageTitle": "Editor Dashboard",
+        "pageWelcome": "Selamat datang, {name}! Berikut adalah analisis chat inquiry Anda.",
+        "tableTitle": "Chat History",
+        "tableFilters": {
+            "customer": "Customer",
+            "villa": "Villa",
+            "admin": "Admin",
+            "period": "Period"
+        },
+        "tableFilterValues": {
+            "all": "All",
+            "thisMonth": "This Month",
+            "allTime": "All Time"
+        },
+        "tableHeaders": {
+            "date": "Date",
+            "customer": "Customer",
+            "villa": "Villa",
+            "admin": "Admin",
+            "checkInOut": "Check-in / Out",
+            "guests": "Guests"
+        },
+        "tableEmptyState": "No data",
+        "tablePagination": "Page {page} of {total} · {current} of {total_records} records",
+        "tableDescription": "Riwayat inquiry - {count} data"
+    }
+}

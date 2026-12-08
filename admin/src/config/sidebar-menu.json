@@ -1,0 +1,120 @@
+{
+  "teams": [
+    {
+      "name": "Mamang Aldi",
+      "plan": "Admin Panel"
+    }
+  ],
+  "navMain": [
+    {
+      "title": "Dashboard",
+      "url": "/admin",
+      "icon": "Home"
+    },
+    {
+      "title": "Catalog",
+      "icon": "Building2",
+      "isGroup": true,
+      "items": [
+        {
+          "title": "Katalog",
+          "url": "/katalog",
+          "requiredPermission": "ViewAny:Villa"
+        },
+        {
+          "title": "Gallery",
+          "url": "/gallery",
+          "requiredPermission": "ViewAny:Gallery"
+        },
+        {
+          "title": "Pricing",
+          "url": "/pricing",
+          "requiredPermission": "ViewAny:Villa"
+        },
+        {
+          "title": "Calendar",
+          "url": "/calendar",
+          "requiredPermission": "ViewAny:Villa"
+        },
+        {
+          "title": "Calendar Export",
+          "url": "/calendar/export",
+          "requiredPermission": "ViewAny:Villa"
+        },
+        {
+          "title": "Sync to website",
+          "url": "/admin/json-sync",
+          "requiredPermission": "ViewAny:Villa"
+        }
+      ]
+    },
+    {
+      "title": "Reservasi",
+      "icon": "CalendarCheck",
+      "isGroup": true,
+      "items": [
+        {
+          "title": "Semua Reservasi",
+          "url": "/admin/reservations",
+          "requiredPermission": "ViewAny:Booking"
+        },
+        {
+          "title": "Permintaan Booking",
+          "url": "/admin/reservation-requests",
+          "requiredPermission": "ViewAny:Booking"
+        }
+      ]
+    },
+    {
+      "title": "Task",
+      "icon": "ClipboardList",
+      "isGroup": true,
+      "items": [
+        {
+          "title": "Monitoring Task",
+          "url": "/admin/tasks",
+          "requiredPermission": "ViewAny:User"
+        }
+      ]
+    },
+    {
+      "title": "Invoice",
+      "icon": "FileText",
+      "isGroup": true,
+      "items": [
+        {
+          "title": "Daftar Invoice",
+          "url": "/admin/invoices",
+          "requiredPermission": "ViewAny:Invoice"
+        },
+        {
+          "title": "Arsip Invoice",
+          "url": "/admin/invoice-archives",
+          "requiredPermission": "ViewAny:Invoice"
+        }
+      ]
+    },
+    {
+      "title": "Sync OTA",
+      "icon": "RefreshCw",
+      "isGroup": true,
+      "items": [
+        {
+          "title": "OTA via ICS",
+          "url": "/ota/ics",
+          "requiredPermission": "ViewAny:Villa"
+        },
+        {
+          "title": "OTA via API",
+          "url": "/ota/api",
+          "requiredPermission": "ViewAny:Villa"
+        },
+        {
+          "title": "Google Calendar",
+          "url": "/ota/google-calendar",
+          "requiredPermission": "ViewAny:Villa"
+        }
+      ]
+    }
+  ]
+}

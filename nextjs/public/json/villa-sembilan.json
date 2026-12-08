@@ -1,0 +1,65 @@
+{
+    "id": "v-009",
+    "name": "Villa Sembilan",
+    "slug": "villa-sembilan",
+    "description": "Villa terbaru kami dengan desain ultra-modern dan fasilitas premium. Segera hadir dengan harga spesial grand opening!",
+    "capacity": 30,
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "category": "premium",
+    "thumbnail": "/images/fallback.webp",
+    "isFeatured": true,
+    "isActive": true,
+    "rating": null,
+    "opening_date": "2026-08-18T00:00:00",
+    "amenities": {
+        "private_pool": true,
+        "karaoke": true,
+        "wifi": true,
+        "water_heater": true,
+        "kitchen_set": true,
+        "alat_bbq": true,
+        "biliard": true,
+        "tenis": true,
+        "gathering_space": true,
+        "playground": true,
+        "floaties": true
+    },
+    "pricing": {
+        "weekday": 4000000,
+        "friday": 4800000,
+        "weekend": 5500000,
+        "discounts": [
+            {
+                "id": "promo-009",
+                "name": "Grand Opening Special",
+                "promo_type": "general",
+                "discount_type": "percentage",
+                "discount_value": 50,
+                "start_date": "2026-08-18",
+                "end_date": "2026-09-30",
+                "min_stay_days": 1
+            }
+        ]
+    },
+    "summaryPrice": 2000000,
+    "summaryOriginalPrice": 4000000,
+    "media": {
+        "gallery": [
+            "/images/fallback.webp"
+        ],
+        "thumbnail": "/images/fallback.webp"
+    },
+    "location": {
+        "area": "Puncak",
+        "regency": "Bogor",
+        "maps_text": "Villa New, Puncak, Bogor"
+    },
+    "pool": {
+        "length": "12.00",
+        "width": "6.00",
+        "depth_shallow": "90",
+        "depth_deep": "150"
+    },
+    "gallery_images": []
+}

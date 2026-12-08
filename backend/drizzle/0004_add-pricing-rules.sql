@@ -1,0 +1,1 @@
+ALTER TABLE property_pricing ADD COLUMN IF NOT EXISTS pricing_rules jsonb;
