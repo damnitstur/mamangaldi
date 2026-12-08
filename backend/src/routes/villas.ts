@@ -152,6 +152,7 @@ villasApp.post('/', authMiddleware, async (c) => {
         customAmenities: Array.isArray(body.custom_facilities || body.custom_amenities)
           ? (body.custom_facilities || body.custom_amenities).filter((s: any) => typeof s === 'string' && s.trim())
           : [],
+        acNotes: body.ac_notes ?? body.acNotes ?? null,
       });
 
       // 3. Insert Capacity
@@ -268,7 +269,7 @@ villasApp.post('/', authMiddleware, async (c) => {
       const amenityKeys = [
         'private_pool', 'wifi', 'kitchen_set', 'karaoke', 'water_heater', 'alat_bbq',
         'biliard', 'tenis', 'gathering_space', 'playground', 'floaties', 'smart_tv',
-        'rooftop', 'mountain_view'
+        'rooftop', 'mountain_view', 'ac'
       ];
       const selectedSlugs: string[] = [];
       for (const k of amenityKeys) {
@@ -287,7 +288,19 @@ villasApp.post('/', authMiddleware, async (c) => {
         const slugToId = new Map(allAmenities.map((a) => [a.slug, a.id]));
         const toInsert = [];
         for (const slug of selectedSlugs) {
-          const aId = slugToId.get(slug);
+          let aId = slugToId.get(slug);
+          if (!aId) {
+            const label = slug.replace(/_/g, ' ').replace(/\b\w/g, (ch) => ch.toUpperCase());
+            const [createdAmenity] = await tx
+              .insert(amenities)
+              .values({ name: label, slug, category: 'facility' })
+              .onConflictDoNothing()
+              .returning({ id: amenities.id });
+            if (createdAmenity) {
+              aId = createdAmenity.id;
+              slugToId.set(slug, aId);
+            }
+          }
           if (aId) {
             toInsert.push({ propertyId, amenityId: aId });
           }
@@ -415,11 +428,14 @@ villasApp.put('/:id', authMiddleware, async (c) => {
         body.additional !== undefined ||
         body.additional_notes !== undefined ||
         body.custom_facilities !== undefined ||
-        body.custom_amenities !== undefined;
+        body.custom_amenities !== undefined ||
+        body.ac_notes !== undefined ||
+        body.acNotes !== undefined;
 
       if (hasDetailsUpdate) {
         const aboutVal = body.tentang_villa ?? body.description ?? body.about;
         const notesVal = body.additional ?? body.additional_notes;
+        const acNotesVal = body.ac_notes !== undefined ? body.ac_notes : body.acNotes;
         const customAmVal = Array.isArray(body.custom_facilities || body.custom_amenities)
           ? (body.custom_facilities || body.custom_amenities).filter((s: any) => typeof s === 'string' && s.trim())
           : undefined;
@@ -433,6 +449,7 @@ villasApp.put('/:id', authMiddleware, async (c) => {
             houseRules: body.house_rules || null,
             cancellationPolicy: body.cancellation_policy || null,
             customAmenities: customAmVal || [],
+            acNotes: acNotesVal ?? null,
           })
           .onConflictDoUpdate({
             target: propertyDetails.propertyId,
@@ -442,6 +459,7 @@ villasApp.put('/:id', authMiddleware, async (c) => {
               ...(body.house_rules !== undefined ? { houseRules: body.house_rules } : {}),
               ...(body.cancellation_policy !== undefined ? { cancellationPolicy: body.cancellation_policy } : {}),
               ...(customAmVal !== undefined ? { customAmenities: customAmVal } : {}),
+              ...(acNotesVal !== undefined ? { acNotes: acNotesVal || null } : {}),
               updatedAt: new Date(),
             },
           });
@@ -803,7 +821,7 @@ villasApp.put('/:id', authMiddleware, async (c) => {
       const amenityKeys = [
         'private_pool', 'wifi', 'kitchen_set', 'karaoke', 'water_heater', 'alat_bbq',
         'biliard', 'tenis', 'gathering_space', 'playground', 'floaties', 'smart_tv',
-        'rooftop', 'mountain_view'
+        'rooftop', 'mountain_view', 'ac'
       ];
       const hasAmenityUpdate =
         amenityKeys.some((k) => body[k] !== undefined) ||
@@ -834,7 +852,19 @@ villasApp.put('/:id', authMiddleware, async (c) => {
           const slugToId = new Map(allAmenities.map((a) => [a.slug, a.id]));
           const toInsert = [];
           for (const slug of selectedSlugs) {
-            const aId = slugToId.get(slug);
+            let aId = slugToId.get(slug);
+            if (!aId) {
+              const label = slug.replace(/_/g, ' ').replace(/\b\w/g, (ch) => ch.toUpperCase());
+              const [createdAmenity] = await tx
+                .insert(amenities)
+                .values({ name: label, slug, category: 'facility' })
+                .onConflictDoNothing()
+                .returning({ id: amenities.id });
+              if (createdAmenity) {
+                aId = createdAmenity.id;
+                slugToId.set(slug, aId);
+              }
+            }
             if (aId) {
               toInsert.push({ propertyId: id, amenityId: aId });
             }

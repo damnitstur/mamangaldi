@@ -358,6 +358,8 @@ export default function KatalogFormPage() {
         villa.gathering_space ?? villa.amenities?.gathering_space ?? false,
       playground: villa.playground ?? villa.amenities?.playground ?? false,
       smart_tv: villa.smart_tv ?? villa.amenities?.smart_tv ?? false,
+      ac: villa.ac ?? villa.amenities?.ac ?? false,
+      ac_notes: villa.ac_notes ?? villa.acNotes ?? '',
       custom_facilities: Array.isArray(
         villa.custom_facilities || villa.custom_amenities
       )
@@ -551,6 +553,8 @@ export default function KatalogFormPage() {
         gathering_space: formData.gathering_space,
         playground: formData.playground,
         smart_tv: formData.smart_tv,
+        ac: formData.ac,
+        ac_notes: formData.ac ? (formData.ac_notes?.trim() || '') : '',
         custom_facilities: formData.custom_facilities || [],
 
         // 7. Informasi Parkir

@@ -10,7 +10,7 @@ import {
   FieldSeparator,
   FieldSet,
 } from "@/components/ui/field"
-import { Plus, X } from 'lucide-react'
+import { Plus, X, Wind } from 'lucide-react'
 import { KatalogFormData } from '@/types/Katalog'
 
 interface Props {
@@ -82,6 +82,46 @@ export function FasilitasSection({ formData, setFormData }: Props) {
                 />
               </Field>
             ))}
+
+            {/* AC (Air Conditioner) dengan keterangan/catatan khusus */}
+            <div className="col-span-2 sm:col-span-2 md:col-span-3 rounded-lg border bg-muted/20 p-3 space-y-3 transition-colors">
+              <div className="flex items-center justify-between gap-2">
+                <FieldLabel htmlFor="ac" className="cursor-pointer text-xs font-medium flex items-center gap-1.5">
+                  <Wind className="w-3.5 h-3.5 text-muted-foreground" />
+                  AC (Air Conditioner)
+                </FieldLabel>
+                <Switch
+                  id="ac"
+                  checked={Boolean(formData.ac)}
+                  onCheckedChange={(checked) =>
+                    setFormData((prev) => ({
+                      ...prev,
+                      ac: checked,
+                    }))
+                  }
+                />
+              </div>
+
+              {formData.ac && (
+                <div className="pt-1 space-y-1.5">
+                  <FieldLabel htmlFor="ac_notes" className="text-[11px] text-muted-foreground">
+                    Keterangan / Catatan AC
+                  </FieldLabel>
+                  <Input
+                    id="ac_notes"
+                    value={formData.ac_notes || ''}
+                    onChange={(e) =>
+                      setFormData((prev) => ({
+                        ...prev,
+                        ac_notes: e.target.value,
+                      }))
+                    }
+                    placeholder="Contoh: AC di 4 kamar tidur, atau hanya kamar utama & ruang keluarga..."
+                    className="text-sm bg-background"
+                  />
+                </div>
+              )}
+            </div>
           </div>
 
           <FieldSeparator />

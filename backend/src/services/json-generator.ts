@@ -314,6 +314,8 @@ export async function buildVillaData(prop: any) {
     smart_tv: !!amenitiesMap['smart_tv'],
     rooftop: !!amenitiesMap['rooftop'],
     mountain_view: !!amenitiesMap['mountain_view'],
+    ac: !!amenitiesMap['ac'],
+    ac_notes: (details as any)?.acNotes || '',
     custom_amenities: (details as any)?.customAmenities || [],
     custom_facilities: (details as any)?.customAmenities || [],
     // Flat Operations & Rules

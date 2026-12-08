@@ -68,6 +68,7 @@ export const propertyDetails = pgTable('property_details', {
   houseRules: text('house_rules'),
   cancellationPolicy: text('cancellation_policy'),
   customAmenities: jsonb('custom_amenities').$type<string[]>(),
+  acNotes: text('ac_notes'),
   createdAt: timestamp('created_at', { withTimezone: true }).defaultNow().notNull(),
   updatedAt: timestamp('updated_at', { withTimezone: true }).defaultNow().notNull(),
 });

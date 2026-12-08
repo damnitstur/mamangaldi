@@ -107,6 +107,8 @@ export interface KatalogFormData {
   gathering_space: boolean
   playground: boolean
   smart_tv: boolean
+  ac: boolean
+  ac_notes: string
   custom_facilities: string[]
 
   // 7. Informasi Parkir
@@ -203,6 +205,8 @@ export const EMPTY_KATALOG_FORM: KatalogFormData = {
   gathering_space: false,
   playground: false,
   smart_tv: false,
+  ac: false,
+  ac_notes: '',
   custom_facilities: [],
 
   parkir: '',
