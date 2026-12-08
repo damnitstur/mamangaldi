@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useEffect, useCallback } from 'react'
 import {
   Dialog,
   DialogContent,
@@ -72,21 +72,41 @@ export function GalleryLightboxModal({
   onSaveToDraft,
   onDelete,
 }: GalleryLightboxModalProps) {
-  if (currentIndex === null || !images[currentIndex]) return null
-
-  const currentImage = images[currentIndex]
-  const isEditingThis = editingImageId === currentImage.id
-
-  const getHighResUrl = (img: GalleryImage) => {
+  const getPreviewUrl = useCallback((img: GalleryImage) => {
+    if (img.sizes?.thumbnail) return img.sizes.thumbnail
+    if (img.sizes?.medium) return img.sizes.medium
     if (img.sizes?.high) return img.sizes.high
     if (img.sizes?.original) return img.sizes.original
     const raw = img.image_url || img.url || ''
     if (raw.startsWith('http://') || raw.startsWith('https://')) return raw
     const path = raw.startsWith('/') ? raw : `/${raw}`
     return path.startsWith('/storage/') ? path : `/storage${path}`
-  }
+  }, [])
 
-  const highResUrl = getHighResUrl(currentImage)
+  // Preload adjacent thumbnails for instant Prev/Next switching
+  useEffect(() => {
+    if (!isOpen || currentIndex === null) return
+    const candidates = [
+      images[currentIndex - 1],
+      images[currentIndex + 1],
+      images[currentIndex + 2],
+    ].filter((img): img is GalleryImage => Boolean(img))
+
+    candidates.forEach((img) => {
+      const url = getPreviewUrl(img)
+      if (url) {
+        const preloader = new window.Image()
+        preloader.decoding = 'async'
+        preloader.src = url
+      }
+    })
+  }, [isOpen, currentIndex, images, getPreviewUrl])
+
+  if (currentIndex === null || !images[currentIndex]) return null
+
+  const currentImage = images[currentIndex]
+  const isEditingThis = editingImageId === currentImage.id
+  const previewUrl = getPreviewUrl(currentImage)
 
   return (
     <Dialog open={isOpen} onOpenChange={(open) => !open && onClose()}>
@@ -105,8 +125,10 @@ export function GalleryLightboxModal({
             )}
 
             <img
-              src={highResUrl}
+              key={currentImage.id}
+              src={previewUrl}
               alt={currentImage.title || currentImage.alt_text}
+              decoding="async"
               className="max-w-full max-h-[calc(90vh-128px)] object-contain rounded-lg shadow-lg"
             />
 

@@ -199,11 +199,32 @@ export default function GalleryEditPage() {
     }
   }
 
-  const getHighResUrl = (img: GalleryImage) => {
+  const getPreviewUrl = useCallback((img: GalleryImage) => {
+    if (img.sizes?.thumbnail) return img.sizes.thumbnail
+    if (img.sizes?.medium) return img.sizes.medium
     if (img.sizes?.high) return img.sizes.high
     if (img.sizes?.original) return img.sizes.original
     return img.image_url || img.url || ''
-  }
+  }, [])
+
+  // Preload adjacent thumbnails (prev + next 2) so Next/Prev navigation feels instant
+  useEffect(() => {
+    if (currentIndex < 0 || images.length === 0) return
+    const candidates = [
+      images[currentIndex - 1],
+      images[currentIndex + 1],
+      images[currentIndex + 2],
+    ].filter((img): img is GalleryImage => Boolean(img))
+
+    candidates.forEach((img) => {
+      const url = getPreviewUrl(img)
+      if (url) {
+        const preloader = new window.Image()
+        preloader.decoding = 'async'
+        preloader.src = url
+      }
+    })
+  }, [currentIndex, images, getPreviewUrl])
 
   if (authLoading || loadingGallery) {
     return (
@@ -231,7 +252,7 @@ export default function GalleryEditPage() {
     )
   }
 
-  const highResUrl = getHighResUrl(currentImage)
+  const previewUrl = getPreviewUrl(currentImage)
 
   return (
     <ProtectedPage requiredPermissions={['ViewAny:Gallery']}>
@@ -315,8 +336,10 @@ export default function GalleryEditPage() {
               )}
 
               <img
-                src={highResUrl}
+                key={currentImage.id}
+                src={previewUrl}
                 alt={currentImage.title || currentImage.alt_text}
+                decoding="async"
                 className="w-full max-h-[70vh] object-contain bg-muted/40"
               />
 
