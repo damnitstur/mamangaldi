@@ -1,9 +1,0 @@
-node_modules
-.next
-dist
-build
-coverage
-public/villa-images
-scripts/**/resync-*.js
-*.min.js
-*.map
