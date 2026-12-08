@@ -6,6 +6,7 @@ import { usePropertyMedia } from '@/hooks/queries/usePropertyMedia'
 import { useDeletePropertyMedia } from '@/hooks/mutations/useDeletePropertyMedia'
 import titles from '@/config/titles.json'
 import { applyAutoOrder } from '@/utils/GalleryAutoOrdering'
+import { GALLERY_SELECTED_VILLA_KEY } from './galleryConstants'
 
 export function useGalleryManager() {
   const queryClient = useQueryClient()
@@ -14,7 +15,16 @@ export function useGalleryManager() {
   const { data: propertiesData, isLoading: villasLoading } = useProperties()
   const villas = propertiesData?.villas || []
 
-  const [selectedVillaId, setSelectedVillaId] = useState<number | null>(null)
+  const [selectedVillaId, setSelectedVillaIdState] = useState<number | null>(null)
+  const setSelectedVillaId = (id: number | null) => {
+    setSelectedVillaIdState(id)
+    setCategoryFilter('all')
+    if (id !== null) {
+      try {
+        localStorage.setItem(GALLERY_SELECTED_VILLA_KEY, String(id))
+      } catch {}
+    }
+  }
   const selectedVilla = useMemo(
     () => villas.find((v) => v.id === selectedVillaId),
     [villas, selectedVillaId]
@@ -68,10 +78,20 @@ export function useGalleryManager() {
     setDraftImages(JSON.parse(JSON.stringify(galleryImages)))
   }, [galleryImages])
 
-  // Set default villa saat villas pertama kali dimuat
+  // Restore villa terakhir dari localStorage saat villas pertama kali dimuat
   useEffect(() => {
     if (villas.length > 0 && selectedVillaId === null) {
-      setSelectedVillaId(villas[0].id)
+      let restoredId: number | null = null
+      try {
+        const saved = localStorage.getItem(GALLERY_SELECTED_VILLA_KEY)
+        if (saved) {
+          const match = villas.find(
+            (v) => String(v.id) === saved || (v.slug && v.slug === saved)
+          )
+          if (match) restoredId = match.id
+        }
+      } catch {}
+      setSelectedVillaIdState(restoredId ?? villas[0].id)
     }
   }, [villas, selectedVillaId])
 

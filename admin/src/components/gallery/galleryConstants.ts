@@ -1,3 +1,5 @@
+export const GALLERY_SELECTED_VILLA_KEY = 'mamangaldi_gallery_selected_villa'
+
 export interface GalleryCategoryOption {
   value: string
   label: string

@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useMemo, useCallback } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
+import { useQueryClient } from '@tanstack/react-query'
 import { ProtectedPage } from '@/components/ProtectedPage'
 import { AdminLayout } from '@/components/layouts/AdminLayout'
 import { Card, CardContent } from '@/components/ui/card'
@@ -32,34 +33,63 @@ import {
   Loader2,
   AlertCircle,
   Save,
+  RotateCcw,
 } from 'lucide-react'
 import { galleryApiClient, GalleryImage } from '@/api/GalleryApiClient'
 import { useAuth } from '@/context/AuthContext'
 import titles from '@/config/titles.json'
-import { GALLERY_CATEGORIES } from '@/components/gallery/galleryConstants'
+import {
+  GALLERY_CATEGORIES,
+  GALLERY_SELECTED_VILLA_KEY,
+} from '@/components/gallery/galleryConstants'
 import { generateAutoTitle } from '@/utils/GalleryAutoOrdering'
+
+interface PhotoDraft {
+  title: string
+  category: string
+  description: string
+  sort_order: number
+  is_featured: boolean
+  is_cover: boolean
+}
+
+function getBaseValues(img: GalleryImage): PhotoDraft {
+  return {
+    title: img.title || img.alt_text || '',
+    category: (img.category || 'general').toLowerCase(),
+    description: img.description || '',
+    sort_order: img.sort_order || 1,
+    is_featured: Boolean(img.is_featured),
+    is_cover: Boolean(img.is_cover),
+  }
+}
+
+function isSameDraft(a: PhotoDraft, b: PhotoDraft): boolean {
+  return (
+    a.title === b.title &&
+    a.category === b.category &&
+    a.description === b.description &&
+    a.sort_order === b.sort_order &&
+    a.is_featured === b.is_featured &&
+    a.is_cover === b.is_cover
+  )
+}
 
 export default function GalleryEditPage() {
   const navigate = useNavigate()
+  const queryClient = useQueryClient()
   const { villaSlug, mediaId } = useParams<{ villaSlug: string; mediaId: string }>()
   const { user, isLoading: authLoading } = useAuth()
 
   // All gallery images for this villa (for prev/next navigation)
   const [images, setImages] = useState<GalleryImage[]>([])
+  // Multi-photo local drafts keyed by mediaId (persists across Next/Prev!)
+  const [drafts, setDrafts] = useState<Record<number, PhotoDraft>>({})
   const [loadingGallery, setLoadingGallery] = useState(true)
   const [saving, setSaving] = useState(false)
   const [deleting, setDeleting] = useState(false)
   const [error, setError] = useState('')
   const [success, setSuccess] = useState('')
-
-  // Edit form state
-  const [editTitle, setEditTitle] = useState('')
-  const [editCategory, setEditCategory] = useState('general')
-  const [editDescription, setEditDescription] = useState('')
-  const [editSortOrder, setEditSortOrder] = useState(1)
-  const [editIsFeatured, setEditIsFeatured] = useState(false)
-  const [editIsCover, setEditIsCover] = useState(false)
-  const [isDirty, setIsDirty] = useState(false)
 
   // Current image derived from params
   const currentMediaId = mediaId ? parseInt(mediaId) : null
@@ -74,10 +104,46 @@ export default function GalleryEditPage() {
   const prevImage = currentIndex > 0 ? images[currentIndex - 1] : null
   const nextImage = currentIndex < images.length - 1 ? images[currentIndex + 1] : null
 
+  // Effective values for current photo (draft if edited, else original server data)
+  const currentValues = useMemo<PhotoDraft>(() => {
+    if (!currentImage) {
+      return {
+        title: '',
+        category: 'general',
+        description: '',
+        sort_order: 1,
+        is_featured: false,
+        is_cover: false,
+      }
+    }
+    return drafts[currentImage.id] ?? getBaseValues(currentImage)
+  }, [currentImage, drafts])
+
+  const changedIds = useMemo(
+    () => Object.keys(drafts).map(Number),
+    [drafts]
+  )
+  const changedCount = changedIds.length
+  const isCurrentDirty = currentImage ? Boolean(drafts[currentImage.id]) : false
+
+  // Persist active villa to localStorage so returning to /gallery selects the same villa
+  useEffect(() => {
+    if (images.length > 0 && images[0].property_id) {
+      try {
+        localStorage.setItem(GALLERY_SELECTED_VILLA_KEY, String(images[0].property_id))
+      } catch {}
+    } else if (villaSlug) {
+      try {
+        localStorage.setItem(GALLERY_SELECTED_VILLA_KEY, villaSlug)
+      } catch {}
+    }
+  }, [images, villaSlug])
+
   // Load gallery images for the villa
   useEffect(() => {
     if (!villaSlug) return
     setLoadingGallery(true)
+    setDrafts({})
     galleryApiClient
       .getGallery(villaSlug as any)
       .then((imgs) => setImages(imgs))
@@ -85,20 +151,23 @@ export default function GalleryEditPage() {
       .finally(() => setLoadingGallery(false))
   }, [villaSlug])
 
-  // Sync form fields when current image changes
+  // Clear transient alerts when switching photos (keep drafts intact!)
   useEffect(() => {
-    if (!currentImage) return
-    const autoTitle = generateAutoTitle(currentImage.category, currentImage.is_cover)
-    setEditTitle(currentImage.title || autoTitle)
-    setEditCategory(currentImage.category || 'general')
-    setEditDescription(currentImage.description || '')
-    setEditSortOrder(currentImage.sort_order || 1)
-    setEditIsFeatured(currentImage.is_featured || false)
-    setEditIsCover(currentImage.is_cover || false)
-    setIsDirty(false)
     setError('')
     setSuccess('')
   }, [currentImage?.id])
+
+  const handleBackToGallery = useCallback(() => {
+    if (
+      changedCount > 0 &&
+      !window.confirm(
+        `Masih ada ${changedCount} foto di draf yang belum disimpan. Yakin kembali ke Gallery tanpa menyimpan?`
+      )
+    ) {
+      return
+    }
+    navigate('/gallery')
+  }, [changedCount, navigate])
 
   // Keyboard navigation
   useEffect(() => {
@@ -116,59 +185,127 @@ export default function GalleryEditPage() {
       } else if (e.key === 'ArrowLeft' && prevImage) {
         navigate(`/gallery/${villaSlug}/${prevImage.id}`)
       } else if (e.key === 'Escape') {
-        navigate('/gallery')
+        handleBackToGallery()
       }
     }
     window.addEventListener('keydown', handleKey)
     return () => window.removeEventListener('keydown', handleKey)
-  }, [villaSlug, prevImage, nextImage, navigate])
+  }, [villaSlug, prevImage, nextImage, navigate, handleBackToGallery])
 
   // Redirect if not authed
   useEffect(() => {
     if (!authLoading && !user) navigate('/login')
   }, [user, authLoading, navigate])
 
-  const markDirty = useCallback(() => setIsDirty(true), [])
+  // Update a field in draft for the current photo (auto-clean if reverted to original)
+  const updateCurrentDraft = useCallback(
+    (patch: Partial<PhotoDraft>) => {
+      if (!currentImage) return
+      const targetId = currentImage.id
+      const base = getBaseValues(currentImage)
 
-  const handleSave = async () => {
+      setDrafts((prev) => {
+        const nextMap: Record<number, PhotoDraft> = { ...prev }
+        const existing = nextMap[targetId] ?? base
+        const updated: PhotoDraft = { ...existing, ...patch }
+
+        // If setting this photo as cover, unset cover on any other photo
+        if (patch.is_cover === true) {
+          for (const img of images) {
+            if (img.id === targetId) continue
+            const imgBase = getBaseValues(img)
+            const imgCurrent = nextMap[img.id] ?? imgBase
+            if (imgCurrent.is_cover) {
+              const cleared = { ...imgCurrent, is_cover: false }
+              if (isSameDraft(cleared, imgBase)) {
+                delete nextMap[img.id]
+              } else {
+                nextMap[img.id] = cleared
+              }
+            }
+          }
+        }
+
+        if (isSameDraft(updated, base)) {
+          delete nextMap[targetId]
+        } else {
+          nextMap[targetId] = updated
+        }
+        return nextMap
+      })
+    },
+    [currentImage, images]
+  )
+
+  const handleDiscardAllDrafts = () => {
+    if (changedCount === 0) return
+    if (!window.confirm(`Batalkan draf perubahan pada ${changedCount} foto?`)) return
+    setDrafts({})
+    setError('')
+    setSuccess('')
+  }
+
+  // Save ONLY photos that actually changed in a single batch-update request
+  const handleSaveAll = async () => {
     if (!currentImage || !villaSlug) return
+    if (changedCount === 0) {
+      setSuccess('Tidak ada perubahan untuk disimpan.')
+      setTimeout(() => setSuccess(''), 2000)
+      return
+    }
+
     try {
       setSaving(true)
       setError('')
-      // Resolve villa numeric ID from the gallery data
       const villaId = currentImage.property_id
-      await galleryApiClient.updateGalleryImage(villaId, currentImage.id, {
-        title: editTitle,
-        alt_text: editTitle,
-        category: editCategory,
-        description: editDescription,
-        sort_order: editSortOrder,
-        is_featured: editIsFeatured,
-        is_cover: editIsCover,
+
+      const changedPayload = changedIds.map((id) => {
+        const d = drafts[id]
+        return {
+          id,
+          property_id: villaId,
+          title: d.title,
+          alt_text: d.title,
+          category: d.category,
+          description: d.description,
+          sort_order: d.sort_order,
+          is_featured: d.is_featured,
+          is_cover: d.is_cover,
+        }
       })
-      setIsDirty(false)
-      setSuccess('Foto berhasil disimpan!')
-      // Update local list
-      setImages((prev) =>
-        prev.map((img) =>
-          img.id === currentImage.id
-            ? {
-                ...img,
-                title: editTitle,
-                alt_text: editTitle,
-                category: editCategory,
-                description: editDescription,
-                sort_order: editSortOrder,
-                is_featured: editIsFeatured,
-                is_cover: editIsCover,
-              }
-            : img
-        )
-      )
+
+      await galleryApiClient.batchUpdateGalleryImages(villaId, changedPayload)
+
+      // Apply saved changes to local images list
+      const updatedImages = images.map((img) => {
+        const d = drafts[img.id]
+        if (!d) return img
+        return {
+          ...img,
+          title: d.title,
+          alt_text: d.title,
+          category: d.category,
+          description: d.description,
+          sort_order: d.sort_order,
+          is_featured: d.is_featured,
+          is_cover: d.is_cover,
+        }
+      })
+
+      setImages(updatedImages)
+      setDrafts({})
+      queryClient.setQueryData(['property-media', villaId], updatedImages)
+      queryClient.invalidateQueries({ queryKey: ['property-media', villaId] })
+
+      try {
+        localStorage.setItem(GALLERY_SELECTED_VILLA_KEY, String(villaId))
+      } catch {}
+
+      setSuccess(`Berhasil menyimpan perubahan untuk ${changedPayload.length} foto!`)
       setTimeout(() => {
         setSuccess('')
         navigate('/gallery')
-      }, 1200)
+      }, 900)
     } catch (err: any) {
       setError(`Gagal menyimpan: ${err.response?.data?.message || err.message}`)
     } finally {
@@ -184,6 +321,15 @@ export default function GalleryEditPage() {
       setError('')
       const villaId = currentImage.property_id
       await galleryApiClient.deleteGalleryImage(villaId, currentImage.id)
+      // Remove deleted image from local state & drafts
+      setImages((prev) => prev.filter((img) => img.id !== currentImage.id))
+      setDrafts((prev) => {
+        const next = { ...prev }
+        delete next[currentImage.id]
+        return next
+      })
+      queryClient.invalidateQueries({ queryKey: ['property-media', villaId] })
+
       // Navigate to next, prev, or back to gallery
       if (nextImage) {
         navigate(`/gallery/${villaSlug}/${nextImage.id}`, { replace: true })
@@ -259,11 +405,11 @@ export default function GalleryEditPage() {
       <AdminLayout title="Edit Foto" contentClassName="flex flex-col gap-4">
         {/* Top Navigation Bar */}
         <div className="flex items-center justify-between flex-wrap gap-3">
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 flex-wrap">
             <Button
               variant="outline"
               size="sm"
-              onClick={() => navigate('/gallery')}
+              onClick={handleBackToGallery}
               className="gap-2"
             >
               <ArrowLeft className="h-4 w-4" />
@@ -276,6 +422,23 @@ export default function GalleryEditPage() {
                 {currentIndex + 1} / {images.length} foto
               </span>
             </div>
+            {changedCount > 0 && (
+              <div className="flex items-center gap-2">
+                <Badge className="bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">
+                  {changedCount} foto dalam draf
+                </Badge>
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  onClick={handleDiscardAllDrafts}
+                  disabled={saving}
+                  className="h-7 px-2 text-xs text-muted-foreground hover:text-destructive gap-1"
+                >
+                  <RotateCcw className="h-3.5 w-3.5" />
+                  Reset Draf
+                </Button>
+              </div>
+            )}
           </div>
 
           {/* Prev / Next navigation */}
@@ -338,7 +501,7 @@ export default function GalleryEditPage() {
               <img
                 key={currentImage.id}
                 src={previewUrl}
-                alt={currentImage.title || currentImage.alt_text}
+                alt={currentValues.title || currentImage.alt_text}
                 decoding="async"
                 className="w-full max-h-[70vh] object-contain bg-muted/40"
               />
@@ -382,10 +545,13 @@ export default function GalleryEditPage() {
                   {currentIndex + 1} / {images.length}
                 </Badge>
                 <div className="flex gap-1">
-                  {currentImage.is_cover && (
+                  {isCurrentDirty && (
+                    <Badge className="bg-amber-600 border-0 text-white text-[10px]">DRAF</Badge>
+                  )}
+                  {currentValues.is_cover && (
                     <Badge className="bg-amber-500 border-0 text-white text-[10px]">COVER</Badge>
                   )}
-                  {currentImage.is_featured && (
+                  {currentValues.is_featured && (
                     <Badge className="bg-emerald-600 border-0 text-white text-[10px]">UNGGULAN</Badge>
                   )}
                   {currentImage.sizes && (
@@ -403,15 +569,17 @@ export default function GalleryEditPage() {
             <CardContent className="p-6 space-y-5">
               {/* Header info */}
               <div className="space-y-1">
-                <h2 className="font-semibold text-lg">{titles.pages.gallery.editPhoto}</h2>
+                <div className="flex items-center justify-between gap-2">
+                  <h2 className="font-semibold text-lg">{titles.pages.gallery.editPhoto}</h2>
+                  {isCurrentDirty && (
+                    <Badge variant="secondary" className="text-xs bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">
+                      Diubah (Draf)
+                    </Badge>
+                  )}
+                </div>
                 <p className="text-sm text-muted-foreground truncate">
-                  {currentImage.title || currentImage.alt_text || `Foto #${currentImage.id}`}
+                  {currentValues.title || currentImage.alt_text || `Foto #${currentImage.id}`}
                 </p>
-                {isDirty && (
-                  <Badge variant="secondary" className="text-xs">
-                    Ada perubahan belum disimpan
-                  </Badge>
-                )}
               </div>
 
               <Separator />
@@ -419,33 +587,12 @@ export default function GalleryEditPage() {
               <FieldGroup>
                 <FieldSet className="w-full">
                   <FieldGroup>
-                    {/* Title */}
-                    <Field>
-                      <FieldLabel>{titles.pages.gallery.titleLabel}</FieldLabel>
-                      <Input
-                        value={editTitle}
-                        onChange={(e) => { setEditTitle(e.target.value); markDirty() }}
-                        placeholder="Judul foto..."
-                      />
-                      <Button
-                        variant="link"
-                        size="sm"
-                        className="h-auto p-0 text-xs self-start"
-                        onClick={() => {
-                          setEditTitle(generateAutoTitle(editCategory, editIsCover))
-                          markDirty()
-                        }}
-                      >
-                        Reset Judul Otomatis
-                      </Button>
-                    </Field>
-
-                    {/* Category */}
+                    {/* Category (placed right at top for quick multi-photo categorization) */}
                     <Field>
                       <FieldLabel>{titles.pages.gallery.categoryLabel}</FieldLabel>
                       <Select
-                        value={editCategory}
-                        onValueChange={(val) => { setEditCategory(val); markDirty() }}
+                        value={currentValues.category}
+                        onValueChange={(val) => updateCurrentDraft({ category: val })}
                       >
                         <SelectTrigger>
                           <SelectValue placeholder="Pilih kategori" />
@@ -462,13 +609,35 @@ export default function GalleryEditPage() {
                       </Select>
                     </Field>
 
+                    {/* Title */}
+                    <Field>
+                      <FieldLabel>{titles.pages.gallery.titleLabel}</FieldLabel>
+                      <Input
+                        value={currentValues.title}
+                        onChange={(e) => updateCurrentDraft({ title: e.target.value })}
+                        placeholder="Judul foto..."
+                      />
+                      <Button
+                        variant="link"
+                        size="sm"
+                        className="h-auto p-0 text-xs self-start"
+                        onClick={() =>
+                          updateCurrentDraft({
+                            title: generateAutoTitle(currentValues.category, currentValues.is_cover),
+                          })
+                        }
+                      >
+                        Reset Judul Otomatis
+                      </Button>
+                    </Field>
+
                     {/* Description */}
                     <Field>
                       <FieldLabel>{titles.pages.gallery.descriptionLabel}</FieldLabel>
                       <Textarea
                         rows={3}
-                        value={editDescription}
-                        onChange={(e) => { setEditDescription(e.target.value); markDirty() }}
+                        value={currentValues.description}
+                        onChange={(e) => updateCurrentDraft({ description: e.target.value })}
                         placeholder="Deskripsi foto opsional..."
                       />
                     </Field>
@@ -477,8 +646,8 @@ export default function GalleryEditPage() {
                     <Field orientation="horizontal">
                       <Checkbox
                         id="edit-featured"
-                        checked={editIsFeatured}
-                        onCheckedChange={(val) => { setEditIsFeatured(!!val); markDirty() }}
+                        checked={currentValues.is_featured}
+                        onCheckedChange={(val) => updateCurrentDraft({ is_featured: !!val })}
                       />
                       <FieldLabel htmlFor="edit-featured" className="cursor-pointer">
                         {titles.pages.gallery.markFeatured}
@@ -489,12 +658,13 @@ export default function GalleryEditPage() {
                     <Field orientation="horizontal">
                       <Checkbox
                         id="edit-cover"
-                        checked={editIsCover}
-                        onCheckedChange={(val) => {
-                          setEditIsCover(!!val)
-                          setEditTitle(generateAutoTitle(editCategory, !!val))
-                          markDirty()
-                        }}
+                        checked={currentValues.is_cover}
+                        onCheckedChange={(val) =>
+                          updateCurrentDraft({
+                            is_cover: !!val,
+                            title: generateAutoTitle(currentValues.category, !!val),
+                          })
+                        }
                       />
                       <FieldLabel htmlFor="edit-cover" className="cursor-pointer">
                         {titles.pages.gallery.markCover}
@@ -509,19 +679,24 @@ export default function GalleryEditPage() {
               {/* Actions */}
               <div className="flex items-center justify-between gap-3">
                 <Button
-                  onClick={handleSave}
-                  disabled={saving || deleting}
+                  onClick={handleSaveAll}
+                  disabled={saving || deleting || changedCount === 0}
                   className="flex-1 gap-2"
                 >
                   {saving ? (
                     <>
                       <Loader2 className="h-4 w-4 animate-spin" />
-                      Menyimpan...
+                      Menyimpan ({changedCount} foto)...
+                    </>
+                  ) : changedCount > 0 ? (
+                    <>
+                      <Save className="h-4 w-4" />
+                      Simpan Semua Perubahan ({changedCount})
                     </>
                   ) : (
                     <>
                       <Save className="h-4 w-4" />
-                      Simpan Perubahan
+                      Belum Ada Perubahan
                     </>
                   )}
                 </Button>
@@ -544,7 +719,7 @@ export default function GalleryEditPage() {
               {/* Meta info */}
               <div className="pt-2 border-t space-y-1 text-xs text-muted-foreground font-mono">
                 <div>ID: {currentImage.id}</div>
-                <div>Sort: #{currentImage.sort_order}</div>
+                <div>Sort: #{currentValues.sort_order}</div>
                 <div className="truncate" title={currentImage.url}>
                   URL: {currentImage.url}
                 </div>

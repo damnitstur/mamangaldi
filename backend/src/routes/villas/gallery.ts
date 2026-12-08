@@ -59,6 +59,7 @@ galleryApp.get('/:id/gallery', authMiddleware, async (c) => {
         image_url: resolvedUrl,
         alt_text: m.altText || '',
         title: m.altText || '',
+        description: meta.description || '',
         category: m.category || 'general',
         sort_order: m.sortOrder || 0,
         is_featured: m.isCover || false,
@@ -482,6 +483,98 @@ galleryApp.post('/:id/gallery/batch-upload', authMiddleware, async (c) => {
     );
   } catch (err: any) {
     console.error('❌ Batch upload error:', err);
+    return c.json({ success: false, message: err.message }, 500);
+  }
+});
+
+// ─── 4b. BATCH UPDATE GALLERY IMAGES (ONLY CHANGED PHOTOS) ───────────────────
+galleryApp.put('/:id/gallery/batch-update', authMiddleware, async (c) => {
+  try {
+    const prop = await resolveProperty(c.req.param('id'));
+    if (!prop) {
+      return c.json({ success: false, message: 'Villa tidak ditemukan' }, 404);
+    }
+
+    const body = await c.req.json();
+    const items: any[] = Array.isArray(body?.images) ? body.images : [];
+
+    if (items.length === 0) {
+      return c.json({ success: false, message: 'Tidak ada foto yang diubah' }, 400);
+    }
+
+    let coverMediaId: number | null = null;
+    const updatedRows: any[] = [];
+
+    for (const item of items) {
+      const mediaId = Number(item?.id);
+      if (!mediaId || Number.isNaN(mediaId)) continue;
+
+      const [existing] = await db
+        .select()
+        .from(propertyMedia)
+        .where(and(eq(propertyMedia.id, mediaId), eq(propertyMedia.propertyId, prop.id)));
+      if (!existing) continue;
+
+      const existingMeta = (existing.metadata as Record<string, any>) || {};
+      const nextMeta = { ...existingMeta };
+
+      const updateData: Partial<typeof propertyMedia.$inferInsert> = {
+        updatedAt: new Date(),
+      };
+
+      if (item.category !== undefined) {
+        const cleanCat = String(item.category).toLowerCase().trim().replace(/\s+/g, '-');
+        updateData.category = cleanCat;
+        nextMeta.category = cleanCat;
+      }
+      if (item.alt_text !== undefined || item.title !== undefined) {
+        updateData.altText = item.alt_text ?? item.title;
+      }
+      if (item.description !== undefined) {
+        nextMeta.description = item.description;
+      }
+      if (item.sort_order !== undefined) {
+        updateData.sortOrder = Number(item.sort_order);
+      }
+      if (item.is_cover !== undefined) {
+        updateData.isCover = Boolean(item.is_cover);
+        if (updateData.isCover) {
+          coverMediaId = mediaId;
+        }
+      }
+
+      updateData.metadata = nextMeta;
+
+      const [updated] = await db
+        .update(propertyMedia)
+        .set(updateData)
+        .where(eq(propertyMedia.id, mediaId))
+        .returning();
+
+      if (updated) updatedRows.push(updated);
+    }
+
+    if (coverMediaId !== null) {
+      await db
+        .update(propertyMedia)
+        .set({ isCover: false })
+        .where(and(eq(propertyMedia.propertyId, prop.id), sql`id != ${coverMediaId}`));
+    }
+
+    await Promise.all([
+      JsonGeneratorService.generateVillaDetailJson(prop.id),
+      JsonGeneratorService.generateGalleryJson(),
+      JsonGeneratorService.generateIndexJson(),
+    ]);
+    JsonGeneratorService.triggerNextjsRevalidation('gallery', undefined, { force: true }).catch(() => {});
+
+    return c.json({
+      success: true,
+      message: `${updatedRows.length} foto berhasil diperbarui`,
+      data: updatedRows,
+    });
+  } catch (err: any) {
+    console.error('❌ Batch update gallery error:', err);
     return c.json({ success: false, message: err.message }, 500);
   }
 });
