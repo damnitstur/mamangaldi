@@ -1,8 +1,9 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
 import { format } from "date-fns";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import {
   ArrowRight,
   BedDouble,
@@ -26,6 +27,8 @@ export interface CalendarPageClientProps {
 }
 
 export function CalendarPageClient({ villas }: CalendarPageClientProps) {
+  const t = useTranslations("calendarPage");
+  const tCommon = useTranslations("common");
   const [selectedSlug, setSelectedSlug] = React.useState(
     villas[0]?.slug ?? ""
   );
@@ -84,20 +87,21 @@ export function CalendarPageClient({ villas }: CalendarPageClientProps) {
   if (!activeVilla) {
     return (
       <section className="mx-auto max-w-[1140px] px-5 py-16 text-center text-sm text-muted-foreground sm:px-10">
-        Data jadwal villa belum tersedia.
+        {t("emptyState")}
       </section>
     );
   }
 
-  const waMessageLines = [
-    `Halo Mamang Aldi, saya ingin cek & booking *${activeVilla.name}*.`,
-  ];
+  const waMessageLines = [t("waGreeting", { name: activeVilla.name })];
   if (checkIn) waMessageLines.push(`Check-in: ${format(checkIn, "dd MMM yyyy")}`);
   if (checkOut)
     waMessageLines.push(`Check-out: ${format(checkOut, "dd MMM yyyy")}`);
   if (estimate && estimate.conflicts.length === 0) {
     waMessageLines.push(
-      `Estimasi (${estimate.nights} malam): ${formatRupiahNumber(estimate.total)}`
+      t("waEstimate", {
+        nights: estimate.nights,
+        total: formatRupiahNumber(estimate.total),
+      })
     );
   }
   const waHref = `https://wa.me/${DEFAULT_WHATSAPP_NUMBER}?text=${encodeURIComponent(
@@ -110,15 +114,13 @@ export function CalendarPageClient({ villas }: CalendarPageClientProps) {
       <section className="border-b border-border bg-background py-10 sm:py-14">
         <div className="mx-auto w-full max-w-[1140px] px-5 sm:px-10">
           <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-            Kalender Ketersediaan Realtime
+            {t("eyebrow")}
           </p>
           <h1 className="mt-2 text-2xl font-medium tracking-tight text-foreground sm:text-4xl">
-            Cek Jadwal & Estimasi Tarif Menginap
+            {t("title")}
           </h1>
           <p className="mt-2.5 max-w-2xl text-xs leading-relaxed text-muted-foreground sm:text-sm">
-            Pilih villa untuk melihat tanggal yang sudah terisi (sinkron
-            langsung dengan Google Calendar pengelola) serta hitung estimasi
-            biaya menginap Anda.
+            {t("subtitle")}
           </p>
 
           {/* Villa Selector Tabs */}
@@ -159,22 +161,22 @@ export function CalendarPageClient({ villas }: CalendarPageClientProps) {
                 <div className="flex items-center gap-2">
                   <CalendarDays className="size-4 text-foreground" />
                   <h2 className="text-base font-semibold text-foreground">
-                    Jadwal {activeVilla.name}
+                    {t("scheduleTitle", { name: activeVilla.name })}
                   </h2>
                 </div>
 
                 <div className="flex flex-wrap items-center gap-3 text-[11px] text-muted-foreground">
                   <span className="inline-flex items-center gap-1.5">
                     <span className="size-2.5 rounded-full border border-foreground/30 bg-white" />
-                    Tersedia
+                    {t("legendAvailable")}
                   </span>
                   <span className="inline-flex items-center gap-1.5">
                     <span className="size-2.5 rounded-full bg-foreground" />
-                    Terpilih
+                    {t("legendSelected")}
                   </span>
                   <span className="inline-flex items-center gap-1.5">
                     <span className="size-2.5 rounded-full bg-muted-foreground/30" />
-                    Terisi / Lewat
+                    {t("legendBooked")}
                   </span>
                 </div>
               </div>
@@ -205,34 +207,34 @@ export function CalendarPageClient({ villas }: CalendarPageClientProps) {
               <div className="mt-6 grid grid-cols-1 gap-3 border-t border-border/70 pt-5 sm:grid-cols-3">
                 <div className="rounded-xl bg-[#F9FAFB] p-3.5">
                   <p className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                    Minggu – Kamis
+                    {t("rateWeekday")}
                   </p>
                   <p className="mt-1 text-sm font-bold text-foreground">
                     {formatRupiahNumber(activeVilla.pricing.weekday)}
                     <span className="text-[11px] font-normal text-muted-foreground">
-                      /malam
+                      {tCommon("perNight")}
                     </span>
                   </p>
                 </div>
                 <div className="rounded-xl bg-[#F9FAFB] p-3.5">
                   <p className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                    Jumat
+                    {t("rateFriday")}
                   </p>
                   <p className="mt-1 text-sm font-bold text-foreground">
                     {formatRupiahNumber(activeVilla.pricing.friday)}
                     <span className="text-[11px] font-normal text-muted-foreground">
-                      /malam
+                      {tCommon("perNight")}
                     </span>
                   </p>
                 </div>
                 <div className="rounded-xl bg-[#F9FAFB] p-3.5">
                   <p className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                    Sabtu & Libur
+                    {t("rateWeekend")}
                   </p>
                   <p className="mt-1 text-sm font-bold text-foreground">
                     {formatRupiahNumber(activeVilla.pricing.weekend)}
                     <span className="text-[11px] font-normal text-muted-foreground">
-                      /malam
+                      {tCommon("perNight")}
                     </span>
                   </p>
                 </div>
@@ -259,11 +261,13 @@ export function CalendarPageClient({ villas }: CalendarPageClientProps) {
                   <div className="mt-1.5 flex items-center gap-3 text-xs text-muted-foreground">
                     <span className="inline-flex items-center gap-1">
                       <Users className="size-3.5" />
-                      Maks {activeVilla.specs.maxGuests} tamu
+                      {tCommon("maxGuests", { count: activeVilla.specs.maxGuests })}
                     </span>
                     <span className="inline-flex items-center gap-1">
                       <BedDouble className="size-3.5" />
-                      {activeVilla.specs.bedrooms} kamar
+                      {tCommon("bedroomsSimple", {
+                        count: activeVilla.specs.bedrooms,
+                      })}
                     </span>
                   </div>
 
@@ -272,18 +276,18 @@ export function CalendarPageClient({ villas }: CalendarPageClientProps) {
                     <div className="grid grid-cols-2 gap-2">
                       <div>
                         <p className="text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
-                          Check-in
+                          {t("checkInLabel")}
                         </p>
                         <p className="mt-0.5 font-semibold text-foreground">
-                          {checkIn ? format(checkIn, "dd MMM yyyy") : "Pilih tanggal"}
+                          {checkIn ? format(checkIn, "dd MMM yyyy") : t("selectDate")}
                         </p>
                       </div>
                       <div>
                         <p className="text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
-                          Check-out
+                          {t("checkOutLabel")}
                         </p>
                         <p className="mt-0.5 font-semibold text-foreground">
-                          {checkOut ? format(checkOut, "dd MMM yyyy") : "Pilih tanggal"}
+                          {checkOut ? format(checkOut, "dd MMM yyyy") : t("selectDate")}
                         </p>
                       </div>
                     </div>
@@ -292,13 +296,14 @@ export function CalendarPageClient({ villas }: CalendarPageClientProps) {
                       <div className="mt-3 border-t border-border/70 pt-3">
                         {estimate.conflicts.length > 0 ? (
                           <p className="font-medium text-red-600">
-                            Ada tanggal terisi di rentang ini (
-                            {estimate.conflicts.join(", ")}). Pilih rentang lain.
+                            {t("conflictWarning", {
+                              dates: estimate.conflicts.join(", "),
+                            })}
                           </p>
                         ) : (
                           <div className="flex items-baseline justify-between">
                             <span className="text-muted-foreground">
-                              Estimasi {estimate.nights} malam
+                              {t("estimateNights", { nights: estimate.nights })}
                             </span>
                             <span className="text-base font-bold text-foreground">
                               {formatRupiahNumber(estimate.total)}
@@ -317,13 +322,13 @@ export function CalendarPageClient({ villas }: CalendarPageClientProps) {
                       className="inline-flex h-10 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-xs font-semibold text-background transition-opacity hover:opacity-85"
                     >
                       <MessageCircle className="size-4" />
-                      Booking via WhatsApp
+                      {t("bookViaWhatsapp")}
                     </a>
                     <Link
                       href={`/villa/${activeVilla.slug}`}
                       className="inline-flex h-10 w-full items-center justify-center gap-1.5 rounded-full border border-border bg-white px-5 text-xs font-medium text-foreground transition-colors hover:bg-muted/60"
                     >
-                      Lihat Detail Lengkap
+                      {tCommon("viewFullDetails")}
                       <ArrowRight className="size-3.5" />
                     </Link>
                   </div>

@@ -1,13 +1,19 @@
-import Link from "next/link";
+import { getTranslations } from "next-intl/server";
 import { Star, ExternalLink } from "lucide-react";
+import { Link } from "@/i18n/navigation";
 import type { HomeReviewsSummary } from "@/lib/villas-source";
 
 export interface HomeReviewsProps {
   summary: HomeReviewsSummary;
 }
 
-export function HomeReviews({ summary }: HomeReviewsProps) {
+export async function HomeReviews({ summary }: HomeReviewsProps) {
   if (summary.items.length === 0) return null;
+
+  const [t, tCommon] = await Promise.all([
+    getTranslations("homeReviews"),
+    getTranslations("common"),
+  ]);
 
   return (
     <section className="bg-[#F3F4F6] py-14 sm:py-20">
@@ -16,10 +22,10 @@ export function HomeReviews({ summary }: HomeReviewsProps) {
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-              Ulasan Tamu Google Maps
+              {t("eyebrow")}
             </p>
             <h2 className="mt-2 text-2xl font-medium tracking-tight text-foreground sm:text-3xl">
-              Kata tamu yang pernah menginap
+              {t("title")}
             </h2>
           </div>
 
@@ -30,12 +36,15 @@ export function HomeReviews({ summary }: HomeReviewsProps) {
             </span>
             <span className="h-3.5 w-px bg-border" aria-hidden="true" />
             <span className="text-xs text-muted-foreground">
-              {summary.totalReviews} ulasan dari {summary.villaCount} properti
+              {t("summaryText", {
+                reviews: summary.totalReviews,
+                count: summary.villaCount,
+              })}
             </span>
           </div>
         </div>
 
-        {/* Review Cards: Horizontal swipe di mobile, 3 kolom rapi di desktop */}
+        {/* Review Cards */}
         <div className="mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-3 md:overflow-visible md:pb-0">
           {summary.items.slice(0, 6).map((rev) => (
             <article
@@ -46,7 +55,7 @@ export function HomeReviews({ summary }: HomeReviewsProps) {
                 <div className="flex items-center justify-between gap-2">
                   <span
                     className="inline-flex items-center gap-0.5 text-amber-400"
-                    aria-label={`Rating ${rev.rating} dari 5`}
+                    aria-label={tCommon("ratingOutOf", { rating: rev.rating })}
                   >
                     {Array.from({ length: 5 }, (_, i) => (
                       <Star
@@ -96,7 +105,7 @@ export function HomeReviews({ summary }: HomeReviewsProps) {
                     href={rev.reviewUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`Lihat ulasan ${rev.authorName} di Google Maps`}
+                    aria-label={t("viewOnMapsAria", { author: rev.authorName })}
                     className="shrink-0 text-muted-foreground transition-colors hover:text-foreground"
                   >
                     <ExternalLink className="size-3.5" />

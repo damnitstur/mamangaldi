@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { VillaDetailClient } from "@/components/villa-detail/villa-detail-client";
 import { getVillaDetailData } from "@/lib/villas-source";
@@ -6,18 +7,19 @@ import { getVillaDetailData } from "@/lib/villas-source";
 export const revalidate = 60;
 
 interface VillaDetailPageProps {
-  params: Promise<{ slug: string }>;
+  params: Promise<{ locale: string; slug: string }>;
 }
 
 export async function generateMetadata({
   params,
 }: VillaDetailPageProps): Promise<Metadata> {
-  const { slug } = await params;
+  const { locale, slug } = await params;
   const villa = await getVillaDetailData(slug);
 
   if (!villa) {
+    const t = await getTranslations({ locale, namespace: "meta" });
     return {
-      title: "Properti Tidak Ditemukan — Mamang Aldi",
+      title: t("notFoundTitle"),
     };
   }
 
@@ -36,7 +38,9 @@ export async function generateMetadata({
 export default async function VillaDetailPage({
   params,
 }: VillaDetailPageProps) {
-  const { slug } = await params;
+  const { locale, slug } = await params;
+  setRequestLocale(locale);
+
   const villa = await getVillaDetailData(slug);
 
   if (!villa) {

@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { format } from "date-fns";
+import { useTranslations } from "next-intl";
 import { HugeiconsIcon } from "@hugeicons/react";
 import {
   CalendarCheckIn01Icon,
@@ -37,6 +38,7 @@ export function BookingSearchBar({
   onCheckOutChange,
   onSearch,
 }: BookingSearchBarProps) {
+  const tSearch = useTranslations("searchBar");
   const [internalCheckIn, setInternalCheckIn] = React.useState<Date | undefined>();
   const [internalCheckOut, setInternalCheckOut] = React.useState<Date | undefined>();
   const [checkInOpen, setCheckInOpen] = React.useState(false);
@@ -123,7 +125,7 @@ export function BookingSearchBar({
         expanded ? "max-w-[800px] gap-1" : "max-w-[420px] gap-[3px]",
         className
       )}
-      aria-label="Cari ketersediaan properti"
+      aria-label={tSearch("ariaLabel")}
     >
       <Popover open={checkInOpen} onOpenChange={setCheckInOpen}>
         <PopoverTrigger
@@ -136,7 +138,7 @@ export function BookingSearchBar({
             strokeWidth={1.6}
             className="shrink-0"
           />
-          <span>{checkIn ? format(checkIn, "dd MMM yy") : "CHECK-IN"}</span>
+          <span>{checkIn ? format(checkIn, "dd MMM yy") : tSearch("checkIn")}</span>
         </PopoverTrigger>
         <PopoverContent
           align="start"
@@ -164,7 +166,7 @@ export function BookingSearchBar({
             strokeWidth={1.6}
             className="shrink-0"
           />
-          <span>{checkOut ? format(checkOut, "dd MMM yy") : "CHECK-OUT"}</span>
+          <span>{checkOut ? format(checkOut, "dd MMM yy") : tSearch("checkOut")}</span>
         </PopoverTrigger>
         <PopoverContent
           align="center"
@@ -200,7 +202,7 @@ export function BookingSearchBar({
           strokeWidth={1.6}
           className="shrink-0"
         />
-        <span>SEARCH</span>
+        <span>{tSearch("search")}</span>
       </button>
     </form>
   );

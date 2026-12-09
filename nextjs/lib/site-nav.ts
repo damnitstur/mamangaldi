@@ -1,8 +1,8 @@
 export const SITE_NAV_LINKS = [
-  { label: "Home", href: "/" },
-  { label: "Villa Puncak", href: "/villa-puncak" },
-  { label: "Calendar", href: "/calendar" },
-  { label: "About", href: "/about" },
+  { key: "home", label: "Home", href: "/" },
+  { key: "villaPuncak", label: "Villa Puncak", href: "/villa-puncak" },
+  { key: "calendar", label: "Calendar", href: "/calendar" },
+  { key: "about", label: "About", href: "/about" },
 ] as const;
 
 export const SITE_CATEGORY_LINKS = [

@@ -1,7 +1,8 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { HugeiconsIcon } from "@hugeicons/react";
 import {
   ArrowLeft01Icon,
@@ -61,6 +62,8 @@ function PropertyCarouselRow({
   hasOriginalItems: boolean;
   isDateFiltered: boolean;
 }) {
+  const tSection = useTranslations("propertySection");
+  const tCommon = useTranslations("common");
   const scrollRef = React.useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = React.useState(false);
   const [canScrollRight, setCanScrollRight] = React.useState(false);
@@ -99,7 +102,7 @@ function PropertyCarouselRow({
         </h2>
         {!hasOriginalItems && (
           <span className="rounded-full border border-foreground/20 bg-white px-3 py-0.5 text-[11px] font-medium uppercase tracking-[0.04em] text-muted-foreground">
-            Segera hadir
+            {tCommon("comingSoon")}
           </span>
         )}
       </div>
@@ -108,21 +111,26 @@ function PropertyCarouselRow({
         <div className="flex flex-col items-start justify-between gap-2 rounded-xl border border-dashed border-foreground/15 bg-white/80 px-6 py-7 sm:flex-row sm:items-center">
           <div>
             <p className="text-sm font-medium text-foreground">
-              Kategori {group.label.toLowerCase()} segera hadir
+              {tSection("categoryComingSoonTitle", {
+                category: group.label.toLowerCase(),
+              })}
             </p>
             <p className="mt-1 text-xs text-muted-foreground">
               {group.description ||
-                `Pilihan ${group.label.toLowerCase()} terbaik di Puncak sedang kami siapkan untuk Anda.`}
+                tSection("categoryComingSoonFallback", {
+                  category: group.label.toLowerCase(),
+                })}
             </p>
           </div>
           <span className="shrink-0 rounded-full bg-muted px-3.5 py-1 text-[11px] font-medium uppercase tracking-[0.04em] text-foreground/70">
-            Coming Soon
+            {tCommon("comingSoonEn")}
           </span>
         </div>
       ) : group.items.length === 0 && isDateFiltered ? (
         <div className="rounded-xl border border-border bg-white px-6 py-7 text-sm text-muted-foreground">
-          Semua properti di kategori {group.label.toLowerCase()} sudah terisi
-          pada tanggal yang dipilih.
+          {tSection("allBookedForDates", {
+            category: group.label.toLowerCase(),
+          })}
         </div>
       ) : (
         <div className="relative">
@@ -159,7 +167,9 @@ function PropertyCarouselRow({
                     </span>
                     <span
                       className="inline-flex items-center gap-0.5 text-amber-400"
-                      aria-label={`Rating ${item.rating} dari 5`}
+                      aria-label={tCommon("ratingOutOf", {
+                        rating: item.rating.toFixed(1),
+                      })}
                     >
                       {Array.from({ length: 5 }, (_, starIdx) => (
                         <HugeiconsIcon
@@ -220,7 +230,7 @@ function PropertyCarouselRow({
               variant="outline"
               size="icon"
               onClick={() => scrollByCards("prev")}
-              aria-label={`Geser ${group.label} ke kiri`}
+              aria-label={tSection("scrollLeftAria", { label: group.label })}
               className="absolute top-1/2 -left-3 z-10 hidden size-9 -translate-y-1/2 rounded-full border-border bg-white text-foreground shadow-sm hover:bg-neutral-50 sm:inline-flex"
             >
               <HugeiconsIcon
@@ -237,7 +247,7 @@ function PropertyCarouselRow({
               variant="outline"
               size="icon"
               onClick={() => scrollByCards("next")}
-              aria-label={`Geser ${group.label} ke kanan`}
+              aria-label={tSection("scrollRightAria", { label: group.label })}
               className="absolute top-1/2 -right-3 z-10 hidden size-9 -translate-y-1/2 rounded-full border-border bg-white text-foreground shadow-sm hover:bg-neutral-50 sm:inline-flex"
             >
               <HugeiconsIcon
@@ -264,6 +274,7 @@ export function PropertySection({
   dateFilter,
   onClearDateFilter,
 }: PropertySectionProps) {
+  const tSection = useTranslations("propertySection");
   const isDateFiltered = Boolean(dateFilter?.checkIn);
 
   const displayGroups = React.useMemo(() => {
@@ -333,7 +344,7 @@ export function PropertySection({
         <div className="mb-8 flex flex-col gap-3 sm:mb-10 sm:flex-row sm:items-center sm:justify-between">
           <div
             role="tablist"
-            aria-label="Kategori properti"
+            aria-label={tSection("categoriesAria")}
             className="flex items-center gap-2.5 overflow-x-auto pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:gap-3 sm:overflow-visible sm:pb-0"
           >
             {groups.map((group) => {
@@ -365,14 +376,14 @@ export function PropertySection({
                 onClick={onClearDateFilter}
                 className="w-fit cursor-pointer text-xs font-medium text-muted-foreground underline underline-offset-4 hover:text-foreground"
               >
-                Reset filter tanggal
+                {tSection("resetDateFilter")}
               </button>
             )}
             <Link
               href="/villa-puncak"
               className="hidden shrink-0 text-xs font-medium uppercase tracking-[0.04em] text-foreground underline-offset-4 hover:underline sm:inline-flex"
             >
-              Semua Villa Puncak →
+              {tSection("allVillaPuncak")}
             </Link>
           </div>
         </div>

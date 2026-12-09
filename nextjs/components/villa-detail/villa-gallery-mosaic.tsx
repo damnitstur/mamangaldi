@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { ChevronLeft, ChevronRight, Images, X } from "lucide-react";
 import { VillaImage } from "@/components/villa-image";
 import { cn } from "@/lib/utils";
@@ -13,32 +14,36 @@ export interface VillaGalleryMosaicProps {
   photos: VillaGalleryPhoto[];
 }
 
+const ALL_CATEGORY_KEY = "__all__";
+
 export function VillaGalleryMosaic({
   villaName,
   villaSlug,
   photos,
 }: VillaGalleryMosaicProps) {
+  const t = useTranslations("villaDetail.gallery");
   const [mobileActiveIdx, setMobileActiveIdx] = React.useState(0);
   const [lightboxOpen, setLightboxOpen] = React.useState(false);
   const [lightboxIdx, setLightboxIdx] = React.useState(0);
-  const [activeCategory, setActiveCategory] = React.useState<string>("Semua");
+  const [activeCategory, setActiveCategory] =
+    React.useState<string>(ALL_CATEGORY_KEY);
 
   const touchStartX = React.useRef<number | null>(null);
   const touchEndX = React.useRef<number | null>(null);
 
   const categories = React.useMemo(() => {
     const unique = Array.from(new Set(photos.map((p) => p.category).filter(Boolean)));
-    return ["Semua", ...unique];
+    return [ALL_CATEGORY_KEY, ...unique];
   }, [photos]);
 
   const filteredPhotos = React.useMemo(() => {
-    if (activeCategory === "Semua") return photos;
+    if (activeCategory === ALL_CATEGORY_KEY) return photos;
     return photos.filter((p) => p.category === activeCategory);
   }, [photos, activeCategory]);
 
   const openLightboxAt = (index: number) => {
     if (photos.length === 0) return;
-    setActiveCategory("Semua");
+    setActiveCategory(ALL_CATEGORY_KEY);
     setLightboxIdx(Math.max(0, Math.min(index, photos.length - 1)));
     setLightboxOpen(true);
   };
@@ -128,7 +133,7 @@ export function VillaGalleryMosaic({
               type="button"
               onClick={() => openLightboxAt(0)}
               className="relative block h-full w-full cursor-pointer text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-              aria-label={`Lihat foto utama ${villaName}`}
+              aria-label={t("viewMainPhotoAria", { name: villaName })}
             >
               <Image
                 src={mainPhoto.url}
@@ -146,7 +151,7 @@ export function VillaGalleryMosaic({
               className="absolute right-3 bottom-3 inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-blue-200/80 bg-white/95 px-3.5 py-1.5 text-xs font-semibold text-[#2563EB] shadow-sm backdrop-blur-xs transition-colors hover:bg-white"
             >
               <Images className="size-3.5" />
-              <span>Lihat semua foto ({photos.length})</span>
+              <span>{t("viewAllPhotos", { count: photos.length })}</span>
             </button>
           </div>
 
@@ -173,7 +178,10 @@ export function VillaGalleryMosaic({
                     key={photo.id}
                     type="button"
                     onClick={() => openLightboxAt(realIdx)}
-                    aria-label={`Lihat foto ${realIdx + 1} ${villaName}`}
+                    aria-label={t("viewPhotoAria", {
+                      index: realIdx + 1,
+                      name: villaName,
+                    })}
                     className="group relative h-full w-full cursor-pointer overflow-hidden rounded-xl bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                   >
                     <Image
@@ -185,7 +193,7 @@ export function VillaGalleryMosaic({
                     />
                     {isLastVisible && (
                       <div className="absolute inset-0 flex items-center justify-center bg-black/45 text-xs font-semibold text-white transition-colors group-hover:bg-black/55">
-                        +{photos.length - 7} foto lagi
+                        {t("morePhotos", { count: photos.length - 7 })}
                       </div>
                     )}
                   </button>
@@ -208,7 +216,10 @@ export function VillaGalleryMosaic({
             type="button"
             onClick={() => openLightboxAt(mobileActiveIdx)}
             className="relative block h-full w-full text-left"
-            aria-label={`Perbesar foto ${mobileActiveIdx + 1} dari ${photos.length}`}
+            aria-label={t("zoomPhotoAria", {
+              index: mobileActiveIdx + 1,
+              total: photos.length,
+            })}
           >
             <Image
               key={mobilePhoto.id}
@@ -244,7 +255,7 @@ export function VillaGalleryMosaic({
                     key={photo.id}
                     type="button"
                     onClick={() => setMobileActiveIdx(idx)}
-                    aria-label={`Pilih foto ${idx + 1}`}
+                    aria-label={t("selectPhotoAria", { index: idx + 1 })}
                     aria-current={isActive ? "true" : undefined}
                     className={cn(
                       "relative h-14 w-[74px] shrink-0 overflow-hidden transition-opacity",
@@ -273,7 +284,7 @@ export function VillaGalleryMosaic({
         <div
           role="dialog"
           aria-modal="true"
-          aria-label={`Galeri foto ${villaName}`}
+          aria-label={t("galleryDialogAria", { name: villaName })}
           className="fixed inset-0 z-50 flex flex-col bg-black/95 text-white"
         >
           {/* Top Bar */}
@@ -289,7 +300,7 @@ export function VillaGalleryMosaic({
             <button
               type="button"
               onClick={() => setLightboxOpen(false)}
-              aria-label="Tutup galeri"
+              aria-label={t("closeGalleryAria")}
               className="inline-flex size-9 cursor-pointer items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20"
             >
               <X className="size-5" />
@@ -316,7 +327,7 @@ export function VillaGalleryMosaic({
                         : "bg-white/10 text-white/80 hover:bg-white/20"
                     )}
                   >
-                    {cat}
+                    {cat === ALL_CATEGORY_KEY ? t("allCategory") : cat}
                   </button>
                 );
               })}
@@ -347,7 +358,7 @@ export function VillaGalleryMosaic({
                         filteredPhotos.length
                     )
                   }
-                  aria-label="Foto sebelumnya"
+                  aria-label={t("prevPhotoAria")}
                   className="absolute left-2 inline-flex size-10 cursor-pointer items-center justify-center rounded-full bg-white/15 text-white backdrop-blur-xs transition-colors hover:bg-white/25 sm:left-5"
                 >
                   <ChevronLeft className="size-6" />
@@ -357,7 +368,7 @@ export function VillaGalleryMosaic({
                   onClick={() =>
                     setLightboxIdx((prev) => (prev + 1) % filteredPhotos.length)
                   }
-                  aria-label="Foto berikutnya"
+                  aria-label={t("nextPhotoAria")}
                   className="absolute right-2 inline-flex size-10 cursor-pointer items-center justify-center rounded-full bg-white/15 text-white backdrop-blur-xs transition-colors hover:bg-white/25 sm:right-5"
                 >
                   <ChevronRight className="size-6" />

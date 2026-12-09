@@ -1,7 +1,8 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { HugeiconsIcon } from "@hugeicons/react";
 import {
   BedDoubleIcon,
@@ -60,6 +61,8 @@ export function VillaPuncakClient({
   groups,
   initialType,
 }: VillaPuncakClientProps) {
+  const t = useTranslations("villaPuncak");
+  const tCommon = useTranslations("common");
   const validInitialType =
     initialType && groups.some((g) => g.id === initialType)
       ? initialType
@@ -146,15 +149,13 @@ export function VillaPuncakClient({
       <section className="border-b border-border bg-background py-10 sm:py-14">
         <div className="mx-auto w-full max-w-[1140px] px-5 sm:px-10">
           <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-            Katalog Properti Puncak
+            {t("eyebrow")}
           </p>
           <h1 className="mt-2 text-2xl font-medium tracking-tight text-foreground sm:text-4xl">
-            Villa Puncak Pilihan Mamang Aldi
+            {t("title")}
           </h1>
           <p className="mt-2.5 max-w-2xl text-xs leading-relaxed text-muted-foreground sm:text-sm">
-            Temukan villa privat dengan kolam renang, kapasitas besar, dan
-            suasana pegunungan di Cisarua & Megamendung. Filter tanggal untuk
-            melihat unit yang tersedia.
+            {t("subtitle")}
           </p>
 
           <div className="mt-6 flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
@@ -176,7 +177,7 @@ export function VillaPuncakClient({
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Cari nama villa..."
+                placeholder={t("searchPlaceholder")}
                 className="h-10 w-full rounded-xl border border-foreground/25 bg-background pr-3 pl-9 text-xs text-foreground placeholder:text-muted-foreground focus:border-foreground focus:outline-none"
               />
             </div>
@@ -191,7 +192,7 @@ export function VillaPuncakClient({
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
             <div
               role="tablist"
-              aria-label="Filter kategori properti"
+              aria-label={t("filterCategoriesAria")}
               className="flex items-center gap-2 overflow-x-auto pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0"
             >
               <button
@@ -206,7 +207,7 @@ export function VillaPuncakClient({
                     : "border-foreground/75 bg-transparent text-foreground hover:bg-foreground/5"
                 )}
               >
-                SEMUA ({allItems.length})
+                {t("allTab", { count: allItems.length })}
               </button>
               {groups.map((group) => {
                 const active = selectedType === group.id;
@@ -234,30 +235,30 @@ export function VillaPuncakClient({
               <div className="inline-flex items-center gap-1.5 rounded-full border border-border bg-white px-3 py-1.5 text-xs">
                 <SlidersHorizontal className="size-3.5 text-muted-foreground" />
                 <select
-                  aria-label="Filter kapasitas tamu"
+                  aria-label={t("capacityFilterAria")}
                   value={minGuests}
                   onChange={(e) => setMinGuests(Number(e.target.value))}
                   className="cursor-pointer bg-transparent text-xs font-medium text-foreground focus:outline-none"
                 >
-                  <option value={0}>Semua Kapasitas</option>
-                  <option value={10}>10+ Tamu</option>
-                  <option value={15}>15+ Tamu</option>
-                  <option value={20}>20+ Tamu</option>
-                  <option value={25}>25+ Tamu</option>
+                  <option value={0}>{t("allCapacities")}</option>
+                  <option value={10}>{t("guestsPlus", { count: 10 })}</option>
+                  <option value={15}>{t("guestsPlus", { count: 15 })}</option>
+                  <option value={20}>{t("guestsPlus", { count: 20 })}</option>
+                  <option value={25}>{t("guestsPlus", { count: 25 })}</option>
                 </select>
               </div>
 
               <div className="inline-flex items-center rounded-full border border-border bg-white px-3 py-1.5 text-xs">
                 <select
-                  aria-label="Urutkan properti"
+                  aria-label={t("sortAria")}
                   value={sortBy}
                   onChange={(e) => setSortBy(e.target.value as SortKey)}
                   className="cursor-pointer bg-transparent text-xs font-medium text-foreground focus:outline-none"
                 >
-                  <option value="default">Urutan Default</option>
-                  <option value="price-asc">Harga Terendah</option>
-                  <option value="rating-desc">Rating Tertinggi</option>
-                  <option value="capacity-desc">Kapasitas Terbesar</option>
+                  <option value="default">{t("sortDefault")}</option>
+                  <option value="price-asc">{t("sortPriceAsc")}</option>
+                  <option value="rating-desc">{t("sortRatingDesc")}</option>
+                  <option value="capacity-desc">{t("sortCapacityDesc")}</option>
                 </select>
               </div>
 
@@ -268,7 +269,7 @@ export function VillaPuncakClient({
                   className="inline-flex h-8 cursor-pointer items-center gap-1 rounded-full bg-white px-3 text-xs font-medium text-muted-foreground hover:text-foreground"
                 >
                   <X className="size-3.5" />
-                  Reset
+                  {tCommon("reset")}
                 </button>
               )}
             </div>
@@ -280,15 +281,15 @@ export function VillaPuncakClient({
               <div className="flex flex-col items-start justify-between gap-3 rounded-2xl border border-dashed border-foreground/15 bg-white px-6 py-10 sm:flex-row sm:items-center">
                 <div>
                   <span className="inline-block rounded-full bg-muted px-3 py-0.5 text-[11px] font-semibold uppercase tracking-[0.05em] text-muted-foreground">
-                    Segera Hadir
+                    {t("comingSoonBadge")}
                   </span>
                   <h2 className="mt-2 text-lg font-medium text-foreground">
-                    Kategori {selectedGroup?.label.toLowerCase()} sedang kami
-                    siapkan
+                    {t("comingSoonTitle", {
+                      category: selectedGroup?.label.toLowerCase() ?? "",
+                    })}
                   </h2>
                   <p className="mt-1 text-xs text-muted-foreground">
-                    {selectedGroup?.description ||
-                      "Pilihan unit terbaik di kawasan Puncak akan segera tersedia di kategori ini."}
+                    {selectedGroup?.description || t("comingSoonFallback")}
                   </p>
                 </div>
                 <button
@@ -296,24 +297,23 @@ export function VillaPuncakClient({
                   onClick={() => setSelectedType("all")}
                   className="h-9 shrink-0 cursor-pointer rounded-full bg-foreground px-5 text-xs font-medium text-background transition-opacity hover:opacity-85"
                 >
-                  Lihat Semua Villa
+                  {t("viewAllVillas")}
                 </button>
               </div>
             ) : filteredItems.length === 0 ? (
               <div className="rounded-2xl border border-border bg-white px-6 py-12 text-center">
                 <p className="text-sm font-medium text-foreground">
-                  Tidak ada properti yang cocok dengan filter Anda
+                  {t("noResultsTitle")}
                 </p>
                 <p className="mt-1 text-xs text-muted-foreground">
-                  Coba ubah tanggal menginap, kapasitas, atau kata kunci
-                  pencarian.
+                  {t("noResultsSubtitle")}
                 </p>
                 <button
                   type="button"
                   onClick={resetFilters}
                   className="mt-4 h-9 cursor-pointer rounded-full border border-foreground px-5 text-xs font-medium text-foreground hover:bg-foreground hover:text-background"
                 >
-                  Reset Filter
+                  {t("resetFilter")}
                 </button>
               </div>
             ) : (
@@ -371,7 +371,7 @@ export function VillaPuncakClient({
                               size={14}
                               strokeWidth={1.6}
                             />
-                            {item.maxGuests} tamu
+                            {item.maxGuests} {tCommon("guests")}
                           </span>
                           <span className="inline-flex items-center gap-1">
                             <HugeiconsIcon
@@ -387,7 +387,7 @@ export function VillaPuncakClient({
                               size={14}
                               strokeWidth={1.6}
                             />
-                            {item.bedrooms} KT
+                            {tCommon("bedroomsShort", { count: item.bedrooms })}
                           </span>
                         </div>
                       </div>
@@ -404,7 +404,7 @@ export function VillaPuncakClient({
                           </p>
                         </div>
                         <span className="text-xs font-medium text-foreground/75 transition-colors group-hover:text-foreground">
-                          Lihat detail →
+                          {tCommon("viewDetails")} →
                         </span>
                       </div>
                     </div>

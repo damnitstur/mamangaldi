@@ -1,7 +1,8 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { VillaImage } from "@/components/villa-image";
 import { cn } from "@/lib/utils";
 import type { HeroCategoryItem } from "@/lib/villas-adapter";
@@ -19,6 +20,7 @@ export interface HeroSectionProps {
 }
 
 export function HeroSection({ items, className }: HeroSectionProps) {
+  const tHero = useTranslations("hero");
   const initialIndex = React.useMemo(() => {
     const idx = items.findIndex((it) => Boolean(it.image));
     return idx >= 0 ? idx : 0;
@@ -100,7 +102,7 @@ export function HeroSection({ items, className }: HeroSectionProps) {
         <div className="mx-auto flex w-full max-w-[1320px] flex-1 min-h-0 flex-col items-center justify-center gap-6 py-4 sm:gap-8 lg:grid lg:grid-cols-[190px_1fr_210px] lg:items-center lg:gap-6 lg:py-4">
           {/* COL 1 — Vertical Villa List (Desktop only; mobile pakai swipe + dots) */}
           <nav
-            aria-label="Daftar villa"
+            aria-label={tHero("villaListAria")}
             className="hidden flex-col items-start gap-2.5 lg:flex"
           >
             {items.map((item, idx) => {
@@ -128,7 +130,7 @@ export function HeroSection({ items, className }: HeroSectionProps) {
           <div className="flex w-full flex-col items-center justify-center">
             <div
               role="region"
-              aria-label="Galeri villa"
+              aria-label={tHero("galleryAria")}
               tabIndex={0}
               onKeyDown={handleGalleryKeyDown}
               onTouchStart={handleTouchStart}
@@ -151,7 +153,7 @@ export function HeroSection({ items, className }: HeroSectionProps) {
                     key={`${offset}-${item.id}`}
                     type="button"
                     onClick={() => setActiveIndex(index)}
-                    aria-label={`Pilih ${item.label}`}
+                    aria-label={tHero("selectItemAria", { label: item.label })}
                     aria-pressed={isCenter}
                     className={cn(
                       "relative shrink-0 overflow-hidden bg-muted transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
@@ -197,7 +199,7 @@ export function HeroSection({ items, className }: HeroSectionProps) {
                       key={item.id}
                       type="button"
                       onClick={() => setActiveIndex(idx)}
-                      aria-label={`Pilih ${item.label}`}
+                      aria-label={tHero("selectItemAria", { label: item.label })}
                       aria-current={isActive ? "true" : undefined}
                       className={cn(
                         "h-1.5 cursor-pointer rounded-full transition-all duration-300",

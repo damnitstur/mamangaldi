@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { getTranslations } from "next-intl/server";
 import { HugeiconsIcon } from "@hugeicons/react";
 import {
   InstagramIcon,
@@ -6,6 +6,7 @@ import {
   WhatsappBusinessIcon,
 } from "@hugeicons/core-free-icons";
 import { MapPin, Clock, MessageCircle } from "lucide-react";
+import { Link } from "@/i18n/navigation";
 import { LogoSingle } from "@/components/Logo";
 import { SITE_CATEGORY_LINKS, SITE_NAV_LINKS } from "@/lib/site-nav";
 
@@ -22,10 +23,15 @@ const SOCIAL_LINKS = [
   },
 ];
 
-export function SiteFooter() {
+export async function SiteFooter() {
+  const [tFooter, tNav] = await Promise.all([
+    getTranslations("footer"),
+    getTranslations("nav"),
+  ]);
+
   const year = new Date().getFullYear();
   const waHref = `https://wa.me/${DEFAULT_WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    "Halo Mamang Aldi, saya ingin tanya ketersediaan villa di Puncak."
+    tFooter("whatsappDefaultMessage")
   )}`;
 
   return (
@@ -51,9 +57,7 @@ export function SiteFooter() {
             </Link>
 
             <p className="max-w-sm text-xs leading-relaxed text-white/70 sm:text-[13px]">
-              Pilihan villa privat & penginapan nyaman di kawasan sejuk Puncak,
-              Bogor. Cocok untuk liburan keluarga, gathering kantor, hingga acara
-              spesial dengan booking langsung tanpa perantara.
+              {tFooter("tagline")}
             </p>
 
             <div className="flex items-center gap-3 pt-1">
@@ -79,7 +83,7 @@ export function SiteFooter() {
           {/* Navigation Column */}
           <div className="space-y-3 md:col-span-2">
             <h3 className="text-[11px] font-semibold uppercase tracking-[0.08em] text-white/50">
-              Menu
+              {tFooter("menuTitle")}
             </h3>
             <ul className="space-y-2.5 text-xs text-white/80 sm:text-[13px]">
               {SITE_NAV_LINKS.map((item) => (
@@ -88,7 +92,7 @@ export function SiteFooter() {
                     href={item.href}
                     className="transition-colors hover:text-white"
                   >
-                    {item.label}
+                    {tNav(item.key)}
                   </Link>
                 </li>
               ))}
@@ -98,7 +102,7 @@ export function SiteFooter() {
           {/* Categories Column */}
           <div className="space-y-3 md:col-span-2">
             <h3 className="text-[11px] font-semibold uppercase tracking-[0.08em] text-white/50">
-              Properti
+              {tFooter("propertiesTitle")}
             </h3>
             <ul className="space-y-2.5 text-xs text-white/80 sm:text-[13px]">
               {SITE_CATEGORY_LINKS.map((item) => (
@@ -117,19 +121,16 @@ export function SiteFooter() {
           {/* Contact Column */}
           <div className="space-y-3.5 md:col-span-3">
             <h3 className="text-[11px] font-semibold uppercase tracking-[0.08em] text-white/50">
-              Hubungi Kami
+              {tFooter("contactTitle")}
             </h3>
             <div className="space-y-2.5 text-xs text-white/75">
               <p className="flex items-start gap-2 leading-relaxed">
                 <MapPin className="mt-0.5 size-3.5 shrink-0 text-white/55" />
-                <span>
-                  Cisarua & Megamendung, Kawasan Puncak, Kabupaten Bogor, Jawa
-                  Barat
-                </span>
+                <span>{tFooter("location")}</span>
               </p>
               <p className="flex items-center gap-2">
                 <Clock className="size-3.5 shrink-0 text-white/55" />
-                <span>Respon cepat setiap hari · 08.00 – 22.00 WIB</span>
+                <span>{tFooter("hours")}</span>
               </p>
             </div>
 
@@ -140,14 +141,14 @@ export function SiteFooter() {
               className="inline-flex h-9 items-center gap-2 rounded-full bg-white px-4 text-xs font-semibold text-black transition-opacity hover:opacity-90"
             >
               <MessageCircle className="size-3.5" />
-              Chat Admin WhatsApp
+              {tFooter("chatWhatsapp")}
             </a>
           </div>
         </div>
 
         <div className="mt-10 flex flex-col items-center justify-between gap-2 border-t border-white/10 pt-6 text-[11px] text-white/50 sm:flex-row">
-          <p>© {year} Mamang Aldi. All rights reserved.</p>
-          <p>Villa & Penginapan Pilihan Puncak, Bogor</p>
+          <p>{tFooter("copyright", { year })}</p>
+          <p>{tFooter("subBrand")}</p>
         </div>
       </div>
     </footer>

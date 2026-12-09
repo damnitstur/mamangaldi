@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { format } from "date-fns";
+import { useLocale, useTranslations } from "next-intl";
 import {
   Award,
   Bath,
@@ -135,6 +136,10 @@ export interface VillaDetailClientProps {
 }
 
 export function VillaDetailClient({ villa }: VillaDetailClientProps) {
+  const locale = useLocale();
+  const t = useTranslations("villaDetail");
+  const tCommon = useTranslations("common");
+  const tCalendar = useTranslations("calendarPage");
   const [checkIn, setCheckIn] = React.useState<Date | undefined>();
   const [checkOut, setCheckOut] = React.useState<Date | undefined>();
   const [activeTab, setActiveTab] = React.useState("informasi-umum");
@@ -148,16 +153,16 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
 
   const navTabs = React.useMemo(() => {
     const base = [
-      { id: "informasi-umum", label: "Informasi Umum" },
-      ...(villa.rooms.length > 0 ? [{ id: "kamar", label: "Kamar" }] : []),
-      { id: "fasilitas", label: "Fasilitas" },
-      { id: "penawaran", label: "Harga & Jadwal" },
-      { id: "ulasan", label: "Ulasan" },
-      { id: "lokasi", label: "Lokasi" },
-      ...(villa.faqs.length > 0 ? [{ id: "faq", label: "FAQ" }] : []),
+      { id: "informasi-umum", label: t("tabs.overview") },
+      ...(villa.rooms.length > 0 ? [{ id: "kamar", label: t("tabs.rooms") }] : []),
+      { id: "fasilitas", label: t("tabs.facilities") },
+      { id: "penawaran", label: t("tabs.pricing") },
+      { id: "ulasan", label: t("tabs.reviews") },
+      { id: "lokasi", label: t("tabs.location") },
+      ...(villa.faqs.length > 0 ? [{ id: "faq", label: t("tabs.faq") }] : []),
     ];
     return base;
-  }, [villa.rooms.length, villa.faqs.length]);
+  }, [villa.rooms.length, villa.faqs.length, t]);
 
   React.useEffect(() => {
     const elements = navTabs
@@ -241,25 +246,36 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
     const base = Math.min(5, Math.max(3.5, villa.rating));
     const pct = Math.round((base / 5) * 100);
     return [
-      { label: "Kenyamanan", score: base.toFixed(1), pct },
-      { label: "Kebersihan", score: Math.min(5, base + 0.1).toFixed(1), pct: Math.min(100, pct + 2) },
-      { label: "Fasilitas", score: base.toFixed(1), pct },
-      { label: "Lokasi", score: Math.min(5, base + 0.1).toFixed(1), pct: Math.min(100, pct + 2) },
+      { label: t("scoreComfort"), score: base.toFixed(1), pct },
+      {
+        label: t("scoreCleanliness"),
+        score: Math.min(5, base + 0.1).toFixed(1),
+        pct: Math.min(100, pct + 2),
+      },
+      { label: t("scoreFacilities"), score: base.toFixed(1), pct },
+      {
+        label: t("scoreLocation"),
+        score: Math.min(5, base + 0.1).toFixed(1),
+        pct: Math.min(100, pct + 2),
+      },
     ];
-  }, [villa.rating]);
+  }, [villa.rating, t]);
 
   const whatsappBookingHref = React.useMemo(() => {
-    const lines = [`Halo Mamang Aldi, saya tertarik booking *${villa.name}*.`];
+    const lines = [t("waGreeting", { name: villa.name })];
     if (checkIn) lines.push(`Check-in: ${format(checkIn, "dd MMM yyyy")}`);
     if (checkOut) lines.push(`Check-out: ${format(checkOut, "dd MMM yyyy")}`);
     if (stayEstimate) {
       lines.push(
-        `Estimasi (${stayEstimate.nights} malam): ${formatRupiahNumber(stayEstimate.total)}`
+        t("waEstimate", {
+          nights: stayEstimate.nights,
+          total: formatRupiahNumber(stayEstimate.total),
+        })
       );
     }
-    lines.push("Apakah tanggal tersebut tersedia?");
+    lines.push(t("waQuestion"));
     return `https://wa.me/${DEFAULT_WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
-  }, [villa.name, checkIn, checkOut, stayEstimate]);
+  }, [villa.name, checkIn, checkOut, stayEstimate, t]);
 
   const hasMoreAboutContent =
     Boolean(villa.operations.additionalNotes) ||
@@ -293,7 +309,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
         <div className="sticky top-[96px] z-30 mb-4 rounded-xl border border-border bg-white px-4 shadow-[0_1px_2px_rgba(0,0,0,0.03)] md:top-[74px] md:px-5">
           <div className="flex items-center justify-between gap-4">
             <nav
-              aria-label="Navigasi detail properti"
+              aria-label={t("detailNavAria")}
               className="flex items-center gap-5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
             >
               {navTabs.map((tab) => {
@@ -318,7 +334,9 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
 
             <div className="hidden shrink-0 items-center gap-3 md:flex">
               <div className="flex items-baseline gap-1.5">
-                <span className="text-[11px] text-muted-foreground">mulai</span>
+                <span className="text-[11px] text-muted-foreground">
+                  {tCommon("startingShort")}
+                </span>
                 <span className="text-base font-semibold text-[#E12D39] lg:text-lg">
                   {villa.pricing.startingPriceCompact}
                 </span>
@@ -328,7 +346,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                 onClick={() => scrollToSection("penawaran")}
                 className="h-9 cursor-pointer rounded-full bg-[#2563EB] px-5 text-xs font-semibold text-white transition-colors hover:bg-[#1D4ED8]"
               >
-                Lihat penawaran
+                {t("viewOffers")}
               </button>
             </div>
           </div>
@@ -352,8 +370,8 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                 <button
                   type="button"
                   onClick={handleShare}
-                  aria-label="Bagikan tautan villa"
-                  title={copiedLink ? "Tautan disalin" : "Bagikan tautan"}
+                  aria-label={t("shareAria")}
+                  title={copiedLink ? t("linkCopied") : t("shareLink")}
                   className="inline-flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-full border border-border bg-white text-foreground transition-colors hover:bg-muted"
                 >
                   {copiedLink ? (
@@ -370,7 +388,9 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                 </h1>
                 <span
                   className="inline-flex items-center gap-0.5 text-amber-500"
-                  aria-label={`Rating ${villa.rating.toFixed(1)} dari 5`}
+                  aria-label={tCommon("ratingOutOf", {
+                    rating: villa.rating.toFixed(1),
+                  })}
                 >
                   {Array.from({ length: 5 }, (_, idx) => (
                     <Star
@@ -393,7 +413,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                   onClick={() => scrollToSection("lokasi")}
                   className="ml-1 inline cursor-pointer font-semibold uppercase tracking-[0.02em] text-[#2563EB] hover:underline"
                 >
-                  LOKASI PROPERTI
+                  {t("propertyLocationBtn")}
                 </button>
               </p>
 
@@ -401,26 +421,29 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
               <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-border/70 pt-3.5 text-xs text-foreground/85">
                 <span className="inline-flex items-center gap-1.5">
                   <Users className="size-3.5 text-muted-foreground" />
-                  Maks {villa.specs.maxGuests} tamu
+                  {tCommon("maxGuests", { count: villa.specs.maxGuests })}
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <BedDouble className="size-3.5 text-muted-foreground" />
-                  {villa.specs.bedrooms} kamar tidur
+                  {tCommon("bedrooms", { count: villa.specs.bedrooms })}
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <Bath className="size-3.5 text-muted-foreground" />
-                  {villa.specs.bathrooms} kamar mandi
+                  {tCommon("bathrooms", { count: villa.specs.bathrooms })}
                 </span>
                 {villa.specs.totalArea && (
                   <span className="inline-flex items-center gap-1.5">
                     <Building2 className="size-3.5 text-muted-foreground" />
-                    {villa.specs.totalArea} m² · {villa.specs.floorCount} lantai
+                    {villa.specs.totalArea} m² ·{" "}
+                    {tCommon("floors", { count: villa.specs.floorCount })}
                   </span>
                 )}
                 <span className="inline-flex items-center gap-1.5">
                   <Clock className="size-3.5 text-muted-foreground" />
-                  Check-in {villa.operations.checkinTime} · Check-out{" "}
-                  {villa.operations.checkoutTime}
+                  {t("checkInOutSpec", {
+                    checkIn: villa.operations.checkinTime,
+                    checkOut: villa.operations.checkoutTime,
+                  })}
                 </span>
               </div>
             </section>
@@ -428,7 +451,9 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
             {/* 2. SOROTAN (HIGHLIGHTS) CARD — sesuai single page.png */}
             {villa.highlights.length > 0 && (
               <section className="rounded-xl border border-border bg-white p-5">
-                <h2 className="text-base font-bold text-foreground">Sorotan</h2>
+                <h2 className="text-base font-bold text-foreground">
+                  {t("highlightsTitle")}
+                </h2>
 
                 <div className="mt-4 space-y-4">
                   {villa.highlights.map((hl) => {
@@ -471,7 +496,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
               >
                 <div className="flex items-center justify-between gap-2">
                   <h2 className="text-base font-bold text-foreground">
-                    Fasilitas
+                    {t("facilitiesTitle")}
                   </h2>
                   {villa.facilities.length > 8 && (
                     <button
@@ -480,8 +505,8 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                       className="cursor-pointer text-xs font-semibold text-[#2563EB] hover:underline"
                     >
                       {showAllFacilities
-                        ? "Tampilkan ringkas"
-                        : `Lihat semua (${villa.facilities.length})`}
+                        ? t("showCompact")
+                        : t("showAllCount", { count: villa.facilities.length })}
                     </button>
                   )}
                 </div>
@@ -512,16 +537,27 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                   (villa.pool.length || villa.pool.depthDeep) && (
                     <div className="mt-4 rounded-lg bg-muted/40 px-3.5 py-2.5 text-xs text-muted-foreground">
                       <span className="font-medium text-foreground">
-                        Info Kolam Renang ({villa.pool.type === "private" ? "Private" : "Shared"}):
+                        {t("poolInfoLabel", {
+                          type:
+                            villa.pool.type === "private"
+                              ? t("poolPrivate")
+                              : t("poolShared"),
+                        })}
                       </span>{" "}
                       {[
                         villa.pool.length && villa.pool.width
-                          ? `Ukuran ${villa.pool.length} × ${villa.pool.width} m`
+                          ? t("poolSize", {
+                              length: villa.pool.length,
+                              width: villa.pool.width,
+                            })
                           : "",
                         villa.pool.depthShallow && villa.pool.depthDeep
-                          ? `Kedalaman ${villa.pool.depthShallow}–${villa.pool.depthDeep} cm`
+                          ? t("poolDepthRange", {
+                              shallow: villa.pool.depthShallow,
+                              deep: villa.pool.depthDeep,
+                            })
                           : villa.pool.depthDeep
-                            ? `Kedalaman ${villa.pool.depthDeep} cm`
+                            ? t("poolDepth", { deep: villa.pool.depthDeep })
                             : "",
                       ]
                         .filter(Boolean)
@@ -534,7 +570,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
             {/* 4. TENTANG KAMI / DESKRIPSI CARD — sesuai single page.png */}
             <section className="rounded-xl border border-border bg-white p-5">
               <h2 className="text-base font-bold text-foreground">
-                Tentang kami
+                {t("aboutTitle")}
               </h2>
               <p className="mt-2.5 text-[13px] leading-relaxed text-foreground/85">
                 {villa.description}
@@ -547,7 +583,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                       {villa.operations.additionalNotes && (
                         <div>
                           <h3 className="font-semibold text-foreground">
-                            Catatan Tambahan
+                            {t("additionalNotesTitle")}
                           </h3>
                           <p className="mt-1 leading-relaxed text-muted-foreground">
                             {villa.operations.additionalNotes}
@@ -560,7 +596,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                           {villa.pros.length > 0 && (
                             <div className="rounded-lg border border-emerald-200/70 bg-emerald-50/40 p-3.5">
                               <h3 className="font-semibold text-emerald-900">
-                                Kelebihan
+                                {t("prosTitle")}
                               </h3>
                               <ul className="mt-2 space-y-1.5 text-emerald-950/85">
                                 {villa.pros.map((item, i) => (
@@ -576,7 +612,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                           {villa.cons.length > 0 && (
                             <div className="rounded-lg border border-amber-200/70 bg-amber-50/40 p-3.5">
                               <h3 className="font-semibold text-amber-900">
-                                Hal yang Perlu Diketahui
+                                {t("consTitle")}
                               </h3>
                               <ul className="mt-2 space-y-1.5 text-amber-950/85">
                                 {villa.cons.map((item, i) => (
@@ -594,7 +630,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                       {villa.operations.houseRules.length > 0 && (
                         <div>
                           <h3 className="font-semibold text-foreground">
-                            Peraturan Villa
+                            {t("houseRulesTitle")}
                           </h3>
                           <ul className="mt-1.5 list-disc space-y-1 pl-4 text-muted-foreground">
                             {villa.operations.houseRules.map((rule, i) => (
@@ -609,7 +645,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                       {villa.operations.cancellationPolicy.length > 0 && (
                         <div>
                           <h3 className="font-semibold text-foreground">
-                            Ketentuan Booking & Pembatalan
+                            {t("cancellationTitle")}
                           </h3>
                           <ul className="mt-1.5 list-disc space-y-1 pl-4 text-muted-foreground">
                             {villa.operations.cancellationPolicy.map((pol, i) => (
@@ -628,7 +664,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                     onClick={() => setAboutExpanded((prev) => !prev)}
                     className="mt-2.5 cursor-pointer text-xs font-semibold text-[#2563EB] hover:underline"
                   >
-                    {aboutExpanded ? "Tutup detail" : "Baca selengkapnya"}
+                    {aboutExpanded ? t("closeDetails") : t("readMore")}
                   </button>
                 </>
               )}
@@ -638,13 +674,17 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
             <div className="rounded-xl bg-[#FEF2F2] px-5 py-4">
               <p className="text-sm font-bold text-[#B91C1C]">
                 {villa.operations.additionalNotes
-                  ? "Bonus fasilitas menginap!"
-                  : "Properti pilihan favorit di Puncak!"}
+                  ? t("calloutBonusTitle")
+                  : t("calloutFavoriteTitle")}
               </p>
               <p className="mt-0.5 text-xs text-foreground/80">
                 {villa.operations.additionalNotes
                   ? villa.operations.additionalNotes
-                  : `Dinilai ${villa.rating.toFixed(1)}/5 dari ${villa.reviewCount} ulasan tamu — kapasitas nyaman hingga ${villa.specs.maxGuests} tamu.`}
+                  : t("calloutFavoriteDesc", {
+                      rating: villa.rating.toFixed(1),
+                      reviews: villa.reviewCount,
+                      maxGuests: villa.specs.maxGuests,
+                    })}
               </p>
             </div>
 
@@ -656,14 +696,15 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <h2 className="text-base font-bold text-foreground">
-                    Kamar & Konfigurasi ({villa.rooms.length} Kamar)
+                    {t("roomsTitle", { count: villa.rooms.length })}
                   </h2>
                   {villa.specs.extraBedFee > 0 && (
                     <span className="text-xs text-muted-foreground">
-                      Extra bed: {formatRupiahNumber(villa.specs.extraBedFee)}
-                      /unit
+                      {t("extraBedLabel", {
+                        fee: formatRupiahNumber(villa.specs.extraBedFee),
+                      })}
                       {villa.specs.extraBedCapacity > 0
-                        ? ` (maks ${villa.specs.extraBedCapacity})`
+                        ? t("extraBedMax", { max: villa.specs.extraBedCapacity })
                         : ""}
                     </span>
                   )}
@@ -682,8 +723,8 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                             {room.name}
                           </h3>
                         </div>
-                        <span className="shrink-0 rounded-full bg-white px-2 py-0.5 text-[10px] font-medium text-muted-foreground border border-border">
-                          Lantai {room.floor}
+                        <span className="shrink-0 rounded-full border border-border bg-white px-2 py-0.5 text-[10px] font-medium text-muted-foreground">
+                          {t("floorBadge", { floor: room.floor })}
                         </span>
                       </div>
 
@@ -691,8 +732,8 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                         {room.bathroomType && (
                           <span className="rounded bg-blue-50 px-2 py-0.5 text-[11px] font-medium text-blue-700">
                             {room.bathroomType === "ensuite"
-                              ? "Kamar mandi dalam"
-                              : "Kamar mandi luar / sharing"}
+                              ? t("bathroomEnsuite")
+                              : t("bathroomShared")}
                           </span>
                         )}
                         {room.beds.map((b, bIdx) => (
@@ -725,11 +766,10 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <h2 className="text-base font-bold text-foreground">
-                    Tarif Menginap & Ketersediaan
+                    {t("pricingTitle")}
                   </h2>
                   <p className="mt-0.5 text-xs text-muted-foreground">
-                    Harga per malam untuk seluruh unit ({villa.specs.maxGuests}{" "}
-                    tamu maks)
+                    {t("pricingSubtitle", { maxGuests: villa.specs.maxGuests })}
                   </p>
                 </div>
               </div>
@@ -737,32 +777,38 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
               <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
                 <div className="rounded-lg border border-border p-3.5">
                   <p className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                    Minggu – Kamis
+                    {tCalendar("rateWeekday")}
                   </p>
                   <p className="mt-1 text-base font-bold text-foreground">
                     {formatRupiahNumber(villa.pricing.weekday)}
                   </p>
-                  <p className="text-[11px] text-muted-foreground">/malam</p>
+                  <p className="text-[11px] text-muted-foreground">
+                    {tCommon("perNight")}
+                  </p>
                 </div>
 
                 <div className="rounded-lg border border-border p-3.5">
                   <p className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
-                    Jumat
+                    {tCalendar("rateFriday")}
                   </p>
                   <p className="mt-1 text-base font-bold text-foreground">
                     {formatRupiahNumber(villa.pricing.friday)}
                   </p>
-                  <p className="text-[11px] text-muted-foreground">/malam</p>
+                  <p className="text-[11px] text-muted-foreground">
+                    {tCommon("perNight")}
+                  </p>
                 </div>
 
                 <div className="rounded-lg border border-blue-200 bg-blue-50/40 p-3.5">
                   <p className="text-[11px] font-medium uppercase tracking-wider text-blue-700">
-                    Sabtu & Libur
+                    {tCalendar("rateWeekend")}
                   </p>
                   <p className="mt-1 text-base font-bold text-foreground">
                     {formatRupiahNumber(villa.pricing.weekend)}
                   </p>
-                  <p className="text-[11px] text-muted-foreground">/malam</p>
+                  <p className="text-[11px] text-muted-foreground">
+                    {tCommon("perNight")}
+                  </p>
                 </div>
               </div>
 
@@ -778,16 +824,18 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                 >
                   {stayEstimate.conflicts.length > 0 ? (
                     <p className="text-xs font-medium text-red-700">
-                      Tanggal {stayEstimate.conflicts.join(", ")} sudah terisi.
-                      Silakan pilih tanggal lain di kalender.
+                      {t("conflictMessage", {
+                        dates: stayEstimate.conflicts.join(", "),
+                      })}
                     </p>
                   ) : (
                     <div className="flex flex-wrap items-center justify-between gap-3">
                       <div>
                         <p className="text-xs font-semibold text-emerald-900">
-                          Tersedia untuk {stayEstimate.nights} malam (
-                          {checkIn ? format(checkIn, "dd MMM") : ""} –{" "}
-                          {checkOut ? format(checkOut, "dd MMM yyyy") : ""})
+                          {t("availableForNights", {
+                            nights: stayEstimate.nights,
+                            range: `${checkIn ? format(checkIn, "dd MMM") : ""} – ${checkOut ? format(checkOut, "dd MMM yyyy") : ""}`,
+                          })}
                         </p>
                         <p className="mt-0.5 text-lg font-bold text-foreground">
                           {formatRupiahNumber(stayEstimate.total)}
@@ -800,7 +848,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                         className="inline-flex h-10 items-center gap-2 rounded-full bg-[#2563EB] px-5 text-xs font-semibold text-white transition-colors hover:bg-[#1D4ED8]"
                       >
                         <MessageCircle className="size-4" />
-                        Booking via WhatsApp
+                        {t("bookViaWhatsapp")}
                       </a>
                     </div>
                   )}
@@ -811,7 +859,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
               <div className="mt-5 flex flex-col items-start justify-between gap-5 border-t border-border/70 pt-5 md:flex-row">
                 <div className="w-full overflow-x-auto md:w-auto">
                   <p className="mb-2 text-xs font-semibold text-foreground">
-                    Cek Tanggal Tersedia
+                    {t("checkAvailableDates")}
                   </p>
                   <Calendar
                     mode="range"
@@ -836,12 +884,10 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                 <div className="flex flex-1 flex-col justify-between space-y-3 rounded-xl bg-muted/40 p-4">
                   <div className="space-y-1.5">
                     <p className="text-xs font-semibold text-foreground">
-                      Pesan Langsung dengan Admin Mamang Aldi
+                      {t("directBookingTitle")}
                     </p>
                     <p className="text-xs leading-relaxed text-muted-foreground">
-                      Tanya ketersediaan tanggal, request dekorasi acara,
-                      catering, atau extra bed langsung lewat WhatsApp tanpa
-                      biaya tambahan aplikasi.
+                      {t("directBookingDesc")}
                     </p>
                   </div>
 
@@ -853,7 +899,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                       className="inline-flex h-10 items-center gap-2 rounded-full bg-[#2563EB] px-5 text-xs font-semibold text-white transition-colors hover:bg-[#1D4ED8]"
                     >
                       <MessageCircle className="size-4" />
-                      Tanya & Pesan via WhatsApp
+                      {t("inquireWhatsapp")}
                     </a>
                     {(checkIn || checkOut) && (
                       <button
@@ -864,7 +910,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                         }}
                         className="cursor-pointer px-3 py-2 text-xs font-medium text-muted-foreground hover:text-foreground"
                       >
-                        Reset tanggal
+                        {t("resetDates")}
                       </button>
                     )}
                   </div>
@@ -879,7 +925,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-base font-bold text-foreground">
-                  Lokasi & Akses
+                  {t("locationTitle")}
                 </h2>
                 {villa.location.mapsUrl && (
                   <a
@@ -888,7 +934,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-xs font-semibold text-[#2563EB] hover:underline"
                   >
-                    Buka di Google Maps
+                    {t("openGoogleMaps")}
                     <ExternalLink className="size-3.5" />
                   </a>
                 )}
@@ -902,19 +948,21 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                 {villa.location.distanceFromMainRoad && (
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-muted px-3 py-1">
                     <MapPin className="size-3.5 text-muted-foreground" />
-                    {villa.location.distanceFromMainRoad} dari jalan utama
+                    {t("distanceFromMainRoad", {
+                      distance: villa.location.distanceFromMainRoad,
+                    })}
                   </span>
                 )}
                 {villa.location.parking && (
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-muted px-3 py-1">
                     <Car className="size-3.5 text-muted-foreground" />
-                    Parkir: {villa.location.parking}
+                    {t("parkingLabel", { parking: villa.location.parking })}
                   </span>
                 )}
                 {villa.location.viewType && (
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-muted px-3 py-1">
                     <Trees className="size-3.5 text-muted-foreground" />
-                    View {villa.location.viewType}
+                    {t("viewLabel", { view: villa.location.viewType })}
                   </span>
                 )}
               </div>
@@ -922,8 +970,8 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
               {villa.location.latitude && villa.location.longitude && (
                 <div className="mt-4 overflow-hidden rounded-xl border border-border">
                   <iframe
-                    title={`Peta lokasi ${villa.name}`}
-                    src={`https://maps.google.com/maps?q=${villa.location.latitude},${villa.location.longitude}&hl=id&z=15&output=embed`}
+                    title={t("mapTitle", { name: villa.name })}
+                    src={`https://maps.google.com/maps?q=${villa.location.latitude},${villa.location.longitude}&hl=${locale}&z=15&output=embed`}
                     className="h-[260px] w-full border-0 sm:h-[320px]"
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
@@ -939,7 +987,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                 className="scroll-mt-36 rounded-xl border border-border bg-white p-5"
               >
                 <h2 className="text-base font-bold text-foreground">
-                  Pertanyaan Umum (FAQ)
+                  {t("faqTitle")}
                 </h2>
                 <div className="mt-3 divide-y divide-border">
                   {villa.faqs.map((faq) => {
@@ -984,14 +1032,16 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
               <div className="flex items-start justify-between gap-3">
                 <div className="flex items-center gap-3">
                   <div className="flex size-12 shrink-0 items-center justify-center rounded-lg bg-[#2563EB] text-lg font-bold text-white">
-                    {villa.rating.toFixed(1).replace(".", ",")}
+                    {locale === "id"
+                      ? villa.rating.toFixed(1).replace(".", ",")
+                      : villa.rating.toFixed(1)}
                   </div>
                   <div>
                     <p className="text-sm font-bold text-[#2563EB]">
                       {villa.ratingLabel}
                     </p>
                     <p className="text-xs text-muted-foreground">
-                      {villa.reviewCount} ulasan Google
+                      {t("googleReviewsCount", { count: villa.reviewCount })}
                     </p>
                   </div>
                 </div>
@@ -1002,7 +1052,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                     onClick={() => setShowAllReviews((prev) => !prev)}
                     className="shrink-0 cursor-pointer text-xs font-semibold text-[#2563EB] hover:underline"
                   >
-                    {showAllReviews ? "Ringkas" : "Lihat semua"}
+                    {showAllReviews ? t("compact") : t("viewAll")}
                   </button>
                 )}
               </div>
@@ -1016,7 +1066,9 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                         {metric.label}
                       </span>
                       <span className="font-semibold text-[#2563EB]">
-                        {metric.score.replace(".", ",")}
+                        {locale === "id"
+                          ? metric.score.replace(".", ",")
+                          : metric.score}
                       </span>
                     </div>
                     <div className="h-1 w-full overflow-hidden rounded-full bg-slate-100">
@@ -1033,7 +1085,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
               {sidebarReviews.length > 0 && (
                 <div className="mt-4">
                   <h3 className="text-xs font-bold text-foreground">
-                    Tamu yang menginap di sini menyukai
+                    {t("guestsLikedTitle")}
                   </h3>
 
                   <div className="mt-3 divide-y divide-border/70">
@@ -1045,7 +1097,10 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                         <p className="text-xs leading-relaxed text-foreground/85">
                           {rev.text
                             ? `"${rev.text}"`
-                            : `"Memberikan rating ${rev.rating}/5 untuk pengalaman menginap di ${villa.name}."`}
+                            : `"${t("defaultReviewQuote", {
+                                rating: rev.rating,
+                                name: villa.name,
+                              })}"`}
                         </p>
                         <div className="mt-1.5 flex items-center gap-1.5 text-[11px] text-muted-foreground">
                           <span className="inline-flex items-center gap-0.5 font-semibold text-amber-500">
@@ -1076,11 +1131,13 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-white/95 px-4 py-3 backdrop-blur-xs md:hidden">
         <div className="flex items-center justify-between gap-3">
           <div>
-            <p className="text-[10px] text-muted-foreground">Mulai dari</p>
+            <p className="text-[10px] text-muted-foreground">
+              {tCommon("startingFrom")}
+            </p>
             <p className="text-base font-bold leading-tight text-[#E12D39]">
               {villa.pricing.startingPriceCompact}
               <span className="text-[11px] font-normal text-muted-foreground">
-                /malam
+                {tCommon("perNight")}
               </span>
             </p>
           </div>
@@ -1090,7 +1147,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
             onClick={() => scrollToSection("penawaran")}
             className="h-10 cursor-pointer rounded-full bg-[#2563EB] px-5 text-xs font-semibold text-white transition-colors hover:bg-[#1D4ED8]"
           >
-            Lihat penawaran
+            {t("viewOffers")}
           </button>
         </div>
       </div>

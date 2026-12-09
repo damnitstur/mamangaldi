@@ -1,8 +1,8 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
 import { format } from "date-fns";
+import { useTranslations } from "next-intl";
 import { ChevronLeft } from "lucide-react";
 import { HugeiconsIcon } from "@hugeicons/react";
 import {
@@ -10,7 +10,9 @@ import {
   CalendarCheckOut01Icon,
   Search01Icon,
 } from "@hugeicons/core-free-icons";
+import { Link } from "@/i18n/navigation";
 import { LogoSingle } from "@/components/Logo";
+import { LanguageSwitcher } from "@/components/language-switcher";
 import { BookingSearchBar } from "@/components/booking-search-bar";
 import { Calendar } from "@/components/ui/calendar";
 import {
@@ -36,6 +38,8 @@ export function VillaDetailHeader({
   onCheckOutChange,
   onSearch,
 }: VillaDetailHeaderProps) {
+  const t = useTranslations("villaDetail");
+  const tSearch = useTranslations("searchBar");
   const [mobileCheckInOpen, setMobileCheckInOpen] = React.useState(false);
   const [mobileCheckOutOpen, setMobileCheckOutOpen] = React.useState(false);
 
@@ -84,7 +88,7 @@ export function VillaDetailHeader({
         <div className="relative mx-auto flex w-full max-w-[1140px] items-center justify-center px-6 py-3 sm:px-10">
           <Link
             href="/"
-            aria-label="Kembali ke beranda Mamang Aldi"
+            aria-label={t("backHomeAria")}
             className="absolute left-6 hidden items-center gap-2 text-white/90 transition-opacity hover:opacity-75 lg:flex sm:left-10"
           >
             <LogoSingle height={22} variant="white" />
@@ -104,8 +108,12 @@ export function VillaDetailHeader({
             onCheckInChange={onCheckInChange}
             onCheckOutChange={onCheckOutChange}
             onSearch={onSearch}
-            className="max-w-[780px]"
+            className="max-w-[700px]"
           />
+
+          <div className="absolute right-6 hidden lg:block sm:right-10">
+            <LanguageSwitcher variant="dark" />
+          </div>
         </div>
       </div>
 
@@ -114,7 +122,7 @@ export function VillaDetailHeader({
         <div className="flex items-center justify-between px-4 py-3">
           <Link
             href="/"
-            aria-label="Kembali ke beranda"
+            aria-label={t("backAria")}
             className="inline-flex size-9 items-center justify-center rounded-full border border-border/70 bg-white text-foreground shadow-sm transition-colors active:bg-muted"
           >
             <ChevronLeft className="size-5" />
@@ -134,7 +142,7 @@ export function VillaDetailHeader({
             </span>
           </Link>
 
-          <span className="size-9" aria-hidden="true" />
+          <LanguageSwitcher variant="light" />
         </div>
 
         <form
@@ -156,7 +164,7 @@ export function VillaDetailHeader({
                 className="shrink-0"
               />
               <span className="truncate">
-                {checkIn ? format(checkIn, "dd MMM") : "CHECK-IN"}
+                {checkIn ? format(checkIn, "dd MMM") : tSearch("checkIn")}
               </span>
             </PopoverTrigger>
             <PopoverContent align="start" side="bottom" sideOffset={6} className="w-auto p-2">
@@ -181,7 +189,7 @@ export function VillaDetailHeader({
                 className="shrink-0"
               />
               <span className="truncate">
-                {checkOut ? format(checkOut, "dd MMM") : "CHECK-OUT"}
+                {checkOut ? format(checkOut, "dd MMM") : tSearch("checkOut")}
               </span>
             </PopoverTrigger>
             <PopoverContent align="center" side="bottom" sideOffset={6} className="w-auto p-2">
@@ -213,7 +221,7 @@ export function VillaDetailHeader({
               strokeWidth={1.6}
               className="shrink-0"
             />
-            <span>SEARCH</span>
+            <span>{tSearch("search")}</span>
           </button>
         </form>
       </div>

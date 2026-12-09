@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import {
   ArrowRight,
   BedDouble,
@@ -12,74 +12,84 @@ import {
   Star,
   Users,
 } from "lucide-react";
+import { Link } from "@/i18n/navigation";
 import { HomeCta } from "@/components/home-cta";
 import { VillaImage } from "@/components/villa-image";
 import { getAllVillaDetails, getHomeShowcaseData } from "@/lib/villas-source";
 
 export const revalidate = 60;
 
-export const metadata: Metadata = {
-  title: "Tentang Kami — Mamang Aldi",
-  description:
-    "Kenali Mamang Aldi, pengelola villa private pool pilihan di kawasan Puncak Bogor dengan jadwal realtime dan harga transparan langsung pengelola.",
-};
-
 const DEFAULT_WHATSAPP_NUMBER =
   process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "6281234567890";
 
-const SERVICE_PILLARS = [
-  {
-    icon: ShieldCheck,
-    title: "Dikelola Langsung & Terawat",
-    description:
-      "Setiap unit kami rawat rutin — mulai dari kebersihan kolam renang, perlengkapan dapur, hingga kenyamanan kamar sebelum tamu tiba.",
-  },
-  {
-    icon: CalendarCheck2,
-    title: "Kalender Ketersediaan Realtime",
-    description:
-      "Jadwal booking tersinkronisasi langsung dengan sistem kalender kami sehingga Anda bisa mengecek tanggal kosong secara akurat sebelum menghubungi admin.",
-  },
-  {
-    icon: Sparkles,
-    title: "Harga Transparan Tanpa Biaya Tersembunyi",
-    description:
-      "Tarif weekday, Jumat, dan weekend ditampilkan terbuka di setiap halaman villa lengkap dengan rincian kapasitas dan biaya extra bed.",
-  },
-  {
-    icon: Users,
-    title: "Siap untuk Keluarga & Rombongan",
-    description:
-      "Pilihan unit mulai dari villa hangat untuk keluarga kecil hingga villa berkapasitas besar untuk arisan, reuni, dan gathering kantor.",
-  },
-];
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "meta" });
+  return {
+    title: t("aboutTitle"),
+    description: t("aboutDescription"),
+  };
+}
 
-const BOOKING_STEPS = [
-  {
-    step: "01",
-    title: "Pilih Villa & Cek Jadwal",
-    description:
-      "Jelajahi halaman Villa Puncak atau Kalender untuk menyesuaikan kapasitas, fasilitas, dan tanggal menginap yang tersedia.",
-  },
-  {
-    step: "02",
-    title: "Konfirmasi via WhatsApp",
-    description:
-      "Hubungi tim Mamang Aldi untuk mengunci tanggal, menanyakan detail lokasi, atau mengatur kebutuhan tambahan seperti extra bed.",
-  },
-  {
-    step: "03",
-    title: "Check-in Nyaman di Puncak",
-    description:
-      "Penjaga villa kami siap menyambut kedatangan rombongan di lokasi dan memastikan seluruh fasilitas siap digunakan.",
-  },
-];
+export default async function AboutPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
 
-export default async function AboutPage() {
-  const [{ reviewsSummary }, villas] = await Promise.all([
+  const [t, tCommon, { reviewsSummary }, villas] = await Promise.all([
+    getTranslations("aboutPage"),
+    getTranslations("common"),
     getHomeShowcaseData(),
     getAllVillaDetails(),
   ]);
+
+  const servicePillars = [
+    {
+      icon: ShieldCheck,
+      title: t("pillars.managedTitle"),
+      description: t("pillars.managedDesc"),
+    },
+    {
+      icon: CalendarCheck2,
+      title: t("pillars.calendarTitle"),
+      description: t("pillars.calendarDesc"),
+    },
+    {
+      icon: Sparkles,
+      title: t("pillars.pricingTitle"),
+      description: t("pillars.pricingDesc"),
+    },
+    {
+      icon: Users,
+      title: t("pillars.groupTitle"),
+      description: t("pillars.groupDesc"),
+    },
+  ];
+
+  const bookingSteps = [
+    {
+      step: "01",
+      title: t("steps.step1Title"),
+      description: t("steps.step1Desc"),
+    },
+    {
+      step: "02",
+      title: t("steps.step2Title"),
+      description: t("steps.step2Desc"),
+    },
+    {
+      step: "03",
+      title: t("steps.step3Title"),
+      description: t("steps.step3Desc"),
+    },
+  ];
 
   const totalBedrooms = villas.reduce((sum, v) => sum + v.specs.bedrooms, 0);
   const maxSingleCapacity = villas.reduce(
@@ -87,7 +97,7 @@ export default async function AboutPage() {
     0
   );
   const waHref = `https://wa.me/${DEFAULT_WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    "Halo Mamang Aldi, saya ingin berkonsultasi mengenai sewa villa di Puncak."
+    t("waConsultMessage")
   )}`;
 
   return (
@@ -97,16 +107,13 @@ export default async function AboutPage() {
         <div className="mx-auto w-full max-w-[1140px] px-5 sm:px-10">
           <div className="max-w-2xl">
             <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
-              Tentang Mamang Aldi
+              {t("eyebrow")}
             </p>
             <h1 className="mt-3 text-3xl font-medium tracking-tight text-foreground sm:text-4xl">
-              Villa Pilihan di Puncak Bogor, Langsung dari Pengelola.
+              {t("title")}
             </h1>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
-              Mamang Aldi menghadirkan koleksi villa private pool di kawasan
-              Cisarua, Megamendung, dan sekitarnya dengan standar kebersihan
-              terjaga, informasi fasilitas yang jujur, serta jadwal ketersediaan
-              yang selalu diperbarui secara realtime.
+              {t("subtitle")}
             </p>
 
             <div className="mt-7 flex flex-wrap items-center gap-3">
@@ -114,14 +121,14 @@ export default async function AboutPage() {
                 href="/villa-puncak"
                 className="inline-flex h-10 items-center gap-2 rounded-full bg-foreground px-5 text-xs font-semibold text-background transition-opacity hover:opacity-85"
               >
-                Jelajahi Villa Puncak
+                {t("exploreCta")}
                 <ArrowRight className="size-3.5" />
               </Link>
               <Link
                 href="/calendar"
                 className="inline-flex h-10 items-center gap-2 rounded-full border border-foreground/80 bg-white px-5 text-xs font-medium text-foreground transition-colors hover:bg-foreground hover:text-background"
               >
-                Cek Kalender Ketersediaan
+                {t("calendarCta")}
               </Link>
               <a
                 href={waHref}
@@ -130,7 +137,7 @@ export default async function AboutPage() {
                 className="inline-flex h-10 items-center gap-2 rounded-full border border-border bg-white px-5 text-xs font-medium text-foreground transition-colors hover:border-foreground/40"
               >
                 <MessageCircle className="size-3.5" />
-                Hubungi Admin
+                {t("contactAdminCta")}
               </a>
             </div>
           </div>
@@ -142,7 +149,7 @@ export default async function AboutPage() {
                 {villas.length}
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
-                Unit Villa Aktif di Puncak
+                {t("metricActiveVillas")}
               </p>
             </div>
             <div className="rounded-xl border border-border bg-white p-4 sm:p-5">
@@ -151,7 +158,7 @@ export default async function AboutPage() {
                 <Star className="size-4 fill-foreground text-foreground" />
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
-                Rata-rata Rating Google Maps
+                {t("metricAvgRating")}
               </p>
             </div>
             <div className="rounded-xl border border-border bg-white p-4 sm:p-5">
@@ -159,15 +166,15 @@ export default async function AboutPage() {
                 {reviewsSummary.totalReviews}+
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
-                Ulasan Tamu Terverifikasi
+                {t("metricVerifiedReviews")}
               </p>
             </div>
             <div className="rounded-xl border border-border bg-white p-4 sm:p-5">
               <p className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
-                {totalBedrooms} KT
+                {tCommon("bedroomsShort", { count: totalBedrooms })}
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
-                Hingga {maxSingleCapacity} tamu per unit
+                {t("metricCapacitySub", { max: maxSingleCapacity })}
               </p>
             </div>
           </div>
@@ -179,15 +186,15 @@ export default async function AboutPage() {
         <div className="mx-auto w-full max-w-[1140px] px-5 sm:px-10">
           <div className="max-w-xl">
             <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-              Standar Kami
+              {t("standardsEyebrow")}
             </p>
             <h2 className="mt-2 text-2xl font-medium tracking-tight text-foreground sm:text-3xl">
-              Kenapa liburan keluarga lebih tenang bersama Mamang Aldi
+              {t("standardsTitle")}
             </h2>
           </div>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
-            {SERVICE_PILLARS.map((item) => {
+            {servicePillars.map((item) => {
               const Icon = item.icon;
               return (
                 <div
@@ -215,21 +222,21 @@ export default async function AboutPage() {
         <div className="mx-auto w-full max-w-[1140px] px-5 sm:px-10">
           <div className="max-w-xl">
             <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-              Proses Mudah
+              {t("processEyebrow")}
             </p>
             <h2 className="mt-2 text-2xl font-medium tracking-tight text-foreground sm:text-3xl">
-              Tiga langkah sederhana menuju liburan Anda
+              {t("processTitle")}
             </h2>
           </div>
 
           <div className="mt-8 grid gap-4 md:grid-cols-3">
-            {BOOKING_STEPS.map((item) => (
+            {bookingSteps.map((item) => (
               <div
                 key={item.step}
                 className="rounded-2xl border border-border bg-white p-6"
               >
                 <span className="inline-flex rounded-full bg-[#F3F4F6] px-2.5 py-1 text-[11px] font-semibold text-foreground">
-                  Langkah {item.step}
+                  {t("stepBadge", { step: item.step })}
                 </span>
                 <h3 className="mt-4 text-base font-medium text-foreground">
                   {item.title}
@@ -249,17 +256,17 @@ export default async function AboutPage() {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
-                Koleksi Properti
+                {t("collectionEyebrow")}
               </p>
               <h2 className="mt-2 text-2xl font-medium tracking-tight text-foreground sm:text-3xl">
-                Unit yang kami kelola di kawasan Puncak
+                {t("collectionTitle")}
               </h2>
             </div>
             <Link
               href="/villa-puncak"
               className="inline-flex items-center gap-1.5 text-xs font-medium text-foreground underline-offset-4 hover:underline"
             >
-              Lihat semua dengan filter
+              {t("viewAllFiltered")}
               <ArrowRight className="size-3.5" />
             </Link>
           </div>
@@ -306,29 +313,31 @@ export default async function AboutPage() {
                   <div className="mt-3 flex flex-wrap items-center gap-3 text-xs text-muted-foreground">
                     <span className="inline-flex items-center gap-1">
                       <BedDouble className="size-3.5" />
-                      {villa.specs.bedrooms} KT
+                      {tCommon("bedroomsShort", { count: villa.specs.bedrooms })}
                     </span>
                     <span className="inline-flex items-center gap-1">
                       <Users className="size-3.5" />
-                      Maks {villa.specs.maxGuests || villa.specs.capacity} tamu
+                      {tCommon("maxGuests", {
+                        count: villa.specs.maxGuests || villa.specs.capacity,
+                      })}
                     </span>
                     <span className="inline-flex items-center gap-1">
                       <CheckCircle2 className="size-3.5" />
-                      Private Pool
+                      {tCommon("privatePool")}
                     </span>
                   </div>
 
                   <div className="mt-4 flex items-center justify-between border-t border-border/70 pt-3">
                     <div>
                       <p className="text-[10px] uppercase tracking-[0.06em] text-muted-foreground">
-                        Mulai dari
+                        {tCommon("startingFrom")}
                       </p>
                       <p className="text-sm font-semibold text-foreground">
                         {villa.pricing.startingPriceLabel}
                       </p>
                     </div>
                     <span className="inline-flex items-center gap-1 text-xs font-medium text-foreground">
-                      Detail
+                      {tCommon("detail")}
                       <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
                     </span>
                   </div>

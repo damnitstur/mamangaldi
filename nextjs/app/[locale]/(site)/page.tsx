@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { HomeShowcase } from "@/components/home-showcase";
 import { HomeHighlights } from "@/components/home-highlights";
 import { HomeReviews } from "@/components/home-reviews";
@@ -6,7 +7,14 @@ import { getHomeShowcaseData } from "@/lib/villas-source";
 
 export const revalidate = 60;
 
-export default async function HomePage() {
+export default async function HomePage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
   const { heroItems, propertyGroups, reviewsSummary } =
     await getHomeShowcaseData();
 

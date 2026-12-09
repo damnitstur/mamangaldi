@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { LogoSingle } from "@/components/Logo";
 import { cn } from "@/lib/utils";
 
@@ -78,6 +79,7 @@ export function VillaImage({
   className,
   placeholderClassName,
 }: VillaImageProps) {
+  const tCommon = useTranslations("common");
   const [failed, setFailed] = React.useState(false);
 
   React.useEffect(() => {
@@ -105,7 +107,7 @@ export function VillaImage({
   if (tiny) {
     return (
       <div
-        aria-label={`${label} (foto belum tersedia)`}
+        aria-label={tCommon("photoUnavailableAria", { label })}
         className={cn(
           "flex h-full w-full items-center justify-center bg-gradient-to-br",
           theme.bg,
@@ -121,7 +123,7 @@ export function VillaImage({
   if (compact) {
     return (
       <div
-        aria-label={`${label} (foto belum tersedia)`}
+        aria-label={tCommon("photoUnavailableAria", { label })}
         className={cn(
           "flex h-full w-full flex-col items-center justify-center gap-1.5 bg-gradient-to-br p-3 text-center",
           theme.bg,
@@ -139,7 +141,7 @@ export function VillaImage({
 
   return (
     <div
-      aria-label={`${label} (foto belum tersedia)`}
+      aria-label={tCommon("photoUnavailableAria", { label })}
       className={cn(
         "relative flex h-full w-full flex-col items-center justify-center gap-2.5 bg-gradient-to-br p-5 text-center",
         theme.bg,
@@ -162,7 +164,7 @@ export function VillaImage({
           theme.badge
         )}
       >
-        Foto segera hadir
+        {tCommon("photoComingSoon")}
       </span>
     </div>
   );

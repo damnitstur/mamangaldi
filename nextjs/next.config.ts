@@ -1,8 +1,11 @@
-import type { NextConfig } from 'next';
-import path from 'path';
+import type { NextConfig } from "next";
+import path from "path";
+import createNextIntlPlugin from "next-intl/plugin";
+
+const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
 const nextConfig: NextConfig = {
-  output: 'standalone',
+  output: "standalone",
   poweredByHeader: false,
   compress: true,
   reactStrictMode: true,
@@ -12,10 +15,10 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
     remotePatterns: [
-      { protocol: 'https', hostname: '**.mamangaldi.com' },
-      { protocol: 'https', hostname: 'mamangaldi.com' },
+      { protocol: "https", hostname: "**.mamangaldi.com" },
+      { protocol: "https", hostname: "mamangaldi.com" },
     ],
   },
 };
 
-export default nextConfig;
+export default withNextIntl(nextConfig);
