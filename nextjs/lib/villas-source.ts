@@ -1,4 +1,6 @@
 import localReviewsData from "@/app/data/reviews.json";
+import localVillasFallback from "@/app/data/villas-fallback.json";
+import localPropertyTypesFallback from "@/app/data/property-types-fallback.json";
 import {
   FALLBACK_RAW_PROPERTY_TYPES,
   FALLBACK_RAW_VILLAS,
@@ -16,24 +18,34 @@ import {
 } from "@/lib/villa-detail-adapter";
 
 function getStorageJsonUrl(filePath: string): string | null {
-  const storageBase = (process.env.NEXT_PUBLIC_STORAGE_URL || "").replace(/\/$/, "");
+  const storageBase = (process.env.NEXT_PUBLIC_STORAGE_URL || "").replace(
+    /\/$/,
+    ""
+  );
   if (!storageBase) return null;
   return `${storageBase}/${filePath.replace(/^\//, "")}`;
 }
 
-function getBackendApiBase(): string {
-  return (
-    process.env.INTERNAL_API_BASE_URL ||
-    process.env.NEXT_PUBLIC_API_BASE_URL ||
-    "http://127.0.0.1:4006/api"
-  ).replace(/\/$/, "");
+function getBackendApiCandidates(): string[] {
+  const candidates = [
+    process.env.INTERNAL_API_BASE_URL,
+    process.env.NEXT_PUBLIC_API_BASE_URL,
+    "https://api.mamangaldi.com/api",
+  ]
+    .filter((v): v is string => Boolean(v && v.trim()))
+    .map((v) => v.replace(/\/$/, ""));
+
+  return Array.from(new Set(candidates));
 }
 
 async function fetchJsonSafe<T>(url: string, tags: string[]): Promise<T | null> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 5000);
   try {
     const res = await fetch(url, {
       next: { revalidate: 60, tags },
       headers: { Accept: "application/json" },
+      signal: controller.signal,
     });
     if (!res.ok) return null;
     const contentType = res.headers.get("content-type") || "";
@@ -41,16 +53,37 @@ async function fetchJsonSafe<T>(url: string, tags: string[]): Promise<T | null> 
     return (await res.json()) as T;
   } catch {
     return null;
+  } finally {
+    clearTimeout(timer);
   }
+}
+
+function getLocalFallbackVillas(): RawVillaDetailJson[] {
+  if (Array.isArray(localVillasFallback) && localVillasFallback.length > 0) {
+    return localVillasFallback as unknown as RawVillaDetailJson[];
+  }
+  return FALLBACK_RAW_VILLAS as RawVillaDetailJson[];
+}
+
+function getLocalFallbackPropertyTypes(): RawPropertyTypeJson[] {
+  if (
+    Array.isArray(localPropertyTypesFallback) &&
+    localPropertyTypesFallback.length > 0
+  ) {
+    return localPropertyTypesFallback as RawPropertyTypeJson[];
+  }
+  return FALLBACK_RAW_PROPERTY_TYPES;
 }
 
 /**
  * Mengambil master taxonomy tipe properti:
  * 1. Static JSON R2 (`json/property-types.json`)
- * 2. Fallback Backend API (`/api/property-types`)
- * 3. Fallback lokal minimal
+ * 2. Fallback Backend API (internal / public `/api/property-types`)
+ * 3. Fallback JSON lokal (`app/data/property-types-fallback.json`)
  */
-export async function fetchRawPropertyTypesJson(): Promise<RawPropertyTypeJson[]> {
+export async function fetchRawPropertyTypesJson(): Promise<
+  RawPropertyTypeJson[]
+> {
   const r2Url = getStorageJsonUrl("json/property-types.json");
   if (r2Url) {
     const r2Data = await fetchJsonSafe<RawPropertyTypeJson[]>(r2Url, [
@@ -62,57 +95,63 @@ export async function fetchRawPropertyTypesJson(): Promise<RawPropertyTypeJson[]
     }
   }
 
-  const apiPayload = await fetchJsonSafe<
-    { data?: RawPropertyTypeJson[] } | RawPropertyTypeJson[]
-  >(`${getBackendApiBase()}/property-types`, ["property-types"]);
+  for (const apiBase of getBackendApiCandidates()) {
+    const apiPayload = await fetchJsonSafe<
+      { data?: RawPropertyTypeJson[] } | RawPropertyTypeJson[]
+    >(`${apiBase}/property-types`, ["property-types"]);
 
-  if (Array.isArray(apiPayload) && apiPayload.length > 0) {
-    return apiPayload;
-  }
-  if (
-    apiPayload &&
-    !Array.isArray(apiPayload) &&
-    Array.isArray(apiPayload.data) &&
-    apiPayload.data.length > 0
-  ) {
-    return apiPayload.data;
+    if (Array.isArray(apiPayload) && apiPayload.length > 0) {
+      return apiPayload;
+    }
+    if (
+      apiPayload &&
+      !Array.isArray(apiPayload) &&
+      Array.isArray(apiPayload.data) &&
+      apiPayload.data.length > 0
+    ) {
+      return apiPayload.data;
+    }
   }
 
-  return FALLBACK_RAW_PROPERTY_TYPES;
+  return getLocalFallbackPropertyTypes();
 }
 
 /**
  * Mengambil data villa mentah dari sumber JSON:
  * 1. Static JSON di Cloudflare R2 (`json/index.json`)
- * 2. Fallback ke Backend API (`/api/villas`)
- * 3. Fallback minimal lokal agar halaman tetap render saat offline
+ * 2. Fallback ke Backend API (internal / public `/api/villas`)
+ * 3. Fallback JSON lokal lengkap 5 villa (`app/data/villas-fallback.json`)
  */
-export async function fetchRawVillasJson(): Promise<RawVillaJson[]> {
+export async function fetchRawVillasJson(): Promise<RawVillaDetailJson[]> {
   const r2Url = getStorageJsonUrl("json/index.json");
   if (r2Url) {
-    const r2Data = await fetchJsonSafe<RawVillaJson[]>(r2Url, ["villas", "r2-json"]);
+    const r2Data = await fetchJsonSafe<RawVillaDetailJson[]>(r2Url, [
+      "villas",
+      "r2-json",
+    ]);
     if (Array.isArray(r2Data) && r2Data.length > 0) {
       return r2Data;
     }
   }
 
-  const apiPayload = await fetchJsonSafe<{ data?: RawVillaJson[] } | RawVillaJson[]>(
-    `${getBackendApiBase()}/villas`,
-    ["villas"]
-  );
-  if (Array.isArray(apiPayload) && apiPayload.length > 0) {
-    return apiPayload;
-  }
-  if (
-    apiPayload &&
-    !Array.isArray(apiPayload) &&
-    Array.isArray(apiPayload.data) &&
-    apiPayload.data.length > 0
-  ) {
-    return apiPayload.data;
+  for (const apiBase of getBackendApiCandidates()) {
+    const apiPayload = await fetchJsonSafe<
+      { data?: RawVillaDetailJson[] } | RawVillaDetailJson[]
+    >(`${apiBase}/villas`, ["villas"]);
+    if (Array.isArray(apiPayload) && apiPayload.length > 0) {
+      return apiPayload;
+    }
+    if (
+      apiPayload &&
+      !Array.isArray(apiPayload) &&
+      Array.isArray(apiPayload.data) &&
+      apiPayload.data.length > 0
+    ) {
+      return apiPayload.data;
+    }
   }
 
-  return FALLBACK_RAW_VILLAS;
+  return getLocalFallbackVillas();
 }
 
 export interface HomeReviewItem {
@@ -245,8 +284,8 @@ export async function getHomeShowcaseData(): Promise<{
 /**
  * Mengambil detail 1 villa dari sumber JSON:
  * 1. Static JSON R2 (`json/{slug}.json`)
- * 2. Fallback Backend API (`/api/villas/{slug}`)
- * 3. Fallback dari daftar index bila slug cocok
+ * 2. Fallback Backend API (internal / public `/api/villas/{slug}`)
+ * 3. Fallback dari daftar index / JSON fallback lokal
  */
 export async function fetchRawVillaDetailJson(
   slug: string
@@ -266,22 +305,24 @@ export async function fetchRawVillaDetailJson(
     }
   }
 
-  const apiPayload = await fetchJsonSafe<
-    { data?: RawVillaDetailJson } | RawVillaDetailJson
-  >(`${getBackendApiBase()}/villas/${cleanSlug}`, ["villas", `villa-${slug}`]);
+  for (const apiBase of getBackendApiCandidates()) {
+    const apiPayload = await fetchJsonSafe<
+      { data?: RawVillaDetailJson } | RawVillaDetailJson
+    >(`${apiBase}/villas/${cleanSlug}`, ["villas", `villa-${slug}`]);
 
-  if (apiPayload) {
-    if ("data" in apiPayload && apiPayload.data && apiPayload.data.slug) {
-      return apiPayload.data;
-    }
-    if ("slug" in apiPayload && apiPayload.slug) {
-      return apiPayload as RawVillaDetailJson;
+    if (apiPayload) {
+      if ("data" in apiPayload && apiPayload.data && apiPayload.data.slug) {
+        return apiPayload.data;
+      }
+      if ("slug" in apiPayload && apiPayload.slug) {
+        return apiPayload as RawVillaDetailJson;
+      }
     }
   }
 
   const list = await fetchRawVillasJson();
   const match = list.find((v) => v.slug === slug || v.id === slug);
-  return (match as RawVillaDetailJson) ?? null;
+  return match ?? null;
 }
 
 export async function getVillaDetailData(
@@ -290,4 +331,9 @@ export async function getVillaDetailData(
   const raw = await fetchRawVillaDetailJson(slug);
   if (!raw) return null;
   return adaptVillaDetail(raw);
+}
+
+export async function getAllVillaDetails(): Promise<VillaDetail[]> {
+  const rawVillas = await fetchRawVillasJson();
+  return rawVillas.map((v) => adaptVillaDetail(v));
 }

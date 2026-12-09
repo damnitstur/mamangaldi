@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "slug": "villa",
+    "name": "Villa",
+    "description": "Villa privat dengan suasana sejuk dan fasilitas lengkap di Puncak.",
+    "sort_order": 1,
+    "is_active": true,
+    "property_count": 5,
+    "created_at": "2026-12-09T09:28:26.138Z",
+    "updated_at": "2026-12-09T09:28:26.138Z"
+  },
+  {
+    "id": 2,
+    "slug": "glamping",
+    "name": "Glamping",
+    "description": "Pengalaman berkemah mewah di alam terbuka pegunungan.",
+    "sort_order": 2,
+    "is_active": true,
+    "property_count": 0,
+    "created_at": "2026-12-09T09:28:26.138Z",
+    "updated_at": "2026-12-09T09:28:26.138Z"
+  },
+  {
+    "id": 3,
+    "slug": "home-stay",
+    "name": "Home Stay",
+    "description": "Penginapan hangat dan nyaman untuk keluarga maupun rombongan.",
+    "sort_order": 3,
+    "is_active": true,
+    "property_count": 0,
+    "created_at": "2026-12-09T09:28:26.138Z",
+    "updated_at": "2026-12-09T09:28:26.138Z"
+  },
+  {
+    "id": 4,
+    "slug": "resort",
+    "name": "Resort",
+    "description": "Resor dengan fasilitas rekreasi dan pemandangan alam luas.",
+    "sort_order": 4,
+    "is_active": true,
+    "property_count": 0,
+    "created_at": "2026-12-09T09:28:26.138Z",
+    "updated_at": "2026-12-09T09:28:26.138Z"
+  }
+]

@@ -1,0 +1,3155 @@
+[
+  {
+    "id": "anfield",
+    "numeric_id": 5,
+    "uuid": "3e9a9d4c-07e5-4987-97b0-a581f017428c",
+    "slug": "anfield",
+    "name": "Anfield",
+    "description": "villa enfield merupakan villa bebas karaoke dengan udara sejuk serta dekat dengan gunung mas",
+    "category": "villa",
+    "property_type_name": "Villa",
+    "capacity": 15,
+    "max_capacity": 15,
+    "recommended_guests": 10,
+    "extra_bed_capacity": 0,
+    "extra_bed_fee": 50000,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "isFeatured": false,
+    "isActive": true,
+    "rating": "4.10",
+    "review_count": 12,
+    "reviews_count": 12,
+    "reviews": [
+      {
+        "id": 85,
+        "author_name": "Sindi Syafira",
+        "name": "Sindi Syafira",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWrTd9OQWZVdkP1Au-ce_jjXtU3eQs4fB76rx3D9vqiTmh3e6QV=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWrTd9OQWZVdkP1Au-ce_jjXtU3eQs4fB76rx3D9vqiTmh3e6QV=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "cocok bgt yg mau ajak bnyk temen tmptnya luas baguss, pokoknya the best dehh",
+        "text": "cocok bgt yg mau ajak bnyk temen tmptnya luas baguss, pokoknya the best dehh",
+        "review_date": "setahun lalu",
+        "publishAt": "setahun lalu",
+        "published_at_date": "2025-11-11T05:55:36.241Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ob1JVdEVOV3RXU1MxSE0zWnNNV2x3YjNGMGIyYxAB!2m1!1s0x0:0x40302995fe595a45!3m1!1s2@1:CAIQACodChtycF9oOnhoRUtENWtWSS1HM3ZsMWlwb3F0b2c%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ob1JVdEVOV3RXU1MxSE0zWnNNV2x3YjNGMGIyYxAB!2m1!1s0x0:0x40302995fe595a45!3m1!1s2@1:CAIQACodChtycF9oOnhoRUtENWtWSS1HM3ZsMWlwb3F0b2c%7C%7C?hl=id"
+      },
+      {
+        "id": 84,
+        "author_name": "Aniik Mayer",
+        "name": "Aniik Mayer",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWC02jqlqNKmBAmls-g8NOfAj8EA_Xv6KgnmiTUKmaR4LLoN2w=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWC02jqlqNKmBAmls-g8NOfAj8EA_Xv6KgnmiTUKmaR4LLoN2w=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "setahun lalu",
+        "publishAt": "setahun lalu",
+        "published_at_date": "2025-11-17T04:23:48.385Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wWGRXaE9hbmRrUkhwSFJEaEpja3hqWjJJNVEzYxAB!2m1!1s0x0:0x40302995fe595a45!3m1!1s2@1:CAIQACodChtycF9oOmpXdWhOandkRHpHRDhJckxjZ2I5Q3c%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wWGRXaE9hbmRrUkhwSFJEaEpja3hqWjJJNVEzYxAB!2m1!1s0x0:0x40302995fe595a45!3m1!1s2@1:CAIQACodChtycF9oOmpXdWhOandkRHpHRDhJckxjZ2I5Q3c%7C%7C?hl=id"
+      },
+      {
+        "id": 83,
+        "author_name": "Andif",
+        "name": "Andif",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLujtHNgM08SBRlQZuiqGD7IEOX0BGE-pOALBw9CKA4d8opEA=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocLujtHNgM08SBRlQZuiqGD7IEOX0BGE-pOALBw9CKA4d8opEA=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "7 bulan lalu",
+        "publishAt": "7 bulan lalu",
+        "published_at_date": "2026-04-14T04:52:36.590Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xOTmNsYzFjVmxQVkRaSWVFOVlObVYzWm1KRVdYYxAB!2m1!1s0x0:0x40302995fe595a45!3m1!1s2@1:CAIQACodChtycF9oOlNNclc1cVlPVDZIeE9YNmV3ZmJEWXc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xOTmNsYzFjVmxQVkRaSWVFOVlObVYzWm1KRVdYYxAB!2m1!1s0x0:0x40302995fe595a45!3m1!1s2@1:CAIQACodChtycF9oOlNNclc1cVlPVDZIeE9YNmV3ZmJEWXc%7C%7C?hl=id"
+      },
+      {
+        "id": 82,
+        "author_name": "Amsari Gobox",
+        "name": "Amsari Gobox",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLmeU2qyBgOezRKKwhCdZSOnaYrIZFhMqfFM5vNTbjPz6fBXg=s64-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocLmeU2qyBgOezRKKwhCdZSOnaYrIZFhMqfFM5vNTbjPz6fBXg=s64-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Recommended",
+        "text": "Recommended",
+        "review_date": "10 bulan lalu",
+        "publishAt": "10 bulan lalu",
+        "published_at_date": "2026-01-27T10:20:29.149Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t0NmFEZElRV1pzV1ZsaFp6SXRlWFZFUlc5UmRsRRAB!2m1!1s0x0:0x40302995fe595a45!3m1!1s2@1:CAIQACodChtycF9oOkt6aDdIQWZsWVlhZzIteXVERW9RdlE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t0NmFEZElRV1pzV1ZsaFp6SXRlWFZFUlc5UmRsRRAB!2m1!1s0x0:0x40302995fe595a45!3m1!1s2@1:CAIQACodChtycF9oOkt6aDdIQWZsWVlhZzIteXVERW9RdlE%7C%7C?hl=id"
+      },
+      {
+        "id": 81,
+        "author_name": "Diandra Liz",
+        "name": "Diandra Liz",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLxxsbJb-Y77BFKg6elZJ6AAP94xu-HumDGAtH94j8dz9Mwcw=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocLxxsbJb-Y77BFKg6elZJ6AAP94xu-HumDGAtH94j8dz9Mwcw=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "𝙼𝚊𝚗𝚝𝚊𝚏 𝚟𝚒𝚕𝚕𝚊 𝚗𝚢𝚊 𝚜𝚎𝚓𝚞𝚔 𝚋𝚊𝚗𝚐𝚎𝚝..<br>𝙿𝚘𝚔𝚘𝚗𝚢𝚊 𝚛𝚎𝚔𝚘𝚖𝚎𝚗𝚍 𝚋𝚊𝚗𝚐𝚎𝚝...!!!",
+        "text": "𝙼𝚊𝚗𝚝𝚊𝚏 𝚟𝚒𝚕𝚕𝚊 𝚗𝚢𝚊 𝚜𝚎𝚓𝚞𝚔 𝚋𝚊𝚗𝚐𝚎𝚝..<br>𝙿𝚘𝚔𝚘𝚗𝚢𝚊 𝚛𝚎𝚔𝚘𝚖𝚎𝚗𝚍 𝚋𝚊𝚗𝚐𝚎𝚝...!!!",
+        "review_date": "10 bulan lalu",
+        "publishAt": "10 bulan lalu",
+        "published_at_date": "2026-01-29T09:58:48.524Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CUVRVcEVObmw2VTBaS1ozUnlXWFJ0UmpsVFIzYxAB!2m1!1s0x0:0x40302995fe595a45!3m1!1s2@1:CAIQACodChtycF9oOnBQTUpENnl6U0ZKZ3RyWXRtRjlTR3c%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CUVRVcEVObmw2VTBaS1ozUnlXWFJ0UmpsVFIzYxAB!2m1!1s0x0:0x40302995fe595a45!3m1!1s2@1:CAIQACodChtycF9oOnBQTUpENnl6U0ZKZ3RyWXRtRjlTR3c%7C%7C?hl=id"
+      }
+    ],
+    "kelebihan": [
+      {
+        "advantage": "villa bebas berisik"
+      },
+      {
+        "advantage": "akses villa dekat dengan jalan utama"
+      },
+      {
+        "advantage": "dekat dengan gunung mas"
+      }
+    ],
+    "kekurangan": [
+      {
+        "disadvantage": "parkiran terbilang kecil"
+      }
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "airbnb_link": "",
+    "thumbnail": "",
+    "media": {
+      "gallery": [],
+      "thumbnail": ""
+    },
+    "gallery_images": [],
+    "pricing": {
+      "weekday": 1850000,
+      "friday": 3000000,
+      "weekend": 3850000,
+      "discounts": [],
+      "pricing_rules": []
+    },
+    "diskon": [],
+    "discounts": [],
+    "public_base_price": {
+      "price_weekday": 1850000,
+      "price_friday": 3000000,
+      "price_weekend": 3850000
+    },
+    "base_price": {
+      "price_weekday": 1850000,
+      "price_friday": 3000000,
+      "price_weekend": 3850000
+    },
+    "prices": {
+      "prices_minggu_kamis": 1850000,
+      "prices_jumat": 3000000,
+      "prices_sabtu": 3850000
+    },
+    "harga_minggu_kamis": 1850000,
+    "harga_jumat": 3000000,
+    "harga_sabtu": 3850000,
+    "price_weekday": 1850000,
+    "price_friday": 3000000,
+    "price_weekend": 3850000,
+    "summaryPrice": 1850000,
+    "summaryOriginalPrice": 1850000,
+    "property_type": "villa",
+    "timezone": "Asia/Jakarta",
+    "kapasitas": 15,
+    "kapasitas_max": 15,
+    "kapasitas_rekomendasi": 10,
+    "biaya_extrabed": 50000,
+    "max_extrabed": 0,
+    "rooms": [
+      {
+        "id": 109,
+        "name": "Kamar Pertama",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar pertama seluas 3x2 meter dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 110,
+        "name": "Kamar Kedua",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar kedua seluas 3x2 meter dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 111,
+        "name": "Kamar Ketiga",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar ketiga seluas 3x2 meter dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 112,
+        "name": "Kamar Keempat",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar keempat seluas 3x2 meter dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      }
+    ],
+    "room_configurations": [
+      {
+        "id": 109,
+        "name": "Kamar Pertama",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar pertama seluas 3x2 meter dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 110,
+        "name": "Kamar Kedua",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar kedua seluas 3x2 meter dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 111,
+        "name": "Kamar Ketiga",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar ketiga seluas 3x2 meter dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 112,
+        "name": "Kamar Keempat",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar keempat seluas 3x2 meter dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      }
+    ],
+    "bed_configuration": [
+      {
+        "type": "double",
+        "count": 1,
+        "size": "120x200cm"
+      }
+    ],
+    "alamat": "Tugu utara kp.sampay Dusun lll cisarua, Jl. Raya Puncak, RT.03/RW.03, Tugu Utara, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "address": "Tugu utara kp.sampay Dusun lll cisarua, Jl. Raya Puncak, RT.03/RW.03, Tugu Utara, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "maps_text": "Villa Anfield",
+    "gmaps_text": "Villa Anfield",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Anfield&query_place_id=ChIJ7aP8GwC3aS4RRVpZ_pUpMEA",
+    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Anfield&query_place_id=ChIJ7aP8GwC3aS4RRVpZ_pUpMEA",
+    "gmaps": "<iframe src=\"https://maps.google.com/maps?q=-6.6821809,106.9530811&hl=id&z=15&output=embed\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+    "latitude": "-6.68218090",
+    "longitude": "106.95308110",
+    "dari_jalan_utama": "250m",
+    "distance_from_main_road": "250m",
+    "parkir": "3 mobil",
+    "parking": "3 mobil",
+    "parking_cars": 3,
+    "parking_motorcycles": 0,
+    "parkir_mobil": 3,
+    "parkir_motor": 0,
+    "pemandangan": "pegunungan",
+    "view_type": "pegunungan",
+    "pool_type": "private",
+    "pool_length": "4.00",
+    "pool_width": "4.00",
+    "pool_depth_shallow": "",
+    "pool_depth_deep": "120",
+    "pool_rules": "",
+    "floaties_included": false,
+    "floaties_is_free": true,
+    "floaties_fee": 0,
+    "luas_total": "150.00",
+    "total_area": "150.00",
+    "jumlah_bangunan": "1",
+    "building_count": "1",
+    "jumlah_lantai": "1",
+    "floor_count": "1",
+    "bedroom": 4,
+    "bathroom": 4,
+    "private_pool": true,
+    "wifi": true,
+    "kitchen_set": true,
+    "karaoke": true,
+    "water_heater": true,
+    "alat_bbq": true,
+    "biliard": true,
+    "tenis": false,
+    "gathering_space": true,
+    "playground": false,
+    "floaties": false,
+    "smart_tv": true,
+    "rooftop": false,
+    "mountain_view": false,
+    "ac": true,
+    "ac_notes": "AC di 4 kamar tidur",
+    "custom_amenities": [],
+    "custom_facilities": [],
+    "checkin_time": "14:00",
+    "checkout_time": "12:00",
+    "pic_name": "",
+    "pic_phone": "",
+    "house_rules": "",
+    "cancellation_policy": "",
+    "additional": "",
+    "additional_notes": "",
+    "tentang_villa": "villa enfield merupakan villa bebas karaoke dengan udara sejuk serta dekat dengan gunung mas",
+    "location": {
+      "area": "Bogor",
+      "city": "Bogor",
+      "regency": "Bogor",
+      "address": "Tugu utara kp.sampay Dusun lll cisarua, Jl. Raya Puncak, RT.03/RW.03, Tugu Utara, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+      "maps_text": "Villa Anfield",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Anfield&query_place_id=ChIJ7aP8GwC3aS4RRVpZ_pUpMEA",
+      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Anfield&query_place_id=ChIJ7aP8GwC3aS4RRVpZ_pUpMEA",
+      "gmaps": "<iframe src=\"https://maps.google.com/maps?q=-6.6821809,106.9530811&hl=id&z=15&output=embed\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+      "latitude": "-6.68218090",
+      "longitude": "106.95308110",
+      "dari_jalan_utama": "250m",
+      "parkir": "3 mobil",
+      "parking": "3 mobil",
+      "parking_cars": 3,
+      "parking_motorcycles": 0,
+      "pemandangan": "pegunungan",
+      "view_type": "pegunungan"
+    },
+    "pool": {
+      "type": "private",
+      "length": "4.00",
+      "width": "4.00",
+      "depth_shallow": null,
+      "depth_deep": "120",
+      "rules": "",
+      "floaties_included": false,
+      "floaties_is_free": true,
+      "floaties_fee": 0
+    },
+    "property": {
+      "jumlah_bangunan": "1",
+      "luas_total": "150.00",
+      "jumlah_lantai": "1",
+      "detail_lantai": [
+        {
+          "id": 109,
+          "name": "Kamar Pertama",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar pertama seluas 3x2 meter dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 110,
+          "name": "Kamar Kedua",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar kedua seluas 3x2 meter dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 111,
+          "name": "Kamar Ketiga",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar ketiga seluas 3x2 meter dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 112,
+          "name": "Kamar Keempat",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar keempat seluas 3x2 meter dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        }
+      ],
+      "rooms": [
+        {
+          "id": 109,
+          "name": "Kamar Pertama",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar pertama seluas 3x2 meter dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 110,
+          "name": "Kamar Kedua",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar kedua seluas 3x2 meter dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 111,
+          "name": "Kamar Ketiga",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar ketiga seluas 3x2 meter dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 112,
+          "name": "Kamar Keempat",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar keempat seluas 3x2 meter dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        }
+      ]
+    },
+    "amenities": {
+      "private_pool": true,
+      "karaoke": true,
+      "wifi": true,
+      "water_heater": true,
+      "kitchen_set": true,
+      "alat_bbq": true,
+      "biliard": true,
+      "gathering_space": true,
+      "smart_tv": true,
+      "ac": true
+    },
+    "operational": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "operations": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "rules": {
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": null
+    },
+    "details": {
+      "about": "villa enfield merupakan villa bebas karaoke dengan udara sejuk serta dekat dengan gunung mas",
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": null
+    },
+    "capacity_detail": {
+      "default_capacity": 15,
+      "recommended_guests": 10,
+      "max_guests": 15,
+      "extra_bed_capacity": 0,
+      "extra_bed_fee": 50000
+    },
+    "reviewCount": 12,
+    "info": {
+      "rating": "4.10",
+      "review_count": 12
+    },
+    "bookedDates": [],
+    "booked_dates": [],
+    "maintenanceDates": [],
+    "maintenance_dates": [],
+    "unavailable_dates": [],
+    "unavailable_details": [],
+    "faqs": [
+      {
+        "id": 12,
+        "question": "Apakah villa ini bisa di dekorasi untuk acara ultah dan lainnya?",
+        "answer": "Ya, villa ini menyediakan dekorasi villa untuk acara tamu yang menginap dengan tambahan biaya diluar harga villa.",
+        "sort_order": 0
+      },
+      {
+        "id": 13,
+        "question": "Apakah villa ini bisa membawa makanan dari luar?",
+        "answer": "Ya, anda bisa membawa makanan dari luar berupa snack dan bahan makanan untuk dimasak.",
+        "sort_order": 1
+      },
+      {
+        "id": 14,
+        "question": "Apakah villa ini bisa pakai jasa chattering?",
+        "answer": "Ya, anda bisa memakai jasa chattering. Untuk informasi lebih lanjut bisa ditanyakan kepada admin.",
+        "sort_order": 2
+      },
+      {
+        "id": 15,
+        "question": "Apakah villa ini pet friendly?",
+        "answer": "Ya, anda bisa membawa pet kesayangan anda di villa ini.",
+        "sort_order": 3
+      },
+      {
+        "id": 16,
+        "question": "Apakah villa ini boleh membawa alkohol?",
+        "answer": "Ya, anda bisa membawa alkohol di villa ini.",
+        "sort_order": 4
+      }
+    ],
+    "airbnb_url": "",
+    "ical_url": "",
+    "ical_export_url": "/api/v1/calendar/ical/anfield.ics",
+    "ota_channels": [],
+    "lastCalendarUpdate": "2026-12-09T15:02:21.306Z",
+    "last_calendar_update": "2026-12-09T15:02:21.306Z",
+    "updated_at": "2026-12-09T15:02:21.306Z"
+  },
+  {
+    "id": "bumi-ibu-1",
+    "numeric_id": 2,
+    "uuid": "52aa3ac5-cd58-4720-989e-64c4764c75c9",
+    "slug": "bumi-ibu-1",
+    "name": "Bumi Ibu 1",
+    "description": "villa bumi ibu 1 adalah villa berkonsep rumah modern minimalis bernuansa tropis dan kekeluargaan.",
+    "category": "villa",
+    "property_type_name": "Villa",
+    "capacity": 20,
+    "max_capacity": 20,
+    "recommended_guests": 15,
+    "extra_bed_capacity": 10,
+    "extra_bed_fee": 50000,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "isFeatured": false,
+    "isActive": true,
+    "rating": "4.50",
+    "review_count": 80,
+    "reviews_count": 80,
+    "reviews": [
+      {
+        "id": 110,
+        "author_name": "Umar Sudarsono",
+        "name": "Umar Sudarsono",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK2K9_zEYcdloI9UvtILYe640rjnWCOaSWeQG-qIZVg0Sk_hL0=s64-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocK2K9_zEYcdloI9UvtILYe640rjnWCOaSWeQG-qIZVg0Sk_hL0=s64-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Memuaskan ....bisa nampung 20 orang.  Mantappp<br>Kamar utama 2... Kamar 2.....sdh berAC<br>Fasilitas komplit(kolam renang anak dan dewasa,meja bilyard,barbeque,Meja dapur dll)<br>Extra Bed 3",
+        "text": "Memuaskan ....bisa nampung 20 orang.  Mantappp<br>Kamar utama 2... Kamar 2.....sdh berAC<br>Fasilitas komplit(kolam renang anak dan dewasa,meja bilyard,barbeque,Meja dapur dll)<br>Extra Bed 3",
+        "review_date": "6 bulan lalu",
+        "publishAt": "6 bulan lalu",
+        "published_at_date": "2026-05-17T11:11:53.099Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5NlNraFBlVGR2VEd0VWVreDJiVXh5Vkd0dGNrRRAB!2m1!1s0x0:0xe2b3b1f9352fd199!3m1!1s2@1:CAIQACodChtycF9oOk96SkhPeTdvTGtUekx2bUxyVGttckE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5NlNraFBlVGR2VEd0VWVreDJiVXh5Vkd0dGNrRRAB!2m1!1s0x0:0xe2b3b1f9352fd199!3m1!1s2@1:CAIQACodChtycF9oOk96SkhPeTdvTGtUekx2bUxyVGttckE%7C%7C?hl=id"
+      },
+      {
+        "id": 109,
+        "author_name": "Septina Natania",
+        "name": "Septina Natania",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXuYM9lMbGZbcmiCXujNbUUDQyg151t2KgObcWA0TXj8HTLa4vf=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXuYM9lMbGZbcmiCXujNbUUDQyg151t2KgObcWA0TXj8HTLa4vf=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "worth it bgtt!!",
+        "text": "worth it bgtt!!",
+        "review_date": "4 bulan lalu",
+        "publishAt": "4 bulan lalu",
+        "published_at_date": "2026-07-23T03:50:35.177Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tadkxXcEhaM3BIVG1kTmJqRTBSRzF0TkRaTE5XYxAB!2m1!1s0x0:0xe2b3b1f9352fd199!3m1!1s2@1:CAIQACodChtycF9oOkZvLWpHZ3pHTmdNbjE0RG1tNDZLNWc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tadkxXcEhaM3BIVG1kTmJqRTBSRzF0TkRaTE5XYxAB!2m1!1s0x0:0xe2b3b1f9352fd199!3m1!1s2@1:CAIQACodChtycF9oOkZvLWpHZ3pHTmdNbjE0RG1tNDZLNWc%7C%7C?hl=id"
+      },
+      {
+        "id": 108,
+        "author_name": "Nurmansyah Ahmad",
+        "name": "Nurmansyah Ahmad",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXey6FnwHqQjmTuc3vuuTX8G08mZF0-4dZtYUi-lLVp_cnhgZPL=s64-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXey6FnwHqQjmTuc3vuuTX8G08mZF0-4dZtYUi-lLVp_cnhgZPL=s64-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Bersih rapih",
+        "text": "Bersih rapih",
+        "review_date": "sebulan lalu",
+        "publishAt": "sebulan lalu",
+        "published_at_date": "2026-10-25T01:17:25.517Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xvM2RYaE5SR2d5VURobmJGRnRWMXBzWkhwSldsRRAB!2m1!1s0x0:0xe2b3b1f9352fd199!3m1!1s2@1:CAIQACodChtycF9oOlo3dXhNRGgyUDhnbFFtV1psZHpJWlE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xvM2RYaE5SR2d5VURobmJGRnRWMXBzWkhwSldsRRAB!2m1!1s0x0:0xe2b3b1f9352fd199!3m1!1s2@1:CAIQACodChtycF9oOlo3dXhNRGgyUDhnbFFtV1psZHpJWlE%7C%7C?hl=id"
+      },
+      {
+        "id": 107,
+        "author_name": "Dieni Nurcahyani",
+        "name": "Dieni Nurcahyani",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVMUYB5FsRWouM9P5sqdrmm4nk67efVayVuzFFrlSZxmh4mS7Rhdg=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVMUYB5FsRWouM9P5sqdrmm4nk67efVayVuzFFrlSZxmh4mS7Rhdg=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Villa yg bener2 hidden gem. Private pool nyaa bersih.",
+        "text": "Villa yg bener2 hidden gem. Private pool nyaa bersih.",
+        "review_date": "3 minggu lalu",
+        "publishAt": "3 minggu lalu",
+        "published_at_date": "2026-11-15T07:54:24.719Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pkWVRucDNia3gxVURoek1tZHZiR1pvVkV4aWFXYxAB!2m1!1s0x0:0xe2b3b1f9352fd199!3m1!1s2@1:CAIQACodChtycF9oOjdYTnp3bkx1UDhzMmdvbGZoVExiaWc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pkWVRucDNia3gxVURoek1tZHZiR1pvVkV4aWFXYxAB!2m1!1s0x0:0xe2b3b1f9352fd199!3m1!1s2@1:CAIQACodChtycF9oOjdYTnp3bkx1UDhzMmdvbGZoVExiaWc%7C%7C?hl=id"
+      },
+      {
+        "id": 106,
+        "author_name": "Ade Ismi Rahmawati",
+        "name": "Ade Ismi Rahmawati",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVWFyI5P-x9FY6TLeF8PY7M6u-8dI0xZFHDAUyNeAdfP4gJYCyX=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVWFyI5P-x9FY6TLeF8PY7M6u-8dI0xZFHDAUyNeAdfP4gJYCyX=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "sangat memuaskan tempatnya nyaman, bersih, fasilitasnya lengkap, makanannya enak🙏🏻☺️",
+        "text": "sangat memuaskan tempatnya nyaman, bersih, fasilitasnya lengkap, makanannya enak🙏🏻☺️",
+        "review_date": "seminggu lalu",
+        "publishAt": "seminggu lalu",
+        "published_at_date": "2026-11-29T08:08:16.472Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2paa2NrVXdXbXhTUkhweE9GZHpkRWxKTVVvMVZuYxAB!2m1!1s0x0:0xe2b3b1f9352fd199!3m1!1s2@1:CAIQACodChtycF9oOjZkckUwWmxSRHpxOFdzdElJMUo1Vnc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2paa2NrVXdXbXhTUkhweE9GZHpkRWxKTVVvMVZuYxAB!2m1!1s0x0:0xe2b3b1f9352fd199!3m1!1s2@1:CAIQACodChtycF9oOjZkckUwWmxSRHpxOFdzdElJMUo1Vnc%7C%7C?hl=id"
+      }
+    ],
+    "kelebihan": [
+      {
+        "advantage": "berkonsep rumah modern minimalis bernuansa tropis dan kekeluargaan"
+      },
+      {
+        "advantage": "dekat dengan wisata curug cilember dan coffeshop hits di puncak"
+      },
+      {
+        "advantage": "akses jalan mobil dan motor enak dilalui"
+      },
+      {
+        "advantage": "banyak akses jalan untuk ke villa"
+      },
+      {
+        "advantage": "villa bersih dan nyaman"
+      }
+    ],
+    "kekurangan": [
+      {
+        "disadvantage": "view kurang rekomen"
+      },
+      {
+        "disadvantage": "bangunan hanya satu lantai"
+      },
+      {
+        "disadvantage": "jalanan menuju villa termasuk jalan padat"
+      }
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "airbnb_link": "",
+    "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/high/pool-1.webp",
+    "media": {
+      "gallery": [
+        "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/high/pool-1.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-1/exterior/high/exterior-1.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-1.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-2.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-3.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-4.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-5.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-6.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-7.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-8.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/high/pool-2.webp"
+      ],
+      "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/high/pool-1.webp",
+      "cover_image": {
+        "id": 12,
+        "title": "Bumi Ibu 1 - pool",
+        "image_url": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/high/pool-1.webp",
+        "category": "pool"
+      }
+    },
+    "gallery_images": [
+      {
+        "id": 12,
+        "title": "Bumi Ibu 1 - pool",
+        "altText": "Bumi Ibu 1 - pool",
+        "category": "pool",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/high/pool-1.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/thumbnail/pool-1.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/high/pool-1.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/medium/pool-1.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/original/pool-1.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/thumbnail/pool-1.webp"
+        }
+      },
+      {
+        "id": 13,
+        "title": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "altText": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "category": "exterior",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/exterior/high/exterior-1.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/exterior/thumbnail/exterior-1.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-1/exterior/high/exterior-1.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-1/exterior/medium/exterior-1.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-1/exterior/original/exterior-1.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-1/exterior/thumbnail/exterior-1.webp"
+        }
+      },
+      {
+        "id": 14,
+        "title": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "altText": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "category": "living-room",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-1.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-1.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-1.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/medium/bedroom-1.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/original/bedroom-1.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-1.webp"
+        }
+      },
+      {
+        "id": 15,
+        "title": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "altText": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "category": "bedroom",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-2.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-2.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-2.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/medium/bedroom-2.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/original/bedroom-2.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-2.webp"
+        }
+      },
+      {
+        "id": 16,
+        "title": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "altText": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "category": "bathroom",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-3.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-3.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-3.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/medium/bedroom-3.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/original/bedroom-3.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-3.webp"
+        }
+      },
+      {
+        "id": 17,
+        "title": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "altText": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "category": "living-room",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-4.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-4.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-4.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/medium/bedroom-4.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/original/bedroom-4.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-4.webp"
+        }
+      },
+      {
+        "id": 18,
+        "title": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "altText": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "category": "living-room",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-5.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-5.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-5.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/medium/bedroom-5.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/original/bedroom-5.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-5.webp"
+        }
+      },
+      {
+        "id": 19,
+        "title": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "altText": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "category": "exterior",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-6.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-6.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-6.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/medium/bedroom-6.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/original/bedroom-6.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-6.webp"
+        }
+      },
+      {
+        "id": 20,
+        "title": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "altText": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "category": "kitchen",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-7.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-7.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-7.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/medium/bedroom-7.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/original/bedroom-7.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-7.webp"
+        }
+      },
+      {
+        "id": 21,
+        "title": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "altText": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "category": "exterior",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-8.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-8.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/high/bedroom-8.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/medium/bedroom-8.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/original/bedroom-8.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-1/bedroom/thumbnail/bedroom-8.webp"
+        }
+      },
+      {
+        "id": 22,
+        "title": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "altText": "Bumi Ibu 1 - Putih dan Hitam Modern Hari Kebaya Nasional Poster",
+        "category": "pool",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/high/pool-2.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/thumbnail/pool-2.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/high/pool-2.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/medium/pool-2.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/original/pool-2.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-1/pool/thumbnail/pool-2.webp"
+        }
+      }
+    ],
+    "pricing": {
+      "weekday": 1850000,
+      "friday": 3000000,
+      "weekend": 3850000,
+      "discounts": [],
+      "pricing_rules": []
+    },
+    "diskon": [],
+    "discounts": [],
+    "public_base_price": {
+      "price_weekday": 1850000,
+      "price_friday": 3000000,
+      "price_weekend": 3850000
+    },
+    "base_price": {
+      "price_weekday": 1850000,
+      "price_friday": 3000000,
+      "price_weekend": 3850000
+    },
+    "prices": {
+      "prices_minggu_kamis": 1850000,
+      "prices_jumat": 3000000,
+      "prices_sabtu": 3850000
+    },
+    "harga_minggu_kamis": 1850000,
+    "harga_jumat": 3000000,
+    "harga_sabtu": 3850000,
+    "price_weekday": 1850000,
+    "price_friday": 3000000,
+    "price_weekend": 3850000,
+    "summaryPrice": 1850000,
+    "summaryOriginalPrice": 1850000,
+    "property_type": "villa",
+    "timezone": "Asia/Jakarta",
+    "kapasitas": 20,
+    "kapasitas_max": 20,
+    "kapasitas_rekomendasi": 15,
+    "biaya_extrabed": 50000,
+    "max_extrabed": 10,
+    "rooms": [
+      {
+        "id": 105,
+        "name": "Kamar Pertama",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar pertama seluas 3 meter persegi dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 106,
+        "name": "Kamar Kedua",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar kedua seluas 3x2 meter persegi dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 107,
+        "name": "Kamar Ketiga",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar ketiga seluas 3x2 meter persegi dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 108,
+        "name": "Kamar Keempat",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar keempat seluas 3x2 meter",
+        "beds": [],
+        "bed_configuration": []
+      }
+    ],
+    "room_configurations": [
+      {
+        "id": 105,
+        "name": "Kamar Pertama",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar pertama seluas 3 meter persegi dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 106,
+        "name": "Kamar Kedua",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar kedua seluas 3x2 meter persegi dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 107,
+        "name": "Kamar Ketiga",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar ketiga seluas 3x2 meter persegi dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 108,
+        "name": "Kamar Keempat",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar keempat seluas 3x2 meter",
+        "beds": [],
+        "bed_configuration": []
+      }
+    ],
+    "bed_configuration": [
+      {
+        "type": "double",
+        "count": 1,
+        "size": "120x200cm"
+      }
+    ],
+    "alamat": "Jl. Jogjogan No.RT 01/02, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750",
+    "address": "Jl. Jogjogan No.RT 01/02, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750",
+    "maps_text": "bumi ibu 1",
+    "gmaps_text": "bumi ibu 1",
+    "maps_url": "https://maps.app.goo.gl/YEkugMMiufcHM8sp7",
+    "gmaps_url": "https://maps.app.goo.gl/YEkugMMiufcHM8sp7",
+    "gmaps": "<iframe src=\"https://maps.google.com/maps?q=-6.66284973,106.93644334&hl=id&z=15&output=embed\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+    "latitude": "-6.66284973",
+    "longitude": "106.93644334",
+    "dari_jalan_utama": "700m",
+    "distance_from_main_road": "700m",
+    "parkir": "5 mobil",
+    "parking": "5 mobil",
+    "parking_cars": 5,
+    "parking_motorcycles": 0,
+    "parkir_mobil": 5,
+    "parkir_motor": 0,
+    "pemandangan": "",
+    "view_type": "",
+    "pool_type": "private",
+    "pool_length": "7.00",
+    "pool_width": "4.00",
+    "pool_depth_shallow": "60",
+    "pool_depth_deep": "140",
+    "pool_rules": "",
+    "floaties_included": false,
+    "floaties_is_free": true,
+    "floaties_fee": 0,
+    "luas_total": "700.00",
+    "total_area": "700.00",
+    "jumlah_bangunan": "1",
+    "building_count": "1",
+    "jumlah_lantai": "1",
+    "floor_count": "1",
+    "bedroom": 4,
+    "bathroom": 4,
+    "private_pool": true,
+    "wifi": true,
+    "kitchen_set": true,
+    "karaoke": true,
+    "water_heater": true,
+    "alat_bbq": true,
+    "biliard": true,
+    "tenis": false,
+    "gathering_space": false,
+    "playground": false,
+    "floaties": false,
+    "smart_tv": true,
+    "rooftop": false,
+    "mountain_view": false,
+    "ac": true,
+    "ac_notes": "AC di 4 kamar tidur",
+    "custom_amenities": [
+      "3 kamar mandi ( water heater)",
+      "4 Ac room"
+    ],
+    "custom_facilities": [
+      "3 kamar mandi ( water heater)",
+      "4 Ac room"
+    ],
+    "checkin_time": "14:00",
+    "checkout_time": "12:00",
+    "pic_name": "",
+    "pic_phone": "",
+    "house_rules": "",
+    "cancellation_policy": "",
+    "additional": "gratis 4 kasur lantai 90x200 dengan paket bantal dan selimut",
+    "additional_notes": "gratis 4 kasur lantai 90x200 dengan paket bantal dan selimut",
+    "tentang_villa": "villa bumi ibu 1 adalah villa berkonsep rumah modern minimalis bernuansa tropis dan kekeluargaan.",
+    "location": {
+      "area": "Bogor",
+      "city": "Bogor",
+      "regency": "Bogor",
+      "address": "Jl. Jogjogan No.RT 01/02, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750",
+      "maps_text": "bumi ibu 1",
+      "maps_url": "https://maps.app.goo.gl/YEkugMMiufcHM8sp7",
+      "gmaps_url": "https://maps.app.goo.gl/YEkugMMiufcHM8sp7",
+      "gmaps": "<iframe src=\"https://maps.google.com/maps?q=-6.66284973,106.93644334&hl=id&z=15&output=embed\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+      "latitude": "-6.66284973",
+      "longitude": "106.93644334",
+      "dari_jalan_utama": "700m",
+      "parkir": "5 mobil",
+      "parking": "5 mobil",
+      "parking_cars": 5,
+      "parking_motorcycles": 0,
+      "pemandangan": "",
+      "view_type": ""
+    },
+    "pool": {
+      "type": "private",
+      "length": "7.00",
+      "width": "4.00",
+      "depth_shallow": "60",
+      "depth_deep": "140",
+      "rules": "",
+      "floaties_included": false,
+      "floaties_is_free": true,
+      "floaties_fee": 0
+    },
+    "property": {
+      "jumlah_bangunan": "1",
+      "luas_total": "700.00",
+      "jumlah_lantai": "1",
+      "detail_lantai": [
+        {
+          "id": 105,
+          "name": "Kamar Pertama",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar pertama seluas 3 meter persegi dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 106,
+          "name": "Kamar Kedua",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar kedua seluas 3x2 meter persegi dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 107,
+          "name": "Kamar Ketiga",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar ketiga seluas 3x2 meter persegi dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 108,
+          "name": "Kamar Keempat",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar keempat seluas 3x2 meter",
+          "beds": [],
+          "bed_configuration": []
+        }
+      ],
+      "rooms": [
+        {
+          "id": 105,
+          "name": "Kamar Pertama",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar pertama seluas 3 meter persegi dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 106,
+          "name": "Kamar Kedua",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar kedua seluas 3x2 meter persegi dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 107,
+          "name": "Kamar Ketiga",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar ketiga seluas 3x2 meter persegi dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 108,
+          "name": "Kamar Keempat",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar keempat seluas 3x2 meter",
+          "beds": [],
+          "bed_configuration": []
+        }
+      ]
+    },
+    "amenities": {
+      "private_pool": true,
+      "karaoke": true,
+      "wifi": true,
+      "water_heater": true,
+      "kitchen_set": true,
+      "alat_bbq": true,
+      "biliard": true,
+      "smart_tv": true,
+      "ac": true
+    },
+    "operational": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "operations": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "rules": {
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": "gratis 4 kasur lantai 90x200 dengan paket bantal dan selimut"
+    },
+    "details": {
+      "about": "villa bumi ibu 1 adalah villa berkonsep rumah modern minimalis bernuansa tropis dan kekeluargaan.",
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": "gratis 4 kasur lantai 90x200 dengan paket bantal dan selimut"
+    },
+    "capacity_detail": {
+      "default_capacity": 20,
+      "recommended_guests": 15,
+      "max_guests": 20,
+      "extra_bed_capacity": 10,
+      "extra_bed_fee": 50000
+    },
+    "reviewCount": 80,
+    "info": {
+      "rating": "4.50",
+      "review_count": 80
+    },
+    "bookedDates": [],
+    "booked_dates": [],
+    "maintenanceDates": [],
+    "maintenance_dates": [],
+    "unavailable_dates": [],
+    "unavailable_details": [],
+    "faqs": [
+      {
+        "id": 18,
+        "question": "Apakah villa ini bisa di dekorasi untuk acara ultah dan lainnya?",
+        "answer": "Ya, villa ini menyediakan dekorasi villa untuk acara tamu yang menginap dengan tambahan biaya diluar harga villa.",
+        "sort_order": 0
+      },
+      {
+        "id": 22,
+        "question": "Apakah villa ini bisa membawa makanan dari luar?",
+        "answer": "Ya, anda bisa membawa makanan dari luar berupa snack dan bahan makanan untuk dimasak.",
+        "sort_order": 1
+      },
+      {
+        "id": 26,
+        "question": "Apakah villa ini bisa pakai jasa chattering?",
+        "answer": "Ya, anda bisa memakai jasa chattering. Untuk informasi lebih lanjut bisa ditanyakan kepada admin.",
+        "sort_order": 2
+      },
+      {
+        "id": 11,
+        "question": "Apakah villa ini pet friendly?",
+        "answer": "Tidak, villa ini belum bisa membawa pet kesayangan anda.",
+        "sort_order": 3
+      }
+    ],
+    "airbnb_url": "",
+    "ical_url": "",
+    "ical_export_url": "/api/v1/calendar/ical/bumi-ibu-1.ics",
+    "ota_channels": [],
+    "lastCalendarUpdate": "2026-12-09T15:02:21.308Z",
+    "last_calendar_update": "2026-12-09T15:02:21.308Z",
+    "updated_at": "2026-12-09T15:02:21.308Z"
+  },
+  {
+    "id": "bumi-ibu-2",
+    "numeric_id": 3,
+    "uuid": "99aa659c-cdba-4cf3-8c33-60fa99b7e017",
+    "slug": "bumi-ibu-2",
+    "name": "Bumi Ibu 2",
+    "description": "villa bumi ibu 2, adalah villa besar berkapasitas maks. 35 orang dengan bangunan mewah serta halaman yang luas",
+    "category": "villa",
+    "property_type_name": "Villa",
+    "capacity": 30,
+    "max_capacity": 30,
+    "recommended_guests": 25,
+    "extra_bed_capacity": 15,
+    "extra_bed_fee": 50000,
+    "bedrooms": 6,
+    "bathrooms": 3,
+    "isFeatured": false,
+    "isActive": true,
+    "rating": "5.00",
+    "review_count": 15,
+    "reviews_count": 15,
+    "reviews": [
+      {
+        "id": 105,
+        "author_name": "Perkasa Pamungkas",
+        "name": "Perkasa Pamungkas",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXRQLZwzpx0aquWKRD3PH36CAFhE9DpGPZTDb9RNJ5FRIjgwXviJQ=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXRQLZwzpx0aquWKRD3PH36CAFhE9DpGPZTDb9RNJ5FRIjgwXviJQ=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "villa nya mantap poll.. suasananya kaya lagi slow living😋",
+        "text": "villa nya mantap poll.. suasananya kaya lagi slow living😋",
+        "review_date": "4 bulan lalu",
+        "publishAt": "4 bulan lalu",
+        "published_at_date": "2026-07-15T03:02:48.390Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xseE1rVkxhUzFNWlhSQ1EyMHhaazlzVWxONWEyYxAB!2m1!1s0x0:0xde3e861cde880ffc!3m1!1s2@1:CAIQACodChtycF9oOllxMkVLaS1MZXRCQ20xZk9sUlN5a2c%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xseE1rVkxhUzFNWlhSQ1EyMHhaazlzVWxONWEyYxAB!2m1!1s0x0:0xde3e861cde880ffc!3m1!1s2@1:CAIQACodChtycF9oOllxMkVLaS1MZXRCQ20xZk9sUlN5a2c%7C%7C?hl=id"
+      },
+      {
+        "id": 104,
+        "author_name": "Eko Handoko",
+        "name": "Eko Handoko",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIfjxqVBXWu--neo58XMsdl035ZkjwNP-xgJHB3u8LgFpscZHQ=s64-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocIfjxqVBXWu--neo58XMsdl035ZkjwNP-xgJHB3u8LgFpscZHQ=s64-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "vila bersih,enak nyaman pelayanan bagus,viu bagus",
+        "text": "vila bersih,enak nyaman pelayanan bagus,viu bagus",
+        "review_date": "2 bulan lalu",
+        "publishAt": "2 bulan lalu",
+        "published_at_date": "2026-09-09T12:36:25.124Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2prd2RuQXlZbnBUWkdsclpEQkRiM2h6U0VkclJHYxAB!2m1!1s0x0:0xde3e861cde880ffc!3m1!1s2@1:CAIQACodChtycF9oOjkwdnAyYnpTZGlrZDBDb3hzSEdrRGc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2prd2RuQXlZbnBUWkdsclpEQkRiM2h6U0VkclJHYxAB!2m1!1s0x0:0xde3e861cde880ffc!3m1!1s2@1:CAIQACodChtycF9oOjkwdnAyYnpTZGlrZDBDb3hzSEdrRGc%7C%7C?hl=id"
+      },
+      {
+        "id": 103,
+        "author_name": "Him",
+        "name": "Him",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK06tZkpR8eiXgRmZHuNGqlqojjeoDuB7lt9_WjEy7bce5Etg=s64-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocK06tZkpR8eiXgRmZHuNGqlqojjeoDuB7lt9_WjEy7bce5Etg=s64-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Villa nya luas, nyaman dan bersih.<br>Ada kolam renang, BL, kamar mandi 2 dan kamar tidur 6",
+        "text": "Villa nya luas, nyaman dan bersih.<br>Ada kolam renang, BL, kamar mandi 2 dan kamar tidur 6",
+        "review_date": "2 bulan lalu",
+        "publishAt": "2 bulan lalu",
+        "published_at_date": "2026-09-28T01:37:14.287Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xvMFNWUkVWRk5sU0dwd2R6TXpXRWN4VEVKblEzYxAB!2m1!1s0x0:0xde3e861cde880ffc!3m1!1s2@1:CAIQACodChtycF9oOlo0SVREVFNlSGpwdzMzWEcxTEJnQ3c%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xvMFNWUkVWRk5sU0dwd2R6TXpXRWN4VEVKblEzYxAB!2m1!1s0x0:0xde3e861cde880ffc!3m1!1s2@1:CAIQACodChtycF9oOlo0SVREVFNlSGpwdzMzWEcxTEJnQ3c%7C%7C?hl=id"
+      },
+      {
+        "id": 102,
+        "author_name": "Kevira Meisya",
+        "name": "Kevira Meisya",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWaauzcwZZBees70234ax0O6Y_GxtFcB3yhDvEqgVa1SS9IcPc5=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWaauzcwZZBees70234ax0O6Y_GxtFcB3yhDvEqgVa1SS9IcPc5=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Nyaman bersih",
+        "text": "Nyaman bersih",
+        "review_date": "4 minggu lalu",
+        "publishAt": "4 minggu lalu",
+        "published_at_date": "2026-11-09T01:42:58.245Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2taYU1FZEVjRUl5Y201cmNYcFBWekZ5YW5adlUyYxAB!2m1!1s0x0:0xde3e861cde880ffc!3m1!1s2@1:CAIQACodChtycF9oOkZaMEdEcEIycm5rcXpPVzFyanZvU2c%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2taYU1FZEVjRUl5Y201cmNYcFBWekZ5YW5adlUyYxAB!2m1!1s0x0:0xde3e861cde880ffc!3m1!1s2@1:CAIQACodChtycF9oOkZaMEdEcEIycm5rcXpPVzFyanZvU2c%7C%7C?hl=id"
+      },
+      {
+        "id": 101,
+        "author_name": "Fahmi Riza",
+        "name": "Fahmi Riza",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJL5DOaGj7jprmE1bIG2hIZpkp5txPI7xFkTYI-VYuKnKcRYA=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocJL5DOaGj7jprmE1bIG2hIZpkp5txPI7xFkTYI-VYuKnKcRYA=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Kasur wangi,kamar mandi bersih,Deket ke tempat2 kopi estetik.. Deket ke air terjun..",
+        "text": "Kasur wangi,kamar mandi bersih,Deket ke tempat2 kopi estetik.. Deket ke air terjun..",
+        "review_date": "3 hari lalu",
+        "publishAt": "3 hari lalu",
+        "published_at_date": "2026-12-05T09:27:05.333Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pkZk5HcFNhVGQyUjBOdWEzQlRZemsyYlU1bE5VRRAB!2m1!1s0x0:0xde3e861cde880ffc!3m1!1s2@1:CAIQACodChtycF9oOjdfNGpSaTd2R0Nua3BTYzk2bU5lNUE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pkZk5HcFNhVGQyUjBOdWEzQlRZemsyYlU1bE5VRRAB!2m1!1s0x0:0xde3e861cde880ffc!3m1!1s2@1:CAIQACodChtycF9oOjdfNGpSaTd2R0Nua3BTYzk2bU5lNUE%7C%7C?hl=id"
+      }
+    ],
+    "kelebihan": [
+      {
+        "advantage": "bangunan besar dan mempunyai halaman yang luas"
+      },
+      {
+        "advantage": "lantai 2 punya view pegunungan"
+      },
+      {
+        "advantage": "akses jalan yang proper"
+      },
+      {
+        "advantage": "dekat dengan wisata curug dan coffeshop hits"
+      },
+      {
+        "advantage": "bisa masuk bus 3/4"
+      }
+    ],
+    "kekurangan": [
+      {
+        "disadvantage": "dekat dengan pemukiman warga"
+      },
+      {
+        "disadvantage": "toilet hanya ada 3"
+      }
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "airbnb_link": "",
+    "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-2/pool/high/pool-1.webp",
+    "media": {
+      "gallery": [
+        "https://storage.mamangaldi.com/villas/bumi-ibu-2/pool/high/pool-1.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/high/general-1.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/high/general-2.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-2/exterior/high/exterior-1.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/high/bedroom-1.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/high/bedroom-2.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/high/bedroom-3.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-2/living-room/high/living-room-1.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/high/bedroom-4.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-2/bathroom/high/bathroom-1.webp",
+        "https://storage.mamangaldi.com/villas/bumi-ibu-2/garden/high/garden-1.webp"
+      ],
+      "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-2/pool/high/pool-1.webp",
+      "cover_image": {
+        "id": 1,
+        "title": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 1",
+        "image_url": "https://storage.mamangaldi.com/villas/bumi-ibu-2/pool/high/pool-1.webp",
+        "category": "pool"
+      }
+    },
+    "gallery_images": [
+      {
+        "id": 1,
+        "title": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 1",
+        "altText": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 1",
+        "category": "pool",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/pool/high/pool-1.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/pool/thumbnail/pool-1.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-2/pool/high/pool-1.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-2/pool/medium/pool-1.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-2/pool/original/pool-1.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-2/pool/thumbnail/pool-1.webp"
+        }
+      },
+      {
+        "id": 2,
+        "title": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 3",
+        "altText": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 3",
+        "category": "general",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/high/general-1.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/thumbnail/general-1.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/high/general-1.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/medium/general-1.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/original/general-1.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/thumbnail/general-1.webp"
+        }
+      },
+      {
+        "id": 3,
+        "title": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 2",
+        "altText": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 2",
+        "category": "general",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/high/general-2.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/thumbnail/general-2.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/high/general-2.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/medium/general-2.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/original/general-2.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-2/general/thumbnail/general-2.webp"
+        }
+      },
+      {
+        "id": 4,
+        "title": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 7",
+        "altText": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 7",
+        "category": "exterior",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/exterior/high/exterior-1.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/exterior/thumbnail/exterior-1.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-2/exterior/high/exterior-1.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-2/exterior/medium/exterior-1.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-2/exterior/original/exterior-1.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-2/exterior/thumbnail/exterior-1.webp"
+        }
+      },
+      {
+        "id": 5,
+        "title": "Bumi Ibu 2 - copy_45F9DA0D-CCFC-44DE-91B4-6D28857B99BA",
+        "altText": "Bumi Ibu 2 - copy_45F9DA0D-CCFC-44DE-91B4-6D28857B99BA",
+        "category": "bedroom",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/high/bedroom-1.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/thumbnail/bedroom-1.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/high/bedroom-1.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/medium/bedroom-1.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/original/bedroom-1.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/thumbnail/bedroom-1.webp"
+        }
+      },
+      {
+        "id": 6,
+        "title": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 6",
+        "altText": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 6",
+        "category": "bedroom",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/high/bedroom-2.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/thumbnail/bedroom-2.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/high/bedroom-2.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/medium/bedroom-2.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/original/bedroom-2.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/thumbnail/bedroom-2.webp"
+        }
+      },
+      {
+        "id": 7,
+        "title": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 5",
+        "altText": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 5",
+        "category": "bedroom",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/high/bedroom-3.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/thumbnail/bedroom-3.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/high/bedroom-3.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/medium/bedroom-3.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/original/bedroom-3.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/thumbnail/bedroom-3.webp"
+        }
+      },
+      {
+        "id": 8,
+        "title": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 4",
+        "altText": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 4",
+        "category": "living-room",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/living-room/high/living-room-1.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/living-room/thumbnail/living-room-1.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-2/living-room/high/living-room-1.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-2/living-room/medium/living-room-1.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-2/living-room/original/living-room-1.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-2/living-room/thumbnail/living-room-1.webp"
+        }
+      },
+      {
+        "id": 9,
+        "title": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 9",
+        "altText": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 9",
+        "category": "bedroom",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/high/bedroom-4.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/thumbnail/bedroom-4.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/high/bedroom-4.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/medium/bedroom-4.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/original/bedroom-4.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bedroom/thumbnail/bedroom-4.webp"
+        }
+      },
+      {
+        "id": 10,
+        "title": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 8",
+        "altText": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 8",
+        "category": "bathroom",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bathroom/high/bathroom-1.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bathroom/thumbnail/bathroom-1.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bathroom/high/bathroom-1.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bathroom/medium/bathroom-1.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bathroom/original/bathroom-1.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-2/bathroom/thumbnail/bathroom-1.webp"
+        }
+      },
+      {
+        "id": 11,
+        "title": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 11",
+        "altText": "Bumi Ibu 2 - Hitam dan hijau moderen destinasi wisata tahun baru poster - 11",
+        "category": "garden",
+        "imageUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/garden/high/garden-1.webp",
+        "thumbnailUrl": "https://storage.mamangaldi.com/villas/bumi-ibu-2/garden/thumbnail/garden-1.webp",
+        "sizes": {
+          "high": "https://storage.mamangaldi.com/villas/bumi-ibu-2/garden/high/garden-1.webp",
+          "medium": "https://storage.mamangaldi.com/villas/bumi-ibu-2/garden/medium/garden-1.webp",
+          "original": "https://storage.mamangaldi.com/villas/bumi-ibu-2/garden/original/garden-1.webp",
+          "thumbnail": "https://storage.mamangaldi.com/villas/bumi-ibu-2/garden/thumbnail/garden-1.webp"
+        }
+      }
+    ],
+    "pricing": {
+      "weekday": 1850000,
+      "friday": 3000000,
+      "weekend": 3850000,
+      "discounts": [],
+      "pricing_rules": []
+    },
+    "diskon": [],
+    "discounts": [],
+    "public_base_price": {
+      "price_weekday": 1850000,
+      "price_friday": 3000000,
+      "price_weekend": 3850000
+    },
+    "base_price": {
+      "price_weekday": 1850000,
+      "price_friday": 3000000,
+      "price_weekend": 3850000
+    },
+    "prices": {
+      "prices_minggu_kamis": 1850000,
+      "prices_jumat": 3000000,
+      "prices_sabtu": 3850000
+    },
+    "harga_minggu_kamis": 1850000,
+    "harga_jumat": 3000000,
+    "harga_sabtu": 3850000,
+    "price_weekday": 1850000,
+    "price_friday": 3000000,
+    "price_weekend": 3850000,
+    "summaryPrice": 1850000,
+    "summaryOriginalPrice": 1850000,
+    "property_type": "villa",
+    "timezone": "Asia/Jakarta",
+    "kapasitas": 30,
+    "kapasitas_max": 30,
+    "kapasitas_rekomendasi": 25,
+    "biaya_extrabed": 50000,
+    "max_extrabed": 15,
+    "rooms": [
+      {
+        "id": 116,
+        "name": "Kamar Pertama",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar pertama seluas 3x2 meter dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 117,
+        "name": "Kamar Kedua",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar kedua seluas 3x2 meter dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 118,
+        "name": "Kamar Ketiga",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar ketiga seluas 3x2 meter",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 119,
+        "name": "Kamar Keempat",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar keempat seluas 3x2 meter",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 120,
+        "name": "Kamar Kelima",
+        "floor": 2,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar kelima seluas 3x2 meter dan mempunyai balkon",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 121,
+        "name": "Kamar Keenam",
+        "floor": 2,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar keenam seluas 3x2 meter",
+        "beds": [],
+        "bed_configuration": []
+      }
+    ],
+    "room_configurations": [
+      {
+        "id": 116,
+        "name": "Kamar Pertama",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar pertama seluas 3x2 meter dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 117,
+        "name": "Kamar Kedua",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar kedua seluas 3x2 meter dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 118,
+        "name": "Kamar Ketiga",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar ketiga seluas 3x2 meter",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 119,
+        "name": "Kamar Keempat",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar keempat seluas 3x2 meter",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 120,
+        "name": "Kamar Kelima",
+        "floor": 2,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar kelima seluas 3x2 meter dan mempunyai balkon",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 121,
+        "name": "Kamar Keenam",
+        "floor": 2,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar keenam seluas 3x2 meter",
+        "beds": [],
+        "bed_configuration": []
+      }
+    ],
+    "bed_configuration": [
+      {
+        "type": "double",
+        "count": 1,
+        "size": "120x200cm"
+      }
+    ],
+    "alamat": "8WMP+4RJ, Jalan citra alam, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "address": "8WMP+4RJ, Jalan citra alam, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+    "maps_text": "Villa Bumi Ibu 2",
+    "gmaps_text": "Villa Bumi Ibu 2",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Bumi%20Ibu%202&query_place_id=ChIJlQC4CAC3aS4R_A-I3hyGPt4",
+    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Bumi%20Ibu%202&query_place_id=ChIJlQC4CAC3aS4R_A-I3hyGPt4",
+    "gmaps": "<iframe src=\"https://maps.google.com/maps?q=-6.6671715,106.9370235&hl=id&z=15&output=embed\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+    "latitude": "-6.66717150",
+    "longitude": "106.93702350",
+    "dari_jalan_utama": "1km",
+    "distance_from_main_road": "1km",
+    "parkir": "5 mobil",
+    "parking": "5 mobil",
+    "parking_cars": 5,
+    "parking_motorcycles": 0,
+    "parkir_mobil": 5,
+    "parkir_motor": 0,
+    "pemandangan": "pegunungan",
+    "view_type": "pegunungan",
+    "pool_type": "private",
+    "pool_length": "6.00",
+    "pool_width": "3.00",
+    "pool_depth_shallow": "60",
+    "pool_depth_deep": "160",
+    "pool_rules": "",
+    "floaties_included": false,
+    "floaties_is_free": true,
+    "floaties_fee": 0,
+    "luas_total": "700.00",
+    "total_area": "700.00",
+    "jumlah_bangunan": "1",
+    "building_count": "1",
+    "jumlah_lantai": "2",
+    "floor_count": "2",
+    "bedroom": 6,
+    "bathroom": 3,
+    "private_pool": true,
+    "wifi": true,
+    "kitchen_set": true,
+    "karaoke": true,
+    "water_heater": true,
+    "alat_bbq": true,
+    "biliard": true,
+    "tenis": false,
+    "gathering_space": true,
+    "playground": true,
+    "floaties": false,
+    "smart_tv": true,
+    "rooftop": false,
+    "mountain_view": false,
+    "ac": true,
+    "ac_notes": "AC di 6 kamar tidur",
+    "custom_amenities": [],
+    "custom_facilities": [],
+    "checkin_time": "14:00",
+    "checkout_time": "12:00",
+    "pic_name": "",
+    "pic_phone": "",
+    "house_rules": "",
+    "cancellation_policy": "",
+    "additional": "gratis 5 kasur lantai dengan paket bantal dan selimut",
+    "additional_notes": "gratis 5 kasur lantai dengan paket bantal dan selimut",
+    "tentang_villa": "villa bumi ibu 2, adalah villa besar berkapasitas maks. 35 orang dengan bangunan mewah serta halaman yang luas",
+    "location": {
+      "area": "Bogor",
+      "city": "Bogor",
+      "regency": "Bogor",
+      "address": "8WMP+4RJ, Jalan citra alam, Jogjogan, Kec. Cisarua, Kabupaten Bogor, Jawa Barat 16750, Indonesia",
+      "maps_text": "Villa Bumi Ibu 2",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Bumi%20Ibu%202&query_place_id=ChIJlQC4CAC3aS4R_A-I3hyGPt4",
+      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Villa%20Bumi%20Ibu%202&query_place_id=ChIJlQC4CAC3aS4R_A-I3hyGPt4",
+      "gmaps": "<iframe src=\"https://maps.google.com/maps?q=-6.6671715,106.9370235&hl=id&z=15&output=embed\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+      "latitude": "-6.66717150",
+      "longitude": "106.93702350",
+      "dari_jalan_utama": "1km",
+      "parkir": "5 mobil",
+      "parking": "5 mobil",
+      "parking_cars": 5,
+      "parking_motorcycles": 0,
+      "pemandangan": "pegunungan",
+      "view_type": "pegunungan"
+    },
+    "pool": {
+      "type": "private",
+      "length": "6.00",
+      "width": "3.00",
+      "depth_shallow": "60",
+      "depth_deep": "160",
+      "rules": "",
+      "floaties_included": false,
+      "floaties_is_free": true,
+      "floaties_fee": 0
+    },
+    "property": {
+      "jumlah_bangunan": "1",
+      "luas_total": "700.00",
+      "jumlah_lantai": "2",
+      "detail_lantai": [
+        {
+          "id": 116,
+          "name": "Kamar Pertama",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar pertama seluas 3x2 meter dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 117,
+          "name": "Kamar Kedua",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar kedua seluas 3x2 meter dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 118,
+          "name": "Kamar Ketiga",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar ketiga seluas 3x2 meter",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 119,
+          "name": "Kamar Keempat",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar keempat seluas 3x2 meter",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 120,
+          "name": "Kamar Kelima",
+          "floor": 2,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar kelima seluas 3x2 meter dan mempunyai balkon",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 121,
+          "name": "Kamar Keenam",
+          "floor": 2,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar keenam seluas 3x2 meter",
+          "beds": [],
+          "bed_configuration": []
+        }
+      ],
+      "rooms": [
+        {
+          "id": 116,
+          "name": "Kamar Pertama",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar pertama seluas 3x2 meter dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 117,
+          "name": "Kamar Kedua",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar kedua seluas 3x2 meter dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 118,
+          "name": "Kamar Ketiga",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar ketiga seluas 3x2 meter",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 119,
+          "name": "Kamar Keempat",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar keempat seluas 3x2 meter",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 120,
+          "name": "Kamar Kelima",
+          "floor": 2,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar kelima seluas 3x2 meter dan mempunyai balkon",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 121,
+          "name": "Kamar Keenam",
+          "floor": 2,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar keenam seluas 3x2 meter",
+          "beds": [],
+          "bed_configuration": []
+        }
+      ]
+    },
+    "amenities": {
+      "private_pool": true,
+      "karaoke": true,
+      "wifi": true,
+      "water_heater": true,
+      "kitchen_set": true,
+      "alat_bbq": true,
+      "biliard": true,
+      "gathering_space": true,
+      "smart_tv": true,
+      "playground": true,
+      "ac": true
+    },
+    "operational": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "operations": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "rules": {
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": "gratis 5 kasur lantai dengan paket bantal dan selimut"
+    },
+    "details": {
+      "about": "villa bumi ibu 2, adalah villa besar berkapasitas maks. 35 orang dengan bangunan mewah serta halaman yang luas",
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": "gratis 5 kasur lantai dengan paket bantal dan selimut"
+    },
+    "capacity_detail": {
+      "default_capacity": 30,
+      "recommended_guests": 25,
+      "max_guests": 30,
+      "extra_bed_capacity": 15,
+      "extra_bed_fee": 50000
+    },
+    "reviewCount": 15,
+    "info": {
+      "rating": "5.00",
+      "review_count": 15
+    },
+    "bookedDates": [],
+    "booked_dates": [],
+    "maintenanceDates": [],
+    "maintenance_dates": [],
+    "unavailable_dates": [],
+    "unavailable_details": [],
+    "faqs": [
+      {
+        "id": 20,
+        "question": "Apakah villa ini bisa di dekorasi untuk acara ultah dan lainnya?",
+        "answer": "Ya, villa ini menyediakan dekorasi villa untuk acara tamu yang menginap dengan tambahan biaya diluar harga villa.",
+        "sort_order": 0
+      },
+      {
+        "id": 24,
+        "question": "Apakah villa ini bisa membawa makanan dari luar?",
+        "answer": "Ya, anda bisa membawa makanan dari luar berupa snack dan bahan makanan untuk dimasak.",
+        "sort_order": 1
+      },
+      {
+        "id": 28,
+        "question": "Apakah villa ini bisa pakai jasa chattering?",
+        "answer": "Ya, anda bisa memakai jasa chattering. Untuk informasi lebih lanjut bisa ditanyakan kepada admin.",
+        "sort_order": 2
+      }
+    ],
+    "airbnb_url": "",
+    "ical_url": "",
+    "ical_export_url": "/api/v1/calendar/ical/bumi-ibu-2.ics",
+    "ota_channels": [],
+    "lastCalendarUpdate": "2026-12-09T15:02:21.310Z",
+    "last_calendar_update": "2026-12-09T15:02:21.310Z",
+    "updated_at": "2026-12-09T15:02:21.310Z"
+  },
+  {
+    "id": "manado",
+    "numeric_id": 4,
+    "uuid": "e9b33949-867e-4c17-9423-4ea898f16eea",
+    "slug": "manado",
+    "name": "Manado",
+    "description": "villa manado adalah sebuah villa kayu dengan 2 lantai yang sejuk dan asri",
+    "category": "villa",
+    "property_type_name": "Villa",
+    "capacity": 20,
+    "max_capacity": 20,
+    "recommended_guests": 15,
+    "extra_bed_capacity": 7,
+    "extra_bed_fee": 50000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "isFeatured": false,
+    "isActive": true,
+    "rating": "4.30",
+    "review_count": 28,
+    "reviews_count": 28,
+    "reviews": [
+      {
+        "id": 95,
+        "author_name": "adhima",
+        "name": "adhima",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjX8w-eY14jWqSA647RGh8_Jb9XMJ9oJm63Plk68qY0x2zcanZY=s64-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjX8w-eY14jWqSA647RGh8_Jb9XMJ9oJm63Plk68qY0x2zcanZY=s64-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "worth it buat harga segini, cafenya juga masi affordable. pelayanan & respon staffnya juga bagus",
+        "text": "worth it buat harga segini, cafenya juga masi affordable. pelayanan & respon staffnya juga bagus",
+        "review_date": "5 bulan lalu",
+        "publishAt": "5 bulan lalu",
+        "published_at_date": "2026-06-29T01:27:43.076Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tsWWFXSXhTSE13YWpONk5IVjRRM1J1VjBOYWRIYxAB!2m1!1s0x0:0x1c6441672fcaab32!3m1!1s2@1:CAIQACodChtycF9oOklYaWIxSHMwajN6NHV4Q3RuV0NadHc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tsWWFXSXhTSE13YWpONk5IVjRRM1J1VjBOYWRIYxAB!2m1!1s0x0:0x1c6441672fcaab32!3m1!1s2@1:CAIQACodChtycF9oOklYaWIxSHMwajN6NHV4Q3RuV0NadHc%7C%7C?hl=id"
+      },
+      {
+        "id": 94,
+        "author_name": "Sayyidah Nafisah",
+        "name": "Sayyidah Nafisah",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXy4r5w2a8JkZpO9vVX9e0Zs_zp2v8t012EJFZP-EmkO4uY3PWO=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXy4r5w2a8JkZpO9vVX9e0Zs_zp2v8t012EJFZP-EmkO4uY3PWO=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "enak matcha nya",
+        "text": "enak matcha nya",
+        "review_date": "5 bulan lalu",
+        "publishAt": "5 bulan lalu",
+        "published_at_date": "2026-07-01T06:23:45.233Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psWFowWXhaWHBuWVhVeVNrcHhhR1JOWTJGWmFGRRAB!2m1!1s0x0:0x1c6441672fcaab32!3m1!1s2@1:CAIQACodChtycF9oOjlXZ0YxZXpnYXUySkpxaGRNY2FZaFE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psWFowWXhaWHBuWVhVeVNrcHhhR1JOWTJGWmFGRRAB!2m1!1s0x0:0x1c6441672fcaab32!3m1!1s2@1:CAIQACodChtycF9oOjlXZ0YxZXpnYXUySkpxaGRNY2FZaFE%7C%7C?hl=id"
+      },
+      {
+        "id": 93,
+        "author_name": "Fuadi Yunus",
+        "name": "Fuadi Yunus",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjW9i0xBuFw9afXE-qBY76pFZNWcNHPztuDs2VSbamdPZY9r4MM=s64-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjW9i0xBuFw9afXE-qBY76pFZNWcNHPztuDs2VSbamdPZY9r4MM=s64-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "pelayanannya c ramah tapi klo aja fasilitas nya dikelola dan dirawat dengan baik ,",
+        "text": "pelayanannya c ramah tapi klo aja fasilitas nya dikelola dan dirawat dengan baik ,",
+        "review_date": "3 bulan lalu",
+        "publishAt": "3 bulan lalu",
+        "published_at_date": "2026-09-06T09:56:52.230Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xZeFlYSlNjSFZpVWxKcVF6UkxTRTlsVlVseWFtYxAB!2m1!1s0x0:0x1c6441672fcaab32!3m1!1s2@1:CAIQACodChtycF9oOlYxYXJScHViUlJqQzRLSE9lVUlyamc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xZeFlYSlNjSFZpVWxKcVF6UkxTRTlsVlVseWFtYxAB!2m1!1s0x0:0x1c6441672fcaab32!3m1!1s2@1:CAIQACodChtycF9oOlYxYXJScHViUlJqQzRLSE9lVUlyamc%7C%7C?hl=id"
+      },
+      {
+        "id": 92,
+        "author_name": "Ferdy W.126",
+        "name": "Ferdy W.126",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXlZUHgn2t1uBmK8javz5sNDpp5YZ-O6BGvFavKGxeuXDtyMdqv5g=s64-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXlZUHgn2t1uBmK8javz5sNDpp5YZ-O6BGvFavKGxeuXDtyMdqv5g=s64-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Resepsionis nya ramah. Untuk kamar tipe glamping nya lumayan menenangkan dan cukup buat berdua. Kalo ada yang kurang mungkin cuma ga ada water heater di kamar mandi nya, sama ga ada tempat buat nyimpen barang bawaan sihh. Jadi lumayan repot pas mau bongkar muat barang bawaan agak berantakan.",
+        "text": "Resepsionis nya ramah. Untuk kamar tipe glamping nya lumayan menenangkan dan cukup buat berdua. Kalo ada yang kurang mungkin cuma ga ada water heater di kamar mandi nya, sama ga ada tempat buat nyimpen barang bawaan sihh. Jadi lumayan repot pas mau bongkar muat barang bawaan agak berantakan.",
+        "review_date": "2 bulan lalu",
+        "publishAt": "2 bulan lalu",
+        "published_at_date": "2026-09-29T11:01:15.592Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WR2N6RmpSalp1Y0hSa1JFcFJVVU5oUXpSRVgxRRAB!2m1!1s0x0:0x1c6441672fcaab32!3m1!1s2@1:CAIQACodChtycF9oOnVGczFjRjZucHRkREpRUUNhQzREX1E%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WR2N6RmpSalp1Y0hSa1JFcFJVVU5oUXpSRVgxRRAB!2m1!1s0x0:0x1c6441672fcaab32!3m1!1s2@1:CAIQACodChtycF9oOnVGczFjRjZucHRkREpRUUNhQzREX1E%7C%7C?hl=id"
+      },
+      {
+        "id": 91,
+        "author_name": "Rian Rinaldi",
+        "name": "Rian Rinaldi",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVpw_zzd6T4s7CblCliidc4KgoMLomFYAsge9C1JfQjhULcXxk=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVpw_zzd6T4s7CblCliidc4KgoMLomFYAsge9C1JfQjhULcXxk=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Kamar yang nyaman dan pelayanan luar biasa",
+        "text": "Kamar yang nyaman dan pelayanan luar biasa",
+        "review_date": "2 bulan lalu",
+        "publishAt": "2 bulan lalu",
+        "published_at_date": "2026-10-01T14:48:26.539Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21neU5tVmhZWFZrYWxNM1dISlRhRVJLYjJJdE9WRRAB!2m1!1s0x0:0x1c6441672fcaab32!3m1!1s2@1:CAIQACodChtycF9oOmgyNmVhYXVkalM3WHJTaERKb2ItOVE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21neU5tVmhZWFZrYWxNM1dISlRhRVJLYjJJdE9WRRAB!2m1!1s0x0:0x1c6441672fcaab32!3m1!1s2@1:CAIQACodChtycF9oOmgyNmVhYXVkalM3WHJTaERKb2ItOVE%7C%7C?hl=id"
+      }
+    ],
+    "kelebihan": [
+      {
+        "advantage": "satu lokasi dengan olive café & resto"
+      },
+      {
+        "advantage": "kolam renang ada 2"
+      },
+      {
+        "advantage": "cuaca dingin"
+      },
+      {
+        "advantage": "jauh dari pemukiman warga"
+      },
+      {
+        "advantage": "dekat dengan wisata curug"
+      }
+    ],
+    "kekurangan": [
+      {
+        "disadvantage": "jauh dari jalan utama"
+      }
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "airbnb_link": "",
+    "thumbnail": "",
+    "media": {
+      "gallery": [],
+      "thumbnail": ""
+    },
+    "gallery_images": [],
+    "pricing": {
+      "weekday": 1100000,
+      "friday": 1800000,
+      "weekend": 2500000,
+      "discounts": [],
+      "pricing_rules": []
+    },
+    "diskon": [],
+    "discounts": [],
+    "public_base_price": {
+      "price_weekday": 1100000,
+      "price_friday": 1800000,
+      "price_weekend": 2500000
+    },
+    "base_price": {
+      "price_weekday": 1100000,
+      "price_friday": 1800000,
+      "price_weekend": 2500000
+    },
+    "prices": {
+      "prices_minggu_kamis": 1100000,
+      "prices_jumat": 1800000,
+      "prices_sabtu": 2500000
+    },
+    "harga_minggu_kamis": 1100000,
+    "harga_jumat": 1800000,
+    "harga_sabtu": 2500000,
+    "price_weekday": 1100000,
+    "price_friday": 1800000,
+    "price_weekend": 2500000,
+    "summaryPrice": 1100000,
+    "summaryOriginalPrice": 1100000,
+    "property_type": "villa",
+    "timezone": "Asia/Jakarta",
+    "kapasitas": 20,
+    "kapasitas_max": 20,
+    "kapasitas_rekomendasi": 15,
+    "biaya_extrabed": 50000,
+    "max_extrabed": 7,
+    "rooms": [
+      {
+        "id": 113,
+        "name": "Kamar Pertama",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar pertama seluas 6x4 meter yang terhubung dengan ruang tamu",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 114,
+        "name": "Kamar Kedua",
+        "floor": 2,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar kedua berada di lantai 2 seluas 3x2 meter",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 115,
+        "name": "Kamar Ketiga",
+        "floor": 2,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar ketiga di lantai 2 seluas 3x2 meter",
+        "beds": [],
+        "bed_configuration": []
+      }
+    ],
+    "room_configurations": [
+      {
+        "id": 113,
+        "name": "Kamar Pertama",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar pertama seluas 6x4 meter yang terhubung dengan ruang tamu",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 114,
+        "name": "Kamar Kedua",
+        "floor": 2,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar kedua berada di lantai 2 seluas 3x2 meter",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 115,
+        "name": "Kamar Ketiga",
+        "floor": 2,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar ketiga di lantai 2 seluas 3x2 meter",
+        "beds": [],
+        "bed_configuration": []
+      }
+    ],
+    "bed_configuration": [
+      {
+        "type": "double",
+        "count": 1,
+        "size": "120x200cm"
+      }
+    ],
+    "alamat": "Jalan Kampung Jawa (RT.01/RW.05), Desa Megamendung / Cilember, Kecamatan Megamendung, Kabupaten Bogor, West Java 16770.",
+    "address": "Jalan Kampung Jawa (RT.01/RW.05), Desa Megamendung / Cilember, Kecamatan Megamendung, Kabupaten Bogor, West Java 16770.",
+    "maps_text": "manado",
+    "gmaps_text": "manado",
+    "maps_url": "https://maps.app.goo.gl/FUzVCptx1JFso3VK9",
+    "gmaps_url": "https://maps.app.goo.gl/FUzVCptx1JFso3VK9",
+    "gmaps": "<iframe src=\"https://maps.google.com/maps?q=-6.64431187,106.92905366&hl=id&z=15&output=embed\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+    "latitude": "-6.64431187",
+    "longitude": "106.92905366",
+    "dari_jalan_utama": "2km",
+    "distance_from_main_road": "2km",
+    "parkir": "sharing",
+    "parking": "sharing",
+    "parking_cars": 0,
+    "parking_motorcycles": 0,
+    "parkir_mobil": 0,
+    "parkir_motor": 0,
+    "pemandangan": "pegunungan",
+    "view_type": "pegunungan",
+    "pool_type": "private",
+    "pool_length": "5.00",
+    "pool_width": "3.00",
+    "pool_depth_shallow": "",
+    "pool_depth_deep": "120",
+    "pool_rules": "",
+    "floaties_included": false,
+    "floaties_is_free": true,
+    "floaties_fee": 0,
+    "luas_total": "150.00",
+    "total_area": "150.00",
+    "jumlah_bangunan": "1",
+    "building_count": "1",
+    "jumlah_lantai": "2",
+    "floor_count": "2",
+    "bedroom": 3,
+    "bathroom": 2,
+    "private_pool": true,
+    "wifi": true,
+    "kitchen_set": true,
+    "karaoke": true,
+    "water_heater": true,
+    "alat_bbq": true,
+    "biliard": false,
+    "tenis": false,
+    "gathering_space": false,
+    "playground": false,
+    "floaties": false,
+    "smart_tv": true,
+    "rooftop": false,
+    "mountain_view": false,
+    "ac": false,
+    "ac_notes": "",
+    "custom_amenities": [],
+    "custom_facilities": [],
+    "checkin_time": "14:00",
+    "checkout_time": "12:00",
+    "pic_name": "",
+    "pic_phone": "",
+    "house_rules": "",
+    "cancellation_policy": "",
+    "additional": "",
+    "additional_notes": "",
+    "tentang_villa": "villa manado adalah sebuah villa kayu dengan 2 lantai yang sejuk dan asri",
+    "location": {
+      "area": "Bogor",
+      "city": "Bogor",
+      "regency": "Bogor",
+      "address": "Jalan Kampung Jawa (RT.01/RW.05), Desa Megamendung / Cilember, Kecamatan Megamendung, Kabupaten Bogor, West Java 16770.",
+      "maps_text": "manado",
+      "maps_url": "https://maps.app.goo.gl/FUzVCptx1JFso3VK9",
+      "gmaps_url": "https://maps.app.goo.gl/FUzVCptx1JFso3VK9",
+      "gmaps": "<iframe src=\"https://maps.google.com/maps?q=-6.64431187,106.92905366&hl=id&z=15&output=embed\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+      "latitude": "-6.64431187",
+      "longitude": "106.92905366",
+      "dari_jalan_utama": "2km",
+      "parkir": "sharing",
+      "parking": "sharing",
+      "parking_cars": 0,
+      "parking_motorcycles": 0,
+      "pemandangan": "pegunungan",
+      "view_type": "pegunungan"
+    },
+    "pool": {
+      "type": "private",
+      "length": "5.00",
+      "width": "3.00",
+      "depth_shallow": null,
+      "depth_deep": "120",
+      "rules": "",
+      "floaties_included": false,
+      "floaties_is_free": true,
+      "floaties_fee": 0
+    },
+    "property": {
+      "jumlah_bangunan": "1",
+      "luas_total": "150.00",
+      "jumlah_lantai": "2",
+      "detail_lantai": [
+        {
+          "id": 113,
+          "name": "Kamar Pertama",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar pertama seluas 6x4 meter yang terhubung dengan ruang tamu",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 114,
+          "name": "Kamar Kedua",
+          "floor": 2,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar kedua berada di lantai 2 seluas 3x2 meter",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 115,
+          "name": "Kamar Ketiga",
+          "floor": 2,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar ketiga di lantai 2 seluas 3x2 meter",
+          "beds": [],
+          "bed_configuration": []
+        }
+      ],
+      "rooms": [
+        {
+          "id": 113,
+          "name": "Kamar Pertama",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar pertama seluas 6x4 meter yang terhubung dengan ruang tamu",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 114,
+          "name": "Kamar Kedua",
+          "floor": 2,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar kedua berada di lantai 2 seluas 3x2 meter",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 115,
+          "name": "Kamar Ketiga",
+          "floor": 2,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar ketiga di lantai 2 seluas 3x2 meter",
+          "beds": [],
+          "bed_configuration": []
+        }
+      ]
+    },
+    "amenities": {
+      "private_pool": true,
+      "karaoke": true,
+      "wifi": true,
+      "water_heater": true,
+      "kitchen_set": true,
+      "alat_bbq": true,
+      "smart_tv": true
+    },
+    "operational": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "operations": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "rules": {
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": null
+    },
+    "details": {
+      "about": "villa manado adalah sebuah villa kayu dengan 2 lantai yang sejuk dan asri",
+      "house_rules": null,
+      "cancellation_policy": null,
+      "additional_notes": null
+    },
+    "capacity_detail": {
+      "default_capacity": 20,
+      "recommended_guests": 15,
+      "max_guests": 20,
+      "extra_bed_capacity": 7,
+      "extra_bed_fee": 50000
+    },
+    "reviewCount": 28,
+    "info": {
+      "rating": "4.30",
+      "review_count": 28
+    },
+    "bookedDates": [],
+    "booked_dates": [],
+    "maintenanceDates": [],
+    "maintenance_dates": [],
+    "unavailable_dates": [],
+    "unavailable_details": [],
+    "faqs": [
+      {
+        "id": 19,
+        "question": "Apakah villa ini bisa di dekorasi untuk acara ultah dan lainnya?",
+        "answer": "Ya, villa ini menyediakan dekorasi villa untuk acara tamu yang menginap dengan tambahan biaya diluar harga villa.",
+        "sort_order": 0
+      },
+      {
+        "id": 23,
+        "question": "Apakah villa ini bisa membawa makanan dari luar?",
+        "answer": "Ya, anda bisa membawa makanan dari luar berupa snack dan bahan makanan untuk dimasak.",
+        "sort_order": 1
+      },
+      {
+        "id": 27,
+        "question": "Apakah villa ini bisa pakai jasa chattering?",
+        "answer": "Ya, anda bisa memakai jasa chattering. Untuk informasi lebih lanjut bisa ditanyakan kepada admin.",
+        "sort_order": 2
+      }
+    ],
+    "airbnb_url": "",
+    "ical_url": "",
+    "ical_export_url": "/api/v1/calendar/ical/manado.ics",
+    "ota_channels": [],
+    "lastCalendarUpdate": "2026-12-09T15:02:21.311Z",
+    "last_calendar_update": "2026-12-09T15:02:21.311Z",
+    "updated_at": "2026-12-09T15:02:21.311Z"
+  },
+  {
+    "id": "suka-alam",
+    "numeric_id": 1,
+    "uuid": "00a518b0-1419-4c2e-b529-6bdb3cf431fc",
+    "slug": "suka-alam",
+    "name": "Suka Alam",
+    "description": "villa suka alam, villa ala modern building dengan 2 lantai yang homie, sejuk, serta bali vibes.",
+    "category": "villa",
+    "property_type_name": "Villa",
+    "capacity": 20,
+    "max_capacity": 20,
+    "recommended_guests": 15,
+    "extra_bed_capacity": 5,
+    "extra_bed_fee": 50000,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "isFeatured": false,
+    "isActive": true,
+    "rating": "4.40",
+    "review_count": 47,
+    "reviews_count": 47,
+    "reviews": [
+      {
+        "id": 60,
+        "author_name": "KENTANG",
+        "name": "KENTANG",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUng0ACcJVyU5_1EfdECwJ18tn7PZqDGJYkZn3Ek4AmoSGKNFGP=s64-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUng0ACcJVyU5_1EfdECwJ18tn7PZqDGJYkZn3Ek4AmoSGKNFGP=s64-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Penjaga/penjualnya ramah👍",
+        "text": "Penjaga/penjualnya ramah👍",
+        "review_date": "5 bulan lalu",
+        "publishAt": "5 bulan lalu",
+        "published_at_date": "2026-06-29T03:19:31.203Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGRVZXZEZNVVkxWW01VmJGRnBlVjlqYzNWalRYYxAB!2m1!1s0x0:0xdbefce2e37b745cc!3m1!1s2@1:CAIQACodChtycF9oOlFEVWdFMUY1Ym5VbFFpeV9jc3VjTXc%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGRVZXZEZNVVkxWW01VmJGRnBlVjlqYzNWalRYYxAB!2m1!1s0x0:0xdbefce2e37b745cc!3m1!1s2@1:CAIQACodChtycF9oOlFEVWdFMUY1Ym5VbFFpeV9jc3VjTXc%7C%7C?hl=id"
+      },
+      {
+        "id": 59,
+        "author_name": "Sukma Atmaja",
+        "name": "Sukma Atmaja",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUSHYrilEJiWvj5aapG5RTsN1A401xVQYfIh5tVFxEXMqxMxKZU=s64-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUSHYrilEJiWvj5aapG5RTsN1A401xVQYfIh5tVFxEXMqxMxKZU=s64-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Deket sama vila bunda hijau",
+        "text": "Deket sama vila bunda hijau",
+        "review_date": "5 bulan lalu",
+        "publishAt": "5 bulan lalu",
+        "published_at_date": "2026-06-24T00:20:01.005Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25odWNVVm1VVEl5VFdwUWFYUjNRWFJFVGsxVmVGRRAB!2m1!1s0x0:0xdbefce2e37b745cc!3m1!1s2@1:CAIQACodChtycF9oOnhucUVmUTIyTWpQaXR3QXRETk1VeFE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25odWNVVm1VVEl5VFdwUWFYUjNRWFJFVGsxVmVGRRAB!2m1!1s0x0:0xdbefce2e37b745cc!3m1!1s2@1:CAIQACodChtycF9oOnhucUVmUTIyTWpQaXR3QXRETk1VeFE%7C%7C?hl=id"
+      },
+      {
+        "id": 58,
+        "author_name": "Echoo Sant",
+        "name": "Echoo Sant",
+        "author_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK2x_Orq7sfSMHfjmVWC_FtLRbI4W0CqOiHkL_E94TUbZZHTg=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocK2x_Orq7sfSMHfjmVWC_FtLRbI4W0CqOiHkL_E94TUbZZHTg=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "2 minggu lalu",
+        "publishAt": "2 minggu lalu",
+        "published_at_date": "2026-11-18T10:22:35.349Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25vNExXTm1ObVV5TVVsWVgzcHNkVXhRVUU5SGVVRRAB!2m1!1s0x0:0xdbefce2e37b745cc!3m1!1s2@1:CAIQACodChtycF9oOno4LWNmNmUyMUlYX3psdUxQUE9HeUE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25vNExXTm1ObVV5TVVsWVgzcHNkVXhRVUU5SGVVRRAB!2m1!1s0x0:0xdbefce2e37b745cc!3m1!1s2@1:CAIQACodChtycF9oOno4LWNmNmUyMUlYX3psdUxQUE9HeUE%7C%7C?hl=id"
+      },
+      {
+        "id": 57,
+        "author_name": "Irpan Maulana",
+        "name": "Irpan Maulana",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUu_vr9DfyNCJ_OJRgRDZCdLw1bCQWIOUV8yfL4uBndImy1hYOX=s64-c-rp-mo-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUu_vr9DfyNCJ_OJRgRDZCdLw1bCQWIOUV8yfL4uBndImy1hYOX=s64-c-rp-mo-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "Sering kesini di kala libur kerja...Pelayanan Ok, Kolam renang bagus nyaman, ada cafe nya juga tersedia Aneka jajanan dan kopi...karaoke nya the best, cuma satu, kalo kita karaoke. Ada aja orang lain yg mau ikutan gabung. Jd karaoke juga kurang puas",
+        "text": "Sering kesini di kala libur kerja...Pelayanan Ok, Kolam renang bagus nyaman, ada cafe nya juga tersedia Aneka jajanan dan kopi...karaoke nya the best, cuma satu, kalo kita karaoke. Ada aja orang lain yg mau ikutan gabung. Jd karaoke juga kurang puas",
+        "review_date": "setahun lalu",
+        "publishAt": "setahun lalu",
+        "published_at_date": "2025-07-26T19:26:10.414Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5ZlRIVlhPWE5zYlRkM2NIWkpjbXRCVEdwbU1VRRAB!2m1!1s0x0:0xdbefce2e37b745cc!3m1!1s2@1:CAIQACodChtycF9oOk9fTHVXOXNsbTd3cHZJcmtBTGpmMUE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5ZlRIVlhPWE5zYlRkM2NIWkpjbXRCVEdwbU1VRRAB!2m1!1s0x0:0xdbefce2e37b745cc!3m1!1s2@1:CAIQACodChtycF9oOk9fTHVXOXNsbTd3cHZJcmtBTGpmMUE%7C%7C?hl=id"
+      },
+      {
+        "id": 56,
+        "author_name": "Yusuf Akbar",
+        "name": "Yusuf Akbar",
+        "author_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWMd-nV5gLCwtJ10hqYScuAwU5b6kHA803RWb5cB3RmTafyejEM=s64-c-rp-mo-ba12-br100",
+        "reviewerPhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWMd-nV5gLCwtJ10hqYScuAwU5b6kHA803RWb5cB3RmTafyejEM=s64-c-rp-mo-ba12-br100",
+        "rating": 5,
+        "stars": 5,
+        "review_text": "",
+        "text": "",
+        "review_date": "setahun lalu",
+        "publishAt": "setahun lalu",
+        "published_at_date": "2025-07-06T07:46:04.933Z",
+        "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2trd1dVZzJMWE5ZY3prNUxUYzRPRUV5ZFdoVlpGRRAB!2m1!1s0x0:0xdbefce2e37b745cc!3m1!1s2@1:CAIQACodChtycF9oOkkwWUg2LXNYczk5LTc4OEEydWhVZFE%7C%7C?hl=id",
+        "reviewUrl": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2trd1dVZzJMWE5ZY3prNUxUYzRPRUV5ZFdoVlpGRRAB!2m1!1s0x0:0xdbefce2e37b745cc!3m1!1s2@1:CAIQACodChtycF9oOkkwWUg2LXNYczk5LTc4OEEydWhVZFE%7C%7C?hl=id"
+      }
+    ],
+    "kelebihan": [
+      {
+        "advantage": "bangunan modern dan nyaman"
+      },
+      {
+        "advantage": "dekat dengan lapangan bola"
+      },
+      {
+        "advantage": "view lt.2 menghadap gunung salak dan gunung gede"
+      },
+      {
+        "advantage": "2 menit ke kebun teh"
+      },
+      {
+        "advantage": "parkiran yang sangat luas (muat untuk 10 mobil)"
+      },
+      {
+        "advantage": "terdapat 2 kolam renang (kolam renang villa dan kolam renang sharing)"
+      }
+    ],
+    "kekurangan": [
+      {
+        "disadvantage": "akses ke villa dari jalan raya sekitar 1 kilo"
+      },
+      {
+        "disadvantage": "villa tidak dilengkapi dengan halaman"
+      }
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "airbnb_link": "",
+    "thumbnail": "",
+    "media": {
+      "gallery": [],
+      "thumbnail": ""
+    },
+    "gallery_images": [],
+    "pricing": {
+      "weekday": 1850000,
+      "friday": 2500000,
+      "weekend": 3750000,
+      "discounts": [],
+      "pricing_rules": []
+    },
+    "diskon": [],
+    "discounts": [],
+    "public_base_price": {
+      "price_weekday": 1850000,
+      "price_friday": 2500000,
+      "price_weekend": 3750000
+    },
+    "base_price": {
+      "price_weekday": 1850000,
+      "price_friday": 2500000,
+      "price_weekend": 3750000
+    },
+    "prices": {
+      "prices_minggu_kamis": 1850000,
+      "prices_jumat": 2500000,
+      "prices_sabtu": 3750000
+    },
+    "harga_minggu_kamis": 1850000,
+    "harga_jumat": 2500000,
+    "harga_sabtu": 3750000,
+    "price_weekday": 1850000,
+    "price_friday": 2500000,
+    "price_weekend": 3750000,
+    "summaryPrice": 1850000,
+    "summaryOriginalPrice": 1850000,
+    "property_type": "villa",
+    "timezone": "Asia/Jakarta",
+    "kapasitas": 20,
+    "kapasitas_max": 20,
+    "kapasitas_rekomendasi": 15,
+    "biaya_extrabed": 50000,
+    "max_extrabed": 5,
+    "rooms": [
+      {
+        "id": 86,
+        "name": "Kamar Utama",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar utama seluas 4 meter persegi dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 87,
+        "name": "Kamar Kedua",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar kedua seluas 2 meter persegi dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 88,
+        "name": "Kamar Ketiga",
+        "floor": 2,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar ketiga seluas 2 meter persegi",
+        "beds": [],
+        "bed_configuration": []
+      }
+    ],
+    "room_configurations": [
+      {
+        "id": 86,
+        "name": "Kamar Utama",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar utama seluas 4 meter persegi dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 87,
+        "name": "Kamar Kedua",
+        "floor": 1,
+        "capacity": 2,
+        "bathroom_type": "ensuite",
+        "notes": "kamar kedua seluas 2 meter persegi dengan kamar mandi dalam",
+        "beds": [],
+        "bed_configuration": []
+      },
+      {
+        "id": 88,
+        "name": "Kamar Ketiga",
+        "floor": 2,
+        "capacity": 2,
+        "bathroom_type": "shared",
+        "notes": "kamar ketiga seluas 2 meter persegi",
+        "beds": [],
+        "bed_configuration": []
+      }
+    ],
+    "bed_configuration": [
+      {
+        "type": "double",
+        "count": 1,
+        "size": "120x200cm"
+      }
+    ],
+    "alamat": "Kp Jl. Pakancilan No.003, RT.003/RW.003, Kuta, Kec. Megamendung, Kabupaten Bogor, Jawa Barat 16770",
+    "address": "Kp Jl. Pakancilan No.003, RT.003/RW.003, Kuta, Kec. Megamendung, Kabupaten Bogor, Jawa Barat 16770",
+    "maps_text": "suka alam",
+    "gmaps_text": "suka alam",
+    "maps_url": "https://maps.app.goo.gl/gMWiZeb2FLgsUxDk7",
+    "gmaps_url": "https://maps.app.goo.gl/gMWiZeb2FLgsUxDk7",
+    "gmaps": "<iframe src=\"https://maps.google.com/maps?q=-6.69313808,106.92454502&hl=id&z=15&output=embed\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+    "latitude": "-6.69313808",
+    "longitude": "106.92454502",
+    "dari_jalan_utama": "1,2km",
+    "distance_from_main_road": "1,2km",
+    "parkir": "10 mobil",
+    "parking": "10 mobil",
+    "parking_cars": 10,
+    "parking_motorcycles": 0,
+    "parkir_mobil": 10,
+    "parkir_motor": 0,
+    "pemandangan": "gunung gede",
+    "view_type": "gunung gede",
+    "pool_type": "private",
+    "pool_length": "6.00",
+    "pool_width": "3.00",
+    "pool_depth_shallow": "50",
+    "pool_depth_deep": "120",
+    "pool_rules": "",
+    "floaties_included": false,
+    "floaties_is_free": true,
+    "floaties_fee": 0,
+    "luas_total": "700.00",
+    "total_area": "700.00",
+    "jumlah_bangunan": "1",
+    "building_count": "1",
+    "jumlah_lantai": "2",
+    "floor_count": "2",
+    "bedroom": 3,
+    "bathroom": 3,
+    "private_pool": true,
+    "wifi": true,
+    "kitchen_set": true,
+    "karaoke": true,
+    "water_heater": true,
+    "alat_bbq": true,
+    "biliard": true,
+    "tenis": false,
+    "gathering_space": false,
+    "playground": false,
+    "floaties": false,
+    "smart_tv": true,
+    "rooftop": false,
+    "mountain_view": false,
+    "ac": false,
+    "ac_notes": "",
+    "custom_amenities": [
+      "Shower"
+    ],
+    "custom_facilities": [
+      "Shower"
+    ],
+    "checkin_time": "14:00",
+    "checkout_time": "12:00",
+    "pic_name": "",
+    "pic_phone": "",
+    "house_rules": "setiap kedatangan harus menunjukan data diri berupa ktp,jam kedatangan pukul : 14:00,jam kepulangan pukul : 12:00,sebelum jam kedatangan harus menunggu diluar villa,check in dini hari akan dianggap menginap selama 2 hari,mohon pengertiannya untuk tidak masuk ke area villa sebelum jam check in tiba, agar villa dapat dibersihkan dengan maksimal",
+    "cancellation_policy": "dp sebesar 50% untuk pembookingan villa,pelunasan maks h-3 sebelum menginap,down payment",
+    "additional": "gratis 3 kasur lantai ukuran 90x200,paket kasur lantai(bantal, selimut)",
+    "additional_notes": "gratis 3 kasur lantai ukuran 90x200,paket kasur lantai(bantal, selimut)",
+    "tentang_villa": "villa suka alam, villa ala modern building dengan 2 lantai yang homie, sejuk, serta bali vibes.",
+    "location": {
+      "area": "Bogor",
+      "city": "Bogor",
+      "regency": "Bogor",
+      "address": "Kp Jl. Pakancilan No.003, RT.003/RW.003, Kuta, Kec. Megamendung, Kabupaten Bogor, Jawa Barat 16770",
+      "maps_text": "suka alam",
+      "maps_url": "https://maps.app.goo.gl/gMWiZeb2FLgsUxDk7",
+      "gmaps_url": "https://maps.app.goo.gl/gMWiZeb2FLgsUxDk7",
+      "gmaps": "<iframe src=\"https://maps.google.com/maps?q=-6.69313808,106.92454502&hl=id&z=15&output=embed\" width=\"100%\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>",
+      "latitude": "-6.69313808",
+      "longitude": "106.92454502",
+      "dari_jalan_utama": "1,2km",
+      "parkir": "10 mobil",
+      "parking": "10 mobil",
+      "parking_cars": 10,
+      "parking_motorcycles": 0,
+      "pemandangan": "gunung gede",
+      "view_type": "gunung gede"
+    },
+    "pool": {
+      "type": "private",
+      "length": "6.00",
+      "width": "3.00",
+      "depth_shallow": "50",
+      "depth_deep": "120",
+      "rules": "",
+      "floaties_included": false,
+      "floaties_is_free": true,
+      "floaties_fee": 0
+    },
+    "property": {
+      "jumlah_bangunan": "1",
+      "luas_total": "700.00",
+      "jumlah_lantai": "2",
+      "detail_lantai": [
+        {
+          "id": 86,
+          "name": "Kamar Utama",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar utama seluas 4 meter persegi dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 87,
+          "name": "Kamar Kedua",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar kedua seluas 2 meter persegi dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 88,
+          "name": "Kamar Ketiga",
+          "floor": 2,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar ketiga seluas 2 meter persegi",
+          "beds": [],
+          "bed_configuration": []
+        }
+      ],
+      "rooms": [
+        {
+          "id": 86,
+          "name": "Kamar Utama",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar utama seluas 4 meter persegi dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 87,
+          "name": "Kamar Kedua",
+          "floor": 1,
+          "capacity": 2,
+          "bathroom_type": "ensuite",
+          "notes": "kamar kedua seluas 2 meter persegi dengan kamar mandi dalam",
+          "beds": [],
+          "bed_configuration": []
+        },
+        {
+          "id": 88,
+          "name": "Kamar Ketiga",
+          "floor": 2,
+          "capacity": 2,
+          "bathroom_type": "shared",
+          "notes": "kamar ketiga seluas 2 meter persegi",
+          "beds": [],
+          "bed_configuration": []
+        }
+      ]
+    },
+    "amenities": {
+      "private_pool": true,
+      "karaoke": true,
+      "wifi": true,
+      "water_heater": true,
+      "kitchen_set": true,
+      "alat_bbq": true,
+      "biliard": true,
+      "smart_tv": true
+    },
+    "operational": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "operations": {
+      "checkin_time": "14:00",
+      "checkout_time": "12:00",
+      "pic_name": null,
+      "pic_phone": null
+    },
+    "rules": {
+      "house_rules": "setiap kedatangan harus menunjukan data diri berupa ktp,jam kedatangan pukul : 14:00,jam kepulangan pukul : 12:00,sebelum jam kedatangan harus menunggu diluar villa,check in dini hari akan dianggap menginap selama 2 hari,mohon pengertiannya untuk tidak masuk ke area villa sebelum jam check in tiba, agar villa dapat dibersihkan dengan maksimal",
+      "cancellation_policy": "dp sebesar 50% untuk pembookingan villa,pelunasan maks h-3 sebelum menginap,down payment",
+      "additional_notes": "gratis 3 kasur lantai ukuran 90x200,paket kasur lantai(bantal, selimut)"
+    },
+    "details": {
+      "about": "villa suka alam, villa ala modern building dengan 2 lantai yang homie, sejuk, serta bali vibes.",
+      "house_rules": "setiap kedatangan harus menunjukan data diri berupa ktp,jam kedatangan pukul : 14:00,jam kepulangan pukul : 12:00,sebelum jam kedatangan harus menunggu diluar villa,check in dini hari akan dianggap menginap selama 2 hari,mohon pengertiannya untuk tidak masuk ke area villa sebelum jam check in tiba, agar villa dapat dibersihkan dengan maksimal",
+      "cancellation_policy": "dp sebesar 50% untuk pembookingan villa,pelunasan maks h-3 sebelum menginap,down payment",
+      "additional_notes": "gratis 3 kasur lantai ukuran 90x200,paket kasur lantai(bantal, selimut)"
+    },
+    "capacity_detail": {
+      "default_capacity": 20,
+      "recommended_guests": 15,
+      "max_guests": 20,
+      "extra_bed_capacity": 5,
+      "extra_bed_fee": 50000
+    },
+    "reviewCount": 47,
+    "info": {
+      "rating": "4.40",
+      "review_count": 47
+    },
+    "bookedDates": [
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "booked_dates": [
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "maintenanceDates": [],
+    "maintenance_dates": [],
+    "unavailable_dates": [
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "unavailable_details": [
+      {
+        "date": "2026-12-12",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-13",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-14",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-15",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-16",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-17",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-18",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-19",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-20",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-21",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-22",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-23",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-24",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-25",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-26",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-27",
+        "reason": "booked",
+        "notes": "Block"
+      },
+      {
+        "date": "2026-12-28",
+        "reason": "booked",
+        "notes": "Block"
+      }
+    ],
+    "faqs": [
+      {
+        "id": 17,
+        "question": "Apakah villa ini bisa di dekorasi untuk acara ultah dan lainnya?",
+        "answer": "Ya, villa ini menyediakan dekorasi villa untuk acara tamu yang menginap dengan tambahan biaya diluar harga villa.",
+        "sort_order": 0
+      },
+      {
+        "id": 21,
+        "question": "Apakah villa ini bisa membawa makanan dari luar?",
+        "answer": "Ya, anda bisa membawa makanan dari luar berupa snack dan bahan makanan untuk dimasak.",
+        "sort_order": 1
+      },
+      {
+        "id": 25,
+        "question": "Apakah villa ini bisa pakai jasa chattering?",
+        "answer": "Ya, anda bisa memakai jasa chattering. Untuk informasi lebih lanjut bisa ditanyakan kepada admin.",
+        "sort_order": 2
+      }
+    ],
+    "airbnb_url": "",
+    "ical_url": "",
+    "ical_export_url": "/api/v1/calendar/ical/suka-alam.ics",
+    "ota_channels": [],
+    "lastCalendarUpdate": "2026-12-09T15:02:21.311Z",
+    "last_calendar_update": "2026-12-09T15:02:21.311Z",
+    "updated_at": "2026-12-09T15:02:21.311Z"
+  }
+]
