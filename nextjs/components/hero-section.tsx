@@ -329,9 +329,12 @@ export function HeroSection({ items, className }: HeroSectionProps) {
 
           {/* COL 3 — Info Villa Aktif (Headline + Specs + Harga) */}
           <div className="flex max-w-xs flex-col items-center text-center lg:max-w-none lg:items-start lg:text-left">
-            <h1 className="text-sm font-bold uppercase tracking-[0.04em] text-foreground sm:text-[15px] lg:text-[13px]">
+            <Link
+              href={`/villa/${activeItem.slug}`}
+              className="text-sm font-bold uppercase tracking-[0.04em] text-foreground underline-offset-4 hover:underline sm:text-[15px] lg:text-[13px]"
+            >
               {activeItem.title}
-            </h1>
+            </Link>
             <p className="mt-1.5 text-[11px] font-normal uppercase tracking-[0.03em] text-foreground/75 sm:text-xs lg:mt-2 lg:text-[12px]">
               {activeItem.subtitle}
             </p>

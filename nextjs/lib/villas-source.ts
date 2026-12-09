@@ -8,6 +8,11 @@ import {
   type RawPropertyTypeJson,
   type RawVillaJson,
 } from "@/lib/villas-adapter";
+import {
+  adaptVillaDetail,
+  type RawVillaDetailJson,
+  type VillaDetail,
+} from "@/lib/villa-detail-adapter";
 
 function getStorageJsonUrl(filePath: string): string | null {
   const storageBase = (process.env.NEXT_PUBLIC_STORAGE_URL || "").replace(/\/$/, "");
@@ -122,4 +127,54 @@ export async function getHomeShowcaseData(): Promise<{
     heroItems: adaptVillasToHeroItems(rawVillas),
     propertyGroups: adaptVillasToPropertyGroups(rawVillas, rawPropertyTypes),
   };
+}
+
+/**
+ * Mengambil detail 1 villa dari sumber JSON:
+ * 1. Static JSON R2 (`json/{slug}.json`)
+ * 2. Fallback Backend API (`/api/villas/{slug}`)
+ * 3. Fallback dari daftar index bila slug cocok
+ */
+export async function fetchRawVillaDetailJson(
+  slug: string
+): Promise<RawVillaDetailJson | null> {
+  const cleanSlug = encodeURIComponent(slug.trim());
+  if (!cleanSlug) return null;
+
+  const r2Url = getStorageJsonUrl(`json/${cleanSlug}.json`);
+  if (r2Url) {
+    const r2Data = await fetchJsonSafe<RawVillaDetailJson>(r2Url, [
+      "villas",
+      `villa-${slug}`,
+      "r2-json",
+    ]);
+    if (r2Data && r2Data.slug) {
+      return r2Data;
+    }
+  }
+
+  const apiPayload = await fetchJsonSafe<
+    { data?: RawVillaDetailJson } | RawVillaDetailJson
+  >(`${getBackendApiBase()}/villas/${cleanSlug}`, ["villas", `villa-${slug}`]);
+
+  if (apiPayload) {
+    if ("data" in apiPayload && apiPayload.data && apiPayload.data.slug) {
+      return apiPayload.data;
+    }
+    if ("slug" in apiPayload && apiPayload.slug) {
+      return apiPayload as RawVillaDetailJson;
+    }
+  }
+
+  const list = await fetchRawVillasJson();
+  const match = list.find((v) => v.slug === slug || v.id === slug);
+  return (match as RawVillaDetailJson) ?? null;
+}
+
+export async function getVillaDetailData(
+  slug: string
+): Promise<VillaDetail | null> {
+  const raw = await fetchRawVillaDetailJson(slug);
+  if (!raw) return null;
+  return adaptVillaDetail(raw);
 }

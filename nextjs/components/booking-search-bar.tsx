@@ -19,18 +19,57 @@ import { cn } from "@/lib/utils";
 export interface BookingSearchBarProps {
   className?: string;
   expanded?: boolean;
+  unavailableDates?: string[];
+  checkIn?: Date;
+  checkOut?: Date;
+  onCheckInChange?: (date: Date | undefined) => void;
+  onCheckOutChange?: (date: Date | undefined) => void;
   onSearch?: (params: { checkIn?: Date; checkOut?: Date }) => void;
 }
 
 export function BookingSearchBar({
   className,
   expanded = false,
+  unavailableDates,
+  checkIn: controlledCheckIn,
+  checkOut: controlledCheckOut,
+  onCheckInChange,
+  onCheckOutChange,
   onSearch,
 }: BookingSearchBarProps) {
-  const [checkIn, setCheckIn] = React.useState<Date | undefined>();
-  const [checkOut, setCheckOut] = React.useState<Date | undefined>();
+  const [internalCheckIn, setInternalCheckIn] = React.useState<Date | undefined>();
+  const [internalCheckOut, setInternalCheckOut] = React.useState<Date | undefined>();
   const [checkInOpen, setCheckInOpen] = React.useState(false);
   const [checkOutOpen, setCheckOutOpen] = React.useState(false);
+
+  const checkIn = controlledCheckIn !== undefined ? controlledCheckIn : internalCheckIn;
+  const checkOut = controlledCheckOut !== undefined ? controlledCheckOut : internalCheckOut;
+
+  const setCheckIn = (date: Date | undefined) => {
+    setInternalCheckIn(date);
+    onCheckInChange?.(date);
+  };
+
+  const setCheckOut = (date: Date | undefined) => {
+    setInternalCheckOut(date);
+    onCheckOutChange?.(date);
+  };
+
+  const blockedSet = React.useMemo(
+    () => new Set(unavailableDates ?? []),
+    [unavailableDates]
+  );
+
+  const isDateBlocked = React.useCallback(
+    (date: Date) => {
+      if (blockedSet.size === 0) return false;
+      const yyyy = date.getFullYear();
+      const mm = String(date.getMonth() + 1).padStart(2, "0");
+      const dd = String(date.getDate()).padStart(2, "0");
+      return blockedSet.has(`${yyyy}-${mm}-${dd}`);
+    },
+    [blockedSet]
+  );
 
   const today = React.useMemo(() => {
     const now = new Date();
@@ -109,7 +148,7 @@ export function BookingSearchBar({
             mode="single"
             selected={checkIn}
             onSelect={handleSelectCheckIn}
-            disabled={{ before: today }}
+            disabled={(date) => date < today || isDateBlocked(date)}
           />
         </PopoverContent>
       </Popover>
@@ -137,14 +176,15 @@ export function BookingSearchBar({
             mode="single"
             selected={checkOut}
             onSelect={handleSelectCheckOut}
-            disabled={{
-              before: checkIn
+            disabled={(date) => {
+              const minDate = checkIn
                 ? new Date(
                     checkIn.getFullYear(),
                     checkIn.getMonth(),
                     checkIn.getDate() + 1
                   )
-                : today,
+                : today;
+              return date < minDate;
             }}
           />
         </PopoverContent>
