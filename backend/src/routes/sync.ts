@@ -27,9 +27,14 @@ syncApp.post('/all', authMiddleware, async (c) => {
   const result = await JsonGeneratorService.syncAll();
   const elapsed = Number(((Date.now() - startTime) / 1000).toFixed(2));
 
-  const villaCount = Object.keys(result.details).filter((k) => k.endsWith('.json') && !['index.json', 'admins.json', 'gallery.json', 'calendar.json', 'cafe.json', 'discounts.json'].includes(k)).length;
+  const villaCount = Object.keys(result.details).filter((k) => k.endsWith('.json') && !['index.json', 'property-types.json', 'admins.json', 'gallery.json', 'calendar.json', 'cafe.json', 'discounts.json', 'reviews.json'].includes(k)).length;
 
   const steps = [
+    {
+      step: 'Tipe Properti (property-types.json)',
+      status: result.details['property-types.json'] ? 'ok' : 'error',
+      detail: result.details['property-types.json'] ? 'Berhasil disimpan' : 'Gagal',
+    },
     {
       step: 'Daftar Villa (index.json)',
       status: result.details['index.json'] ? 'ok' : 'error',

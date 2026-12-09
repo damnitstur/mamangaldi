@@ -8,6 +8,7 @@ import { serveStatic } from 'hono/bun';
 
 import authApp from './routes/auth';
 import villasApp from './routes/villas';
+import propertyTypesApp from './routes/property-types';
 import cafeApp from './routes/cafe';
 import bookingsApp from './routes/bookings';
 import calendarApp from './routes/calendar';
@@ -133,6 +134,7 @@ villaBasePricesApp.get('/', async (c) => {
 app.route('/api/auth', authApp);
 app.route('/api/dashboard', dashboardApp);
 app.route('/api/villas', villasApp);
+app.route('/api/property-types', propertyTypesApp);
 app.route('/api/cafe', cafeApp);
 app.route('/api/bookings', bookingsApp);
 app.route('/api/calendar', calendarApp);
@@ -142,6 +144,7 @@ app.route('/api/invoices', invoicesApp);
 // Compatibility Mounts for Admin UI
 app.route('/api/v1/admin/dashboard', dashboardApp);
 app.route('/api/v1/admin/villas', villasApp);
+app.route('/api/v1/admin/property-types', propertyTypesApp);
 app.route('/api/v1/admin/villa-base-prices', villaBasePricesApp);
 app.route('/api/v1/admin/calendar', calendarApp);
 app.route('/api/v1/calendar', calendarApp);

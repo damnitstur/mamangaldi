@@ -1,9 +1,14 @@
 import { HomeShowcase } from "@/components/home-showcase";
+import { getHomeShowcaseData } from "@/lib/villas-source";
 
-export default function HomePage() {
+export const revalidate = 60;
+
+export default async function HomePage() {
+  const { heroItems, propertyGroups } = await getHomeShowcaseData();
+
   return (
     <main>
-      <HomeShowcase />
+      <HomeShowcase heroItems={heroItems} propertyGroups={propertyGroups} />
     </main>
   );
 }

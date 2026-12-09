@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { InputGroup, InputGroupAddon, InputGroupInput } from '@/components/ui/input-group';
 import { Card, CardContent } from '@/components/ui/card';
 import { Alert, AlertDescription } from '@/components/ui/alert';
-import { Plus, Search, AlertCircle } from 'lucide-react';
+import { Plus, Search, AlertCircle, Tags } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import titles from '@/config/titles.json';
 import { villaApiClient, Villa } from '@/api/VillaApiClient';
@@ -13,6 +13,7 @@ import { useAuth } from '@/context/AuthContext';
 import { useNavigate } from 'react-router-dom';
 import { KatalogDeleteConfirm } from '@/components/KatalogDeleteConfirm';
 import { KatalogTable } from '@/components/KatalogTable';
+import { PropertyTypesManagerDialog } from '@/components/PropertyTypesManagerDialog';
 import { AdminLayout } from '@/components/layouts/AdminLayout';
 
 export default function VillasPage() {
@@ -25,6 +26,7 @@ export default function VillasPage() {
   const [statusFilter, setStatusFilter] = useState<'all' | 'published' | 'draft' | 'archived'>('all');
   const [deleteDrawerOpen, setDeleteDrawerOpen] = useState(false);
   const [selectedVilla, setSelectedVilla] = useState<Villa | null>(null);
+  const [typesDialogOpen, setTypesDialogOpen] = useState(false);
 
   useEffect(() => {
     if (!authLoading && !user) {
@@ -113,11 +115,17 @@ export default function VillasPage() {
     <ProtectedPage requiredPermissions={['ViewAny:Villa']}>
       <AdminLayout title="Katalog" contentClassName="flex flex-col gap-4">
         {/* Title Section */}
-        <div className="flex items-center gap-4 justify-between">
-          <Button onClick={handleCreateOpen} size="sm">
-            <Plus className="mr-2 h-4 w-4" />
-            {titles.pages.villas.addButton}
-          </Button>
+        <div className="flex items-center gap-2 justify-between">
+          <div className="flex items-center gap-2 shrink-0">
+            <Button onClick={handleCreateOpen} size="sm">
+              <Plus className="mr-2 h-4 w-4" />
+              {titles.pages.villas.addButton}
+            </Button>
+            <Button variant="outline" size="sm" onClick={() => setTypesDialogOpen(true)}>
+              <Tags className="mr-1.5 h-4 w-4" />
+              Tipe Properti
+            </Button>
+          </div>
            <InputGroup className="w-full">
                 <InputGroupInput
                   placeholder={titles.pages.villas.searchPlaceholder}
@@ -173,6 +181,11 @@ export default function VillasPage() {
           villa={selectedVilla}
           onConfirm={handleDeleteVilla}
           loading={deleteLoading}
+        />
+
+        <PropertyTypesManagerDialog
+          open={typesDialogOpen}
+          onOpenChange={setTypesDialogOpen}
         />
       </AdminLayout>
     </ProtectedPage>

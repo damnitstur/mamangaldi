@@ -1,6 +1,7 @@
 import { db } from '../db';
 import {
   properties,
+  propertyTypes,
   propertyDetails,
   propertyCapacity,
   propertySpecs,
@@ -20,7 +21,7 @@ import {
   propertyFaqs,
   propertyOtaChannels,
 } from '../db/schema';
-import { eq, asc, desc, inArray, and, gte, lte } from 'drizzle-orm';
+import { eq, asc, desc, inArray, and, gte, lte, sql } from 'drizzle-orm';
 import { storage } from './storage';
 
 /**
@@ -43,6 +44,7 @@ export async function buildVillaData(prop: any) {
     unavailableList,
     faqList,
     otaChannelList,
+    propertyTypeRow,
   ] = await Promise.all([
     db.select().from(propertyDetails).where(eq(propertyDetails.propertyId, prop.id)).then((r) => r[0]),
     db.select().from(propertyCapacity).where(eq(propertyCapacity.propertyId, prop.id)).then((r) => r[0]),
@@ -78,6 +80,11 @@ export async function buildVillaData(prop: any) {
       .from(propertyOtaChannels)
       .where(eq(propertyOtaChannels.propertyId, prop.id))
       .orderBy(asc(propertyOtaChannels.id)),
+    db
+      .select()
+      .from(propertyTypes)
+      .where(eq(propertyTypes.slug, prop.propertyType || 'villa'))
+      .then((r) => r[0]),
   ]);
 
   // Query beds for all rooms of this property
@@ -153,7 +160,8 @@ export async function buildVillaData(prop: any) {
     slug: prop.slug,
     name: prop.name,
     description: details?.about || '',
-    category: 'villa',
+    category: prop.propertyType || 'villa',
+    property_type_name: propertyTypeRow?.name || (prop.propertyType || 'Villa'),
     capacity: capacity?.defaultCapacity || 2,
     max_capacity: capacity?.maxGuests || capacity?.defaultCapacity || 2,
     recommended_guests: capacity?.recommendedGuests || capacity?.defaultCapacity || 2,
@@ -1070,6 +1078,7 @@ export class JsonGeneratorService {
       const allProps = await db.select().from(properties);
       const filesToPurge = [
         'json/index.json',
+        'json/property-types.json',
         'json/admins.json',
         'json/gallery.json',
         'json/calendar.json',
@@ -1100,11 +1109,55 @@ export class JsonGeneratorService {
   }
 
   /**
+   * Generate json/property-types.json (Daftar taxonomy tipe properti aktif)
+   */
+  static async generatePropertyTypesJson(): Promise<boolean> {
+    try {
+      const rows = await db
+        .select()
+        .from(propertyTypes)
+        .where(eq(propertyTypes.isActive, true))
+        .orderBy(asc(propertyTypes.sortOrder), asc(propertyTypes.id));
+
+      const counts = await db
+        .select({
+          propertyType: properties.propertyType,
+          count: sql<number>`cast(count(*) as integer)`,
+        })
+        .from(properties)
+        .where(eq(properties.status, 'published'))
+        .groupBy(properties.propertyType);
+
+      const countMap = new Map(counts.map((r) => [r.propertyType, r.count]));
+
+      const payload = rows.map((row) => ({
+        id: row.id,
+        slug: row.slug,
+        name: row.name,
+        description: row.description || '',
+        sort_order: row.sortOrder,
+        is_active: row.isActive,
+        property_count: countMap.get(row.slug) || 0,
+      }));
+
+      const content = JSON.stringify(payload, null, 2);
+      const ok = await storage.put('json/property-types.json', content, 'application/json');
+      console.log(`✅ Generated json/property-types.json (${payload.length} types)`);
+      this.triggerNextjsRevalidation('index').catch(() => {});
+      return ok;
+    } catch (err) {
+      console.error('❌ Failed to generate json/property-types.json:', err);
+      return false;
+    }
+  }
+
+  /**
    * Sync All JSON snapshots
    */
   static async syncAll(): Promise<{ success: boolean; details: Record<string, boolean> }> {
     const results: Record<string, boolean> = {};
 
+    results['property-types.json'] = await this.generatePropertyTypesJson();
     results['index.json'] = await this.generateIndexJson();
     results['admins.json'] = await this.generateAdminsJson();
     results['gallery.json'] = await this.generateGalleryJson();

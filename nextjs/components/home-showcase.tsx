@@ -36,8 +36,8 @@ const SOCIAL_LINKS = [
 ];
 
 export interface HomeShowcaseProps {
-  heroItems?: HeroCategoryItem[];
-  propertyGroups?: PropertyCategoryGroup[];
+  heroItems: HeroCategoryItem[];
+  propertyGroups: PropertyCategoryGroup[];
 }
 
 export function HomeShowcase({
@@ -46,6 +46,10 @@ export function HomeShowcase({
 }: HomeShowcaseProps) {
   const sentinelRef = React.useRef<HTMLDivElement>(null);
   const [isExpanded, setIsExpanded] = React.useState(false);
+  const [dateFilter, setDateFilter] = React.useState<{
+    checkIn?: Date;
+    checkOut?: Date;
+  }>({});
 
   React.useEffect(() => {
     const sentinel = sentinelRef.current;
@@ -65,7 +69,8 @@ export function HomeShowcase({
     return () => observer.disconnect();
   }, []);
 
-  const handleSearch = () => {
+  const handleSearch = (params: { checkIn?: Date; checkOut?: Date }) => {
+    setDateFilter(params);
     const target = document.getElementById("villa");
     target?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
@@ -84,10 +89,11 @@ export function HomeShowcase({
       >
         <div
           className={cn(
-            "relative mx-auto flex w-full max-w-[1320px] flex-col items-center justify-center gap-4 px-6 transition-[padding] duration-300 sm:px-10 md:flex-row lg:px-14",
-            isExpanded ? "py-3.5" : "py-5"
+            "relative mx-auto flex w-full max-w-[1320px] flex-col items-center justify-center gap-4 px-5 transition-[padding] duration-300 sm:px-10 md:flex-row lg:px-14",
+            isExpanded ? "py-3.5" : "py-4 md:py-5"
           )}
         >
+          {/* Desktop Left Logo (hilang halus saat sticky bar melebar) */}
           <Link
             href="/"
             aria-label="Mamang Aldi"
@@ -107,8 +113,18 @@ export function HomeShowcase({
             </span>
           </Link>
 
-          <BookingSearchBar expanded={isExpanded} onSearch={handleSearch} />
+          {/* Search Bar: disembunyikan di Hero mobile (< md) seperti PuncakDrive agar layar kecil rapi;
+              muncul otomatis saat sticky bar aktif (scroll ke katalog) & selalu tampil di md+ */}
+          <div
+            className={cn(
+              "w-full justify-center",
+              isExpanded ? "flex" : "hidden md:flex"
+            )}
+          >
+            <BookingSearchBar expanded={isExpanded} onSearch={handleSearch} />
+          </div>
 
+          {/* Desktop Right Socials */}
           <div
             aria-hidden={isExpanded}
             className={cn(
@@ -135,6 +151,7 @@ export function HomeShowcase({
             ))}
           </div>
 
+          {/* Mobile Hero Footer Bar: Logo kiri + Social kanan (rapi seperti PuncakDrive) */}
           {!isExpanded && (
             <div className="flex w-full items-center justify-between md:hidden">
               <Link
@@ -176,7 +193,11 @@ export function HomeShowcase({
         </div>
       </div>
 
-      <PropertySection groups={propertyGroups} />
+      <PropertySection
+        groups={propertyGroups}
+        dateFilter={dateFilter}
+        onClearDateFilter={() => setDateFilter({})}
+      />
     </div>
   );
 }

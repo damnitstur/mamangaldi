@@ -44,6 +44,18 @@ export const userTasks = pgTable('user_tasks', {
 
 // ─── 2. VILLAS (NORMALIZED) ───────────────────────────────────────────────────
 
+// Master Taxonomy Tipe Properti (Villa, Glamping, Home Stay, Resort, dll.)
+export const propertyTypes = pgTable('property_types', {
+  id: serial('id').primaryKey(),
+  slug: varchar('slug', { length: 50 }).notNull().unique(),
+  name: varchar('name', { length: 100 }).notNull(),
+  description: text('description'),
+  sortOrder: integer('sort_order').notNull().default(0),
+  isActive: boolean('is_active').notNull().default(true),
+  createdAt: timestamp('created_at', { withTimezone: true }).defaultNow().notNull(),
+  updatedAt: timestamp('updated_at', { withTimezone: true }).defaultNow().notNull(),
+});
+
 // Tabel Induk Properti
 export const properties = pgTable('properties', {
   id: serial('id').primaryKey(),

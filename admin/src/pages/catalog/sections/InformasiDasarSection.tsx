@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import { Input } from '@/components/ui/input'
 import {
   Select,
@@ -17,6 +17,14 @@ import {
 } from "@/components/ui/field"
 import { Textarea } from "@/components/ui/textarea"
 import { KatalogFormData } from '@/types/Katalog'
+import { propertyTypeApiClient, PropertyTypeItem } from '@/api/PropertyTypeApiClient'
+
+const FALLBACK_TYPES: PropertyTypeItem[] = [
+  { id: 1, slug: 'villa', name: 'Villa', description: '', sort_order: 1, is_active: true },
+  { id: 2, slug: 'glamping', name: 'Glamping', description: '', sort_order: 2, is_active: true },
+  { id: 3, slug: 'home-stay', name: 'Home Stay', description: '', sort_order: 3, is_active: true },
+  { id: 4, slug: 'resort', name: 'Resort', description: '', sort_order: 4, is_active: true },
+]
 
 interface Props {
   formData: KatalogFormData
@@ -24,6 +32,40 @@ interface Props {
 }
 
 export function InformasiDasarSection({ formData, setFormData }: Props) {
+  const [propertyTypes, setPropertyTypes] = useState<PropertyTypeItem[]>(FALLBACK_TYPES)
+
+  useEffect(() => {
+    let active = true
+    propertyTypeApiClient
+      .list(true)
+      .then((rows) => {
+        if (active && rows.length > 0) {
+          setPropertyTypes(rows)
+        }
+      })
+      .catch(() => {
+        // fallback ke default taxonomy jika gagal load
+      })
+    return () => {
+      active = false
+    }
+  }, [])
+
+  const currentType = formData.property_type || 'villa'
+  const options = propertyTypes.some((t) => t.slug === currentType)
+    ? propertyTypes
+    : [
+        ...propertyTypes,
+        {
+          id: -1,
+          slug: currentType,
+          name: currentType.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()),
+          description: '',
+          sort_order: 99,
+          is_active: true,
+        },
+      ]
+
   return (
     <div className='py-6'>
       <FieldGroup >
@@ -53,19 +95,18 @@ export function InformasiDasarSection({ formData, setFormData }: Props) {
             <Field>
               <FieldLabel htmlFor="property_type">Tipe Properti *</FieldLabel>
               <Select
-                value={formData.property_type || 'villa'}
+                value={currentType}
                 onValueChange={(value) => setFormData((prev) => ({ ...prev, property_type: value }))}
               >
                 <SelectTrigger id="property_type">
                   <SelectValue placeholder="Pilih Tipe Properti" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="villa">Villa</SelectItem>
-                  <SelectItem value="apartment">Apartemen</SelectItem>
-                  <SelectItem value="glamping">Glamping</SelectItem>
-                  <SelectItem value="cabin">Kabin</SelectItem>
-                  <SelectItem value="cottage">Cottage</SelectItem>
-                  <SelectItem value="house">Rumah / Homestay</SelectItem>
+                  {options.map((t) => (
+                    <SelectItem key={t.slug} value={t.slug}>
+                      {t.name}{!t.is_active ? ' (Nonaktif)' : ''}
+                    </SelectItem>
+                  ))}
                 </SelectContent>
               </Select>
             </Field>
