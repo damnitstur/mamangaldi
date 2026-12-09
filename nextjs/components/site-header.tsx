@@ -15,13 +15,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
-
-export const SITE_NAV_LINKS = [
-  { label: "Home", href: "/" },
-  { label: "Villa Puncak", href: "/villa-puncak" },
-  { label: "Calendar", href: "/calendar" },
-  { label: "About", href: "/about" },
-] as const;
+import { SITE_NAV_LINKS } from "@/lib/site-nav";
 
 export function SiteHeader() {
   const pathname = usePathname();

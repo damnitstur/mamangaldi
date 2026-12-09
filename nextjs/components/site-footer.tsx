@@ -7,7 +7,7 @@ import {
 } from "@hugeicons/core-free-icons";
 import { MapPin, Clock, MessageCircle } from "lucide-react";
 import { LogoSingle } from "@/components/Logo";
-import { SITE_NAV_LINKS } from "@/components/site-header";
+import { SITE_CATEGORY_LINKS, SITE_NAV_LINKS } from "@/lib/site-nav";
 
 const DEFAULT_WHATSAPP_NUMBER =
   process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "6281234567890";
@@ -20,13 +20,6 @@ const SOCIAL_LINKS = [
     href: `https://wa.me/${DEFAULT_WHATSAPP_NUMBER}`,
     icon: WhatsappBusinessIcon,
   },
-];
-
-const CATEGORY_LINKS = [
-  { label: "Villa", href: "/villa-puncak?type=villa" },
-  { label: "Glamping", href: "/villa-puncak?type=glamping" },
-  { label: "Home Stay", href: "/villa-puncak?type=home-stay" },
-  { label: "Resort", href: "/villa-puncak?type=resort" },
 ];
 
 export function SiteFooter() {
@@ -108,7 +101,7 @@ export function SiteFooter() {
               Properti
             </h3>
             <ul className="space-y-2.5 text-xs text-white/80 sm:text-[13px]">
-              {CATEGORY_LINKS.map((item) => (
+              {SITE_CATEGORY_LINKS.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
