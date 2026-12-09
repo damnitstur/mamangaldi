@@ -386,12 +386,24 @@ export default function KatalogFormPage() {
       ).toString(),
 
       // 8. Informasi Penting
-      kelebihan: (villa.kelebihan || []).filter(
-        (k: any) => k && k.advantage != null
-      ),
-      kekurangan: (villa.kekurangan || []).filter(
-        (k: any) => k && k.disadvantage != null
-      ),
+      kelebihan: (villa.kelebihan || [])
+        .map((k: any) =>
+          typeof k === 'string'
+            ? { advantage: k.trim() }
+            : k && k.advantage != null
+            ? { ...k, advantage: String(k.advantage).trim() }
+            : null
+        )
+        .filter((k: any) => k && k.advantage),
+      kekurangan: (villa.kekurangan || [])
+        .map((k: any) =>
+          typeof k === 'string'
+            ? { disadvantage: k.trim() }
+            : k && k.disadvantage != null
+            ? { ...k, disadvantage: String(k.disadvantage).trim() }
+            : null
+        )
+        .filter((k: any) => k && k.disadvantage),
       additional:
         villa.additional || villa.rules?.additional_notes || '',
 

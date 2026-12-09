@@ -585,12 +585,14 @@ async function run() {
         set: { ...v.location, updatedAt: new Date() },
       });
 
+    const prosObj = v.marketing.pros.map((s) => ({ advantage: s.trim() }));
+    const consObj = v.marketing.cons.map((s) => ({ disadvantage: s.trim() }));
     await db
       .insert(propertyMarketing)
-      .values({ propertyId, ...v.marketing })
+      .values({ propertyId, pros: prosObj, cons: consObj })
       .onConflictDoUpdate({
         target: propertyMarketing.propertyId,
-        set: { ...v.marketing, updatedAt: new Date() },
+        set: { pros: prosObj, cons: consObj, updatedAt: new Date() },
       });
 
     await db
