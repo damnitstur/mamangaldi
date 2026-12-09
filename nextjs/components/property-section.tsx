@@ -358,15 +358,23 @@ export function PropertySection({
             })}
           </div>
 
-          {isDateFiltered && onClearDateFilter && (
-            <button
-              type="button"
-              onClick={onClearDateFilter}
-              className="w-fit cursor-pointer text-xs font-medium text-muted-foreground underline underline-offset-4 hover:text-foreground"
+          <div className="flex items-center gap-4">
+            {isDateFiltered && onClearDateFilter && (
+              <button
+                type="button"
+                onClick={onClearDateFilter}
+                className="w-fit cursor-pointer text-xs font-medium text-muted-foreground underline underline-offset-4 hover:text-foreground"
+              >
+                Reset filter tanggal
+              </button>
+            )}
+            <Link
+              href="/villa-puncak"
+              className="hidden shrink-0 text-xs font-medium uppercase tracking-[0.04em] text-foreground underline-offset-4 hover:underline sm:inline-flex"
             >
-              Reset filter tanggal
-            </button>
-          )}
+              Semua Villa Puncak →
+            </Link>
+          </div>
         </div>
 
         <div className="space-y-10 sm:space-y-12">

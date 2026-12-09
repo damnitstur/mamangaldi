@@ -1,3 +1,4 @@
+import localReviewsData from "@/app/data/reviews.json";
 import {
   FALLBACK_RAW_PROPERTY_TYPES,
   FALLBACK_RAW_VILLAS,
@@ -114,18 +115,130 @@ export async function fetchRawVillasJson(): Promise<RawVillaJson[]> {
   return FALLBACK_RAW_VILLAS;
 }
 
+export interface HomeReviewItem {
+  id: string;
+  authorName: string;
+  villaName: string;
+  villaSlug: string | null;
+  rating: number;
+  text: string;
+  dateLabel: string;
+  reviewUrl: string | null;
+}
+
+export interface HomeReviewsSummary {
+  averageRating: number;
+  totalReviews: number;
+  villaCount: number;
+  items: HomeReviewItem[];
+}
+
+interface RawGlobalReview {
+  title?: string;
+  stars?: number;
+  rating?: number;
+  name?: string;
+  author_name?: string;
+  text?: string;
+  review_text?: string;
+  publishAt?: string;
+  review_date?: string;
+  reviewUrl?: string;
+  review_url?: string;
+}
+
+function cleanReviewText(raw?: string): string {
+  if (!raw) return "";
+  return raw
+    .replace(/<br\s*\/?>/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+export async function fetchHomeReviews(
+  rawVillas: RawVillaJson[]
+): Promise<HomeReviewsSummary> {
+  const r2Url = getStorageJsonUrl("json/reviews.json");
+  let rawReviews: RawGlobalReview[] = [];
+
+  if (r2Url) {
+    const r2Data = await fetchJsonSafe<RawGlobalReview[]>(r2Url, [
+      "reviews",
+      "r2-json",
+    ]);
+    if (Array.isArray(r2Data) && r2Data.length > 0) {
+      rawReviews = r2Data;
+    }
+  }
+
+  if (rawReviews.length === 0 && Array.isArray(localReviewsData)) {
+    rawReviews = localReviewsData as RawGlobalReview[];
+  }
+
+  const slugByName = new Map<string, string>();
+  for (const v of rawVillas) {
+    slugByName.set(v.name.trim().toLowerCase(), v.slug);
+    slugByName.set(`villa ${v.name.trim().toLowerCase()}`, v.slug);
+  }
+
+  const items: HomeReviewItem[] = rawReviews
+    .map((rev, idx) => {
+      const villaName = (rev.title || "Villa Mamang Aldi").trim();
+      const text = cleanReviewText(rev.text || rev.review_text);
+      const slug = slugByName.get(villaName.toLowerCase()) || null;
+      return {
+        id: `rev-${idx}`,
+        authorName: (rev.name || rev.author_name || "Tamu Google Maps").trim(),
+        villaName: /^villa\b/i.test(villaName) ? villaName : `Villa ${villaName}`,
+        villaSlug: slug,
+        rating: Number(rev.stars ?? rev.rating ?? 5),
+        text,
+        dateLabel: (rev.publishAt || rev.review_date || "").trim(),
+        reviewUrl: rev.reviewUrl || rev.review_url || null,
+      };
+    })
+    .filter((item) => item.text.length >= 12)
+    .slice(0, 9);
+
+  const ratings = rawVillas
+    .map((v) => Number(v.rating ?? 0))
+    .filter((n) => Number.isFinite(n) && n > 0);
+  const averageRating =
+    ratings.length > 0
+      ? Number(
+          (ratings.reduce((acc, n) => acc + n, 0) / ratings.length).toFixed(1)
+        )
+      : 4.6;
+
+  const totalReviews = rawVillas.reduce(
+    (sum, v) => sum + Number(v.review_count ?? v.reviews_count ?? 0),
+    0
+  );
+
+  return {
+    averageRating,
+    totalReviews: totalReviews || items.length,
+    villaCount: rawVillas.length,
+    items,
+  };
+}
+
 export async function getHomeShowcaseData(): Promise<{
   heroItems: HeroCategoryItem[];
   propertyGroups: PropertyCategoryGroup[];
+  reviewsSummary: HomeReviewsSummary;
 }> {
   const [rawVillas, rawPropertyTypes] = await Promise.all([
     fetchRawVillasJson(),
     fetchRawPropertyTypesJson(),
   ]);
 
+  const reviewsSummary = await fetchHomeReviews(rawVillas);
+
   return {
     heroItems: adaptVillasToHeroItems(rawVillas),
     propertyGroups: adaptVillasToPropertyGroups(rawVillas, rawPropertyTypes),
+    reviewsSummary,
   };
 }
 

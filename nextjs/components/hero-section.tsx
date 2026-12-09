@@ -2,30 +2,11 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { HugeiconsIcon } from "@hugeicons/react";
-import { Menu01Icon } from "@hugeicons/core-free-icons";
-import { LogoSingle } from "@/components/Logo";
 import { VillaImage } from "@/components/villa-image";
-import { Button, buttonVariants } from "@/components/ui/button";
-import {
-  Sheet,
-  SheetContent,
-  SheetHeader,
-  SheetTitle,
-  SheetTrigger,
-} from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
 import type { HeroCategoryItem } from "@/lib/villas-adapter";
 
 export type { HeroCategoryItem };
-
-const DEFAULT_NAV_LINKS = [
-  { label: "Home", href: "/", active: true },
-  { label: "Villa", href: "#villa", active: false },
-  { label: "Calendar", href: "#calendar", active: false },
-  { label: "Gallery", href: "#gallery", active: false },
-  { label: "About", href: "#about", active: false },
-];
 
 function wrapIndex(index: number, length: number) {
   if (length <= 0) return 0;
@@ -44,7 +25,6 @@ export function HeroSection({ items, className }: HeroSectionProps) {
   }, [items]);
 
   const [activeIndex, setActiveIndex] = React.useState(initialIndex);
-  const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
 
   const touchStartX = React.useRef<number | null>(null);
   const touchEndX = React.useRef<number | null>(null);
@@ -111,106 +91,14 @@ export function HeroSection({ items, className }: HeroSectionProps) {
   return (
     <section
       className={cn(
-        "relative flex min-h-[calc(100svh-68px)] w-full flex-col justify-between overflow-hidden bg-background px-5 pt-6 pb-4 sm:px-10 md:min-h-[calc(100svh-84px)] lg:h-[calc(100svh-84px)] lg:px-14",
+        "relative flex min-h-[calc(100svh-124px)] w-full flex-col justify-center overflow-hidden bg-background px-5 pt-2 pb-4 sm:px-10 md:min-h-[calc(100svh-140px)] lg:h-[calc(100svh-140px)] lg:px-14",
         className
       )}
     >
-      {/* Top Navbar */}
-      <header className="mx-auto flex w-full max-w-[1320px] shrink-0 items-center justify-between md:justify-center">
-        <div className="flex items-center gap-8 md:gap-9">
-          <Link href="/" aria-label="Mamang Aldi Home" className="shrink-0">
-            <LogoSingle height={24} />
-          </Link>
-
-          <nav
-            aria-label="Navigasi utama"
-            className="hidden items-center gap-7 md:flex lg:gap-9"
-          >
-            {DEFAULT_NAV_LINKS.map((link) => (
-              <Link
-                key={link.label}
-                href={link.href}
-                className={cn(
-                  "text-sm transition-colors",
-                  link.active
-                    ? "font-semibold text-foreground underline decoration-1 underline-offset-4"
-                    : "font-normal text-foreground/80 hover:text-foreground"
-                )}
-              >
-                {link.label}
-              </Link>
-            ))}
-
-            <Link
-              href="#contact"
-              className={cn(
-                buttonVariants({ variant: "outline", size: "sm" }),
-                "h-8 rounded-full border-foreground/85 px-4 text-sm font-normal text-foreground hover:bg-foreground hover:text-background"
-              )}
-            >
-              contact
-            </Link>
-          </nav>
-        </div>
-
-        <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
-          <SheetTrigger
-            render={
-              <Button
-                variant="ghost"
-                size="icon"
-                className="md:hidden"
-                aria-label="Buka menu navigasi"
-              />
-            }
-          >
-            <HugeiconsIcon icon={Menu01Icon} size={22} strokeWidth={1.75} />
-          </SheetTrigger>
-          <SheetContent side="right" className="w-72">
-            <SheetHeader>
-              <SheetTitle className="flex items-center gap-2">
-                <LogoSingle height={20} />
-                <span>Mamang Aldi</span>
-              </SheetTitle>
-            </SheetHeader>
-            <nav
-              aria-label="Navigasi mobile"
-              className="flex flex-col gap-4 px-6 pt-2"
-            >
-              {DEFAULT_NAV_LINKS.map((link) => (
-                <Link
-                  key={link.label}
-                  href={link.href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={cn(
-                    "text-base transition-colors",
-                    link.active
-                      ? "font-semibold text-foreground underline underline-offset-4"
-                      : "text-foreground/75 hover:text-foreground"
-                  )}
-                >
-                  {link.label}
-                </Link>
-              ))}
-              <Link
-                href="#contact"
-                onClick={() => setMobileMenuOpen(false)}
-                className={cn(
-                  buttonVariants({ variant: "outline" }),
-                  "mt-2 w-fit rounded-full border-foreground/85 px-5 font-normal"
-                )}
-              >
-                contact
-              </Link>
-            </nav>
-          </SheetContent>
-        </Sheet>
-      </header>
-
-      {/* Main Content: Mobile Stack -> Desktop 3-Column Grid (mengikuti pola responsif PuncakDrive) */}
+      {/* Main Content: Mobile Stack -> Desktop 3-Column Grid (pola responsif PuncakDrive) */}
       {activeItem && (
-        <div className="mx-auto flex w-full max-w-[1320px] flex-1 min-h-0 flex-col items-center justify-center gap-6 py-6 sm:gap-8 lg:grid lg:grid-cols-[190px_1fr_210px] lg:items-center lg:gap-6 lg:py-4">
-          {/* COL 1 — Vertical Villa List (Desktop only; di layar kecil disembunyikan agar rapi & pakai swipe + dots) */}
+        <div className="mx-auto flex w-full max-w-[1320px] flex-1 min-h-0 flex-col items-center justify-center gap-6 py-4 sm:gap-8 lg:grid lg:grid-cols-[190px_1fr_210px] lg:items-center lg:gap-6 lg:py-4">
+          {/* COL 1 — Vertical Villa List (Desktop only; mobile pakai swipe + dots) */}
           <nav
             aria-label="Daftar villa"
             className="hidden flex-col items-start gap-2.5 lg:flex"
@@ -252,9 +140,6 @@ export function HeroSection({ items, className }: HeroSectionProps) {
                 const isCenter = offset === 0;
                 const isOuter = Math.abs(offset) === 2;
 
-                // Di layar kecil (< sm), hanya tampilkan foto utama agar tidak overflow & tetap bersih.
-                // Di tablet (sm..lg), tampilkan 3 slot (-1, 0, +1).
-                // Di desktop lebar (xl+), tampilkan 5 slot penuh (-2, -1, 0, +1, +2).
                 const sizeClass = isCenter
                   ? "w-full max-w-[300px] aspect-square sm:w-64 sm:max-w-none md:w-72 xl:w-[316px]"
                   : isOuter
@@ -302,7 +187,7 @@ export function HeroSection({ items, className }: HeroSectionProps) {
               })}
             </div>
 
-            {/* Mobile & Tablet Carousel Dots Indicator (menggantikan list kategori di layar kecil) */}
+            {/* Mobile & Tablet Carousel Dots Indicator */}
             {count > 1 && (
               <div className="mt-4 flex items-center justify-center gap-1.5 lg:hidden">
                 {items.map((item, idx) => {
@@ -327,7 +212,7 @@ export function HeroSection({ items, className }: HeroSectionProps) {
             )}
           </div>
 
-          {/* COL 3 — Info Villa Aktif (Headline + Specs + Harga) */}
+          {/* COL 3 — Info Villa Aktif */}
           <div className="flex max-w-xs flex-col items-center text-center lg:max-w-none lg:items-start lg:text-left">
             <Link
               href={`/villa/${activeItem.slug}`}
@@ -341,7 +226,6 @@ export function HeroSection({ items, className }: HeroSectionProps) {
             <p className="mt-1 text-xs font-medium text-foreground/90 lg:mt-2">
               {activeItem.priceLabel}
             </p>
-            {/* Deskripsi ringkas tampil di desktop saja agar layar kecil tetap bersih */}
             {activeItem.description && (
               <p className="mt-2.5 hidden line-clamp-3 text-xs leading-relaxed text-muted-foreground lg:block">
                 {activeItem.description}
