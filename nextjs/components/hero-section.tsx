@@ -1,11 +1,11 @@
 "use client";
 
 import * as React from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { Menu01Icon } from "@hugeicons/core-free-icons";
 import { LogoSingle } from "@/components/Logo";
+import { VillaImage } from "@/components/villa-image";
 import { Button, buttonVariants } from "@/components/ui/button";
 import {
   Sheet,
@@ -38,7 +38,12 @@ export interface HeroSectionProps {
 }
 
 export function HeroSection({ items, className }: HeroSectionProps) {
-  const [activeIndex, setActiveIndex] = React.useState(0);
+  const initialIndex = React.useMemo(() => {
+    const idx = items.findIndex((it) => Boolean(it.image));
+    return idx >= 0 ? idx : 0;
+  }, [items]);
+
+  const [activeIndex, setActiveIndex] = React.useState(initialIndex);
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
 
   const touchStartX = React.useRef<number | null>(null);
@@ -271,11 +276,14 @@ export function HeroSection({ items, className }: HeroSectionProps) {
                         : "cursor-pointer opacity-85 hover:opacity-100"
                     )}
                   >
-                    <Image
+                    <VillaImage
                       key={isCenter ? item.id : undefined}
                       src={item.image}
                       alt={item.imageAlt}
-                      fill
+                      label={item.label}
+                      seed={item.slug}
+                      compact={!isCenter && !isOuter}
+                      tiny={isOuter}
                       sizes={
                         isCenter
                           ? "(min-width: 1280px) 316px, (min-width: 768px) 288px, (min-width: 640px) 256px, 300px"
@@ -285,7 +293,7 @@ export function HeroSection({ items, className }: HeroSectionProps) {
                       }
                       priority={isCenter}
                       className={cn(
-                        "object-cover transition-transform duration-300",
+                        "transition-transform duration-300",
                         isCenter && "animate-in fade-in duration-300"
                       )}
                     />

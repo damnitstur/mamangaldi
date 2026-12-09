@@ -108,7 +108,7 @@ export interface HeroCategoryItem {
   bedrooms: number;
   maxGuests: number;
   highlight: string;
-  image: string;
+  image: string | null;
   imageAlt: string;
   propertyType: PropertyCategoryId;
 }
@@ -117,7 +117,7 @@ export interface PropertyItem {
   id: string;
   name: string;
   slug: string;
-  image: string;
+  image: string | null;
   rating: number;
   reviewCount: number;
   maxGuests: number;
@@ -226,9 +226,8 @@ export function formatRupiahPerNight(amount: number): string {
 
 export function resolveVillaImage(
   villa: RawVillaJson,
-  preferredSize: "thumbnail" | "medium" | "high" = "medium",
-  fallback: string = FALLBACK_HERO_IMAGE
-): string {
+  preferredSize: "thumbnail" | "medium" | "high" = "medium"
+): string | null {
   const firstGallery = villa.gallery_images?.[0];
   const candidate =
     firstGallery?.sizes?.[preferredSize] ||
@@ -240,7 +239,7 @@ export function resolveVillaImage(
     villa.media?.thumbnail ||
     villa.media?.gallery?.[0];
 
-  return candidate && candidate.trim().length > 0 ? candidate : fallback;
+  return candidate && candidate.trim().length > 0 ? candidate.trim() : null;
 }
 
 function resolveHighlight(villa: RawVillaJson): string {
@@ -370,7 +369,7 @@ export function adaptVillasToHeroItems(villas: RawVillaJson[]): HeroCategoryItem
       bedrooms,
       maxGuests,
       highlight,
-      image: resolveVillaImage(villa, "medium", FALLBACK_HERO_IMAGE),
+      image: resolveVillaImage(villa, "medium"),
       imageAlt: displayName,
       propertyType,
     };
@@ -401,7 +400,7 @@ export function adaptVillaToPropertyItem(villa: RawVillaJson): PropertyItem {
     id: villa.slug || String(villa.id),
     slug: villa.slug || String(villa.id),
     name: formatVillaTitle(villa.name, propertyType),
-    image: resolveVillaImage(villa, "medium", FALLBACK_CARD_IMAGE),
+    image: resolveVillaImage(villa, "medium"),
     rating: Number.isFinite(ratingNum) ? ratingNum : 5,
     reviewCount: Number.isFinite(reviewCount) ? reviewCount : 0,
     maxGuests,

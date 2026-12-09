@@ -1,7 +1,6 @@
 "use client";
 
 import * as React from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { HugeiconsIcon } from "@hugeicons/react";
 import {
@@ -13,6 +12,7 @@ import {
   UserMultipleIcon,
 } from "@hugeicons/core-free-icons";
 import { Button } from "@/components/ui/button";
+import { VillaImage } from "@/components/villa-image";
 import { cn } from "@/lib/utils";
 import type {
   PropertyCategoryGroup,
@@ -138,12 +138,13 @@ function PropertyCarouselRow({
                 className="group w-[252px] shrink-0 snap-start rounded-xl bg-white p-3 transition-colors hover:bg-white/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:w-[272px]"
               >
                 <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[4px] bg-muted">
-                  <Image
+                  <VillaImage
                     src={item.image}
                     alt={item.name}
-                    fill
+                    label={item.name}
+                    seed={item.slug}
                     sizes="(min-width: 640px) 248px, 228px"
-                    className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                    className="transition-transform duration-300 group-hover:scale-[1.02]"
                   />
                 </div>
 
