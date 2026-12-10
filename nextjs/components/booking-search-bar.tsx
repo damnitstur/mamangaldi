@@ -111,11 +111,11 @@ export function BookingSearchBar({
 
   const dateSegmentStyle = expanded
     ? "flex-1 border border-transparent bg-white text-foreground hover:bg-neutral-100"
-    : "flex-1 border border-foreground/85 bg-background text-foreground hover:bg-muted/60";
+    : "flex-1 border border-foreground/15 bg-background text-foreground hover:bg-muted/60";
 
   const searchSegmentStyle = expanded
     ? "shrink-0 border border-transparent bg-[#3B7BF6] text-white hover:bg-[#2F6CE6] min-w-[88px] sm:min-w-[104px]"
-    : "shrink-0 border border-foreground/85 bg-background text-foreground hover:bg-foreground hover:text-background min-w-[92px] sm:min-w-[114px]";
+    : "shrink-0 border border-foreground/15 bg-background text-foreground hover:bg-foreground hover:text-background min-w-[92px] sm:min-w-[114px]";
 
   return (
     <form
