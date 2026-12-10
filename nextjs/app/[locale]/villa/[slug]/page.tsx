@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { SiteFooter } from "@/components/site-footer";
 import { VillaDetailClient } from "@/components/villa-detail/villa-detail-client";
 import { getVillaDetailData } from "@/lib/villas-source";
 
@@ -48,8 +49,13 @@ export default async function VillaDetailPage({
   }
 
   return (
-    <main>
-      <VillaDetailClient villa={villa} />
-    </main>
+    <div className="flex min-h-screen flex-col">
+      <main className="flex-1">
+        <VillaDetailClient villa={villa} />
+      </main>
+      <div className="bg-black pb-16 md:pb-0">
+        <SiteFooter />
+      </div>
+    </div>
   );
 }

@@ -285,7 +285,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
     villa.operations.cancellationPolicy.length > 0;
 
   return (
-    <div className="min-h-screen bg-[#F9FAFB] pb-24 md:pb-16">
+    <div className="min-h-screen bg-[#F9FAFB] pb-12 md:pb-16">
       {/* Top Bar (Desktop black search bar / Mobile white back+logo + horizontal strip) */}
       <VillaDetailHeader
         unavailableDates={villa.unavailableDates}
