@@ -103,9 +103,9 @@ export function BookingSearchBar({
   const popoverSide = expanded ? "bottom" : "top";
 
   const segmentBase = cn(
-    "inline-flex items-center justify-center gap-2 font-normal uppercase tracking-[0.03em] transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/40 cursor-pointer whitespace-nowrap",
+    "inline-flex items-center justify-center gap-1.5 font-normal uppercase tracking-[0.03em] transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/40 cursor-pointer whitespace-nowrap",
     expanded
-      ? "h-11 sm:h-[50px] px-3 sm:px-6 text-[11px] sm:text-[13px]"
+      ? "h-10 sm:h-9 px-3 sm:px-4 text-[11px] sm:text-xs"
       : "h-10 px-3 sm:px-5 text-[11px] sm:text-xs"
   );
 
@@ -114,7 +114,7 @@ export function BookingSearchBar({
     : "flex-1 border border-foreground/85 bg-background text-foreground hover:bg-muted/60";
 
   const searchSegmentStyle = expanded
-    ? "shrink-0 border border-transparent bg-[#3B7BF6] text-white hover:bg-[#2F6CE6] min-w-[96px] sm:min-w-[132px]"
+    ? "shrink-0 border border-transparent bg-[#3B7BF6] text-white hover:bg-[#2F6CE6] min-w-[88px] sm:min-w-[104px]"
     : "shrink-0 border border-foreground/85 bg-background text-foreground hover:bg-foreground hover:text-background min-w-[92px] sm:min-w-[114px]";
 
   return (
@@ -122,7 +122,7 @@ export function BookingSearchBar({
       onSubmit={handleSubmit}
       className={cn(
         "flex w-full items-center",
-        expanded ? "max-w-[800px] gap-1" : "max-w-[420px] gap-[3px]",
+        expanded ? "max-w-[540px] gap-1" : "max-w-[420px] gap-[3px]",
         className
       )}
       aria-label={tSearch("ariaLabel")}
@@ -130,11 +130,15 @@ export function BookingSearchBar({
       <Popover open={checkInOpen} onOpenChange={setCheckInOpen}>
         <PopoverTrigger
           type="button"
-          className={cn(segmentBase, dateSegmentStyle, "rounded-l-xl")}
+          className={cn(
+            segmentBase,
+            dateSegmentStyle,
+            expanded ? "rounded-l-lg" : "rounded-l-xl"
+          )}
         >
           <HugeiconsIcon
             icon={CalendarCheckIn01Icon}
-            size={expanded ? 19 : 17}
+            size={expanded ? 15 : 17}
             strokeWidth={1.6}
             className="shrink-0"
           />
@@ -162,7 +166,7 @@ export function BookingSearchBar({
         >
           <HugeiconsIcon
             icon={CalendarCheckOut01Icon}
-            size={expanded ? 19 : 17}
+            size={expanded ? 15 : 17}
             strokeWidth={1.6}
             className="shrink-0"
           />
@@ -194,11 +198,15 @@ export function BookingSearchBar({
 
       <button
         type="submit"
-        className={cn(segmentBase, searchSegmentStyle, "rounded-r-xl")}
+        className={cn(
+          segmentBase,
+          searchSegmentStyle,
+          expanded ? "rounded-r-lg" : "rounded-r-xl"
+        )}
       >
         <HugeiconsIcon
           icon={Search01Icon}
-          size={expanded ? 19 : 17}
+          size={expanded ? 15 : 17}
           strokeWidth={1.6}
           className="shrink-0"
         />

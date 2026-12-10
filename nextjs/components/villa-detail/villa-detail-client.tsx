@@ -311,7 +311,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
       {/* Main Content Container */}
       <div className="mx-auto w-full max-w-[1140px] px-4 pt-4 sm:px-10 md:pt-5">
         {/* ── STICKY SECTION NAV + PRICE CTA BAR (sesuai single page.png) ── */}
-        <div className="sticky top-[109px] z-30 mb-4 rounded-xl border border-border bg-white px-4 shadow-[0_1px_2px_rgba(0,0,0,0.03)] md:top-[74px] md:px-5">
+        <div className="sticky top-[109px] z-30 mb-4 rounded-xl border border-border bg-white px-4 shadow-[0_1px_2px_rgba(0,0,0,0.03)] md:top-[56px] md:px-5">
           <div className="flex items-center justify-between gap-4">
             <nav
               aria-label={t("detailNavAria")}
@@ -1031,7 +1031,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
           {/* RIGHT SIDEBAR — RATING & ULASAN (sesuai single page.png) */}
           <aside
             id="ulasan"
-            className="scroll-mt-36 space-y-4 lg:sticky lg:top-[136px]"
+            className="scroll-mt-36 space-y-4 lg:sticky lg:top-[118px]"
           >
             <div className="rounded-xl border border-border bg-white p-5">
               <div className="flex items-start justify-between gap-3">

@@ -90,7 +90,7 @@ export function HomeShowcase({
         <div
           className={cn(
             "relative mx-auto flex w-full max-w-[1320px] flex-col items-center justify-center gap-4 px-5 sm:px-10 md:flex-row lg:px-14",
-            isExpanded ? "py-3.5" : "py-4 md:py-5"
+            isExpanded ? "py-2.5" : "py-4 md:py-5"
           )}
         >
           {/* Desktop Left Logo (hilang halus saat sticky bar melebar) */}

@@ -85,13 +85,13 @@ export function VillaDetailHeader({
     <>
       {/* Desktop Top Black Bar (sesuai single page.png) */}
       <div className="sticky top-0 z-40 hidden bg-black md:block">
-        <div className="relative mx-auto flex w-full max-w-[1140px] items-center justify-center px-6 py-3 sm:px-10">
+        <div className="relative mx-auto flex w-full max-w-[1140px] items-center justify-center px-6 py-2.5 sm:px-10">
           <Link
             href="/"
             aria-label={t("backHomeAria")}
-            className="absolute left-6 hidden items-center gap-2 text-white/90 transition-opacity hover:opacity-75 lg:flex sm:left-10"
+            className="absolute left-6 hidden items-center gap-2 text-white/90 transition-opacity hover:opacity-75 md:flex sm:left-10"
           >
-            <LogoSingle height={22} variant="white" />
+            <LogoSingle height={20} variant="white" />
             <span className="flex flex-col leading-none">
               <span className="text-[8px] font-medium tracking-tight text-white/75">
                 Mamang
@@ -108,10 +108,10 @@ export function VillaDetailHeader({
             onCheckInChange={onCheckInChange}
             onCheckOutChange={onCheckOutChange}
             onSearch={onSearch}
-            className="max-w-[700px]"
+            className="max-w-[500px] lg:max-w-[540px]"
           />
 
-          <div className="absolute right-6 hidden lg:block sm:right-10">
+          <div className="absolute right-6 hidden md:block sm:right-10">
             <LanguageSwitcher variant="dark" />
           </div>
         </div>
