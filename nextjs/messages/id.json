@@ -143,7 +143,7 @@
   "calendarPage": {
     "eyebrow": "Kalender Ketersediaan Realtime",
     "title": "Cek Jadwal & Estimasi Tarif Menginap",
-    "subtitle": "Pilih villa untuk melihat tanggal yang sudah terisi (sinkron langsung dengan Google Calendar pengelola) serta hitung estimasi biaya menginap Anda.",
+    "subtitle": "Pilih villa untuk melihat tanggal yang sudah terisi.",
     "emptyState": "Data jadwal villa belum tersedia.",
     "scheduleTitle": "Jadwal {name}",
     "legendAvailable": "Tersedia",

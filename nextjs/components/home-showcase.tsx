@@ -20,17 +20,17 @@ import { cn } from "@/lib/utils";
 const SOCIAL_LINKS = [
   {
     label: "TikTok",
-    href: "https://www.tiktok.com",
+    href: "https://www.tiktok.com/mamangaldipuncak",
     icon: TiktokIcon,
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com",
+    href: "https://www.instagram.com/mamang_aldi_puncak",
     icon: InstagramIcon,
   },
   {
     label: "WhatsApp",
-    href: "https://wa.me",
+    href: "https://api.whatsapp.com/send/?phone=6285893295066&text=Mamang+aldi+Puncak&type=phone_number&app_absent=0",
     icon: WhatsappBusinessIcon,
   },
 ];
@@ -112,9 +112,6 @@ export function HomeShowcase({
               <span className="text-[13px] font-bold tracking-tight">Aldi</span>
             </span>
           </Link>
-
-          {/* Search Bar: disembunyikan di Hero mobile (< md) seperti PuncakDrive agar layar kecil rapi;
-              muncul otomatis saat sticky bar aktif (scroll ke katalog) & selalu tampil di md+ */}
           <div
             className={cn(
               "w-full justify-center",

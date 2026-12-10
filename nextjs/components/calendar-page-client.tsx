@@ -118,7 +118,7 @@ export function CalendarPageClient({ villas }: CalendarPageClientProps) {
       {/* Page Header */}
       <section className="border-b border-border bg-background py-10 sm:py-14">
         <div className="mx-auto w-full max-w-[1140px] px-5 sm:px-10">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
+          <p className="text-[11px] hidden font-semibold uppercase tracking-[0.12em] text-muted-foreground">
             {t("eyebrow")}
           </p>
           <h1 className="mt-2 text-2xl font-medium tracking-tight text-foreground sm:text-4xl">
@@ -142,7 +142,7 @@ export function CalendarPageClient({ villas }: CalendarPageClientProps) {
                     setCheckOut(undefined);
                   }}
                   className={cn(
-                    "h-9 shrink-0 cursor-pointer rounded-full border px-4 text-xs font-medium uppercase tracking-[0.02em] transition-colors",
+                    "h-8 px-4 lg:h-7 lg:px-2.5 shrink-0 cursor-pointer rounded-full border  text-xs font-medium uppercase tracking-[0.02em] transition-colors",
                     active
                       ? "border-foreground bg-foreground text-background"
                       : "border-foreground/75 bg-transparent text-foreground hover:bg-foreground/5"
@@ -204,7 +204,7 @@ export function CalendarPageClient({ villas }: CalendarPageClientProps) {
                     const key = `${yyyy}-${mm}-${dd}`;
                     return key < todayKey || blockedSet.has(key);
                   }}
-                  className="rounded-xl border border-border/70 p-3"
+                  className="rounded-xl border border-border/70 p-3 w-full"
                 />
               </div>
 
