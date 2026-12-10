@@ -227,11 +227,16 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
     [villa.unavailableDates]
   );
 
-  const today = React.useMemo(() => {
-    const d = new Date();
-    d.setHours(0, 0, 0, 0);
-    return d;
-  }, []);
+  const todayKey = React.useMemo(
+    () =>
+      new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Jakarta",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      }).format(new Date()),
+    []
+  );
 
   const visibleFacilities = showAllFacilities
     ? villa.facilities
@@ -871,11 +876,11 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
                       setCheckOut(range?.to);
                     }}
                     disabled={(date) => {
-                      if (date < today) return true;
                       const yyyy = date.getFullYear();
                       const mm = String(date.getMonth() + 1).padStart(2, "0");
                       const dd = String(date.getDate()).padStart(2, "0");
-                      return blockedSet.has(`${yyyy}-${mm}-${dd}`);
+                      const key = `${yyyy}-${mm}-${dd}`;
+                      return key < todayKey || blockedSet.has(key);
                     }}
                     className="rounded-lg border border-border"
                   />
