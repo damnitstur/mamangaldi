@@ -114,7 +114,7 @@ export function HeroSection({ items, className }: HeroSectionProps) {
                   onClick={() => setActiveIndex(idx)}
                   aria-current={isActive ? "true" : undefined}
                   className={cn(
-                    "cursor-pointer text-left text-[13px] uppercase tracking-[0.03em] transition-all duration-200",
+                    "cursor-pointer text-left text-[13px] uppercase tracking-[0.03em] transition-colors duration-200",
                     isActive
                       ? "font-semibold text-foreground"
                       : "font-normal text-foreground/55 hover:text-foreground"
@@ -150,7 +150,6 @@ export function HeroSection({ items, className }: HeroSectionProps) {
 
                 const imageNode = (
                   <VillaImage
-                    key={isCenter ? item.id : undefined}
                     src={item.image}
                     alt={item.imageAlt}
                     label={item.label}
@@ -165,10 +164,7 @@ export function HeroSection({ items, className }: HeroSectionProps) {
                           : "152px"
                     }
                     priority={isCenter}
-                    className={cn(
-                      "transition-transform duration-300",
-                      isCenter && "animate-in fade-in duration-300"
-                    )}
+                    className="transition-transform duration-300"
                   />
                 );
 
@@ -179,7 +175,7 @@ export function HeroSection({ items, className }: HeroSectionProps) {
                       href={`/villa/${item.slug}`}
                       aria-label={item.title}
                       className={cn(
-                        "relative block shrink-0 overflow-hidden bg-muted transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                        "relative block shrink-0 overflow-hidden bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                         sizeClass
                       )}
                     >
@@ -196,7 +192,7 @@ export function HeroSection({ items, className }: HeroSectionProps) {
                     aria-label={tHero("selectItemAria", { label: item.label })}
                     aria-pressed={false}
                     className={cn(
-                      "relative shrink-0 cursor-pointer overflow-hidden bg-muted opacity-85 transition-all duration-300 hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                      "relative shrink-0 cursor-pointer overflow-hidden bg-muted opacity-85 transition-opacity duration-200 hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                       sizeClass
                     )}
                   >
@@ -222,7 +218,7 @@ export function HeroSection({ items, className }: HeroSectionProps) {
                     >
                       <span
                         className={cn(
-                          "block h-1.5 rounded-full transition-all duration-300",
+                          "block h-1.5 rounded-full transition-[width,background-color] duration-200",
                           isActive
                             ? "w-6 bg-foreground"
                             : "w-1.5 bg-foreground/25 hover:bg-foreground/50"

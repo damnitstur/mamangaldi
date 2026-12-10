@@ -95,6 +95,7 @@ export function VillaImage({
         fill
         sizes={sizes}
         priority={priority}
+        decoding="async"
         onError={() => setFailed(true)}
         className={cn("object-cover", className)}
       />

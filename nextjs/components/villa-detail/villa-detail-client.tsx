@@ -1133,7 +1133,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
       </div>
 
       {/* Mobile Sticky Bottom Price & Booking Bar */}
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-white/95 px-4 py-3 backdrop-blur-xs md:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-white px-4 py-3 shadow-[0_-2px_10px_rgba(0,0,0,0.05)] md:hidden">
         <div className="flex items-center justify-between gap-3">
           <div>
             <p className="text-[10px] text-muted-foreground">

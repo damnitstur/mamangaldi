@@ -148,7 +148,7 @@ export function VillaGalleryMosaic({
             <button
               type="button"
               onClick={() => openLightboxAt(0)}
-              className="absolute right-3 bottom-3 inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-blue-200/80 bg-white/95 px-3.5 py-1.5 text-xs font-semibold text-[#2563EB] shadow-sm backdrop-blur-xs transition-colors hover:bg-white"
+              className="absolute right-3 bottom-3 inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-blue-200/80 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#2563EB] shadow-sm transition-colors hover:bg-neutral-50"
             >
               <Images className="size-3.5" />
               <span>{t("viewAllPhotos", { count: photos.length })}</span>
@@ -222,20 +222,20 @@ export function VillaGalleryMosaic({
             })}
           >
             <Image
-              key={mobilePhoto.id}
               src={mobilePhoto.url}
               alt={mobilePhoto.alt}
               fill
               priority
+              decoding="async"
               sizes="100vw"
-              className="object-cover animate-in fade-in duration-200"
+              className="object-cover"
             />
           </button>
 
           <button
             type="button"
             onClick={() => openLightboxAt(mobileActiveIdx)}
-            className="absolute right-3 bottom-3 inline-flex items-center gap-1 rounded-full bg-black/65 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-xs"
+            className="absolute right-3 bottom-3 inline-flex items-center gap-1 rounded-full bg-black/75 px-2.5 py-1 text-[11px] font-medium text-white"
           >
             <Images className="size-3" />
             <span>
@@ -359,7 +359,7 @@ export function VillaGalleryMosaic({
                     )
                   }
                   aria-label={t("prevPhotoAria")}
-                  className="absolute left-2 inline-flex size-10 cursor-pointer items-center justify-center rounded-full bg-white/15 text-white backdrop-blur-xs transition-colors hover:bg-white/25 sm:left-5"
+                  className="absolute left-2 inline-flex size-10 cursor-pointer items-center justify-center rounded-full bg-white/20 text-white transition-colors hover:bg-white/30 sm:left-5"
                 >
                   <ChevronLeft className="size-6" />
                 </button>
@@ -369,7 +369,7 @@ export function VillaGalleryMosaic({
                     setLightboxIdx((prev) => (prev + 1) % filteredPhotos.length)
                   }
                   aria-label={t("nextPhotoAria")}
-                  className="absolute right-2 inline-flex size-10 cursor-pointer items-center justify-center rounded-full bg-white/15 text-white backdrop-blur-xs transition-colors hover:bg-white/25 sm:right-5"
+                  className="absolute right-2 inline-flex size-10 cursor-pointer items-center justify-center rounded-full bg-white/20 text-white transition-colors hover:bg-white/30 sm:right-5"
                 >
                   <ChevronRight className="size-6" />
                 </button>
