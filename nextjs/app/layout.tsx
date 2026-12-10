@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { DM_Sans } from "next/font/google";
+import { ReactScan } from "@/components/react-scan";
 import { cn } from "@/lib/utils";
 
 const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-sans" });
@@ -28,7 +29,10 @@ export default function RootLayout({
 }>) {
   return (
     <html suppressHydrationWarning className={cn("font-sans", dmSans.variable)}>
-      <body>{children}</body>
+      <body>
+        {process.env.NODE_ENV === "development" && <ReactScan />}
+        {children}
+      </body>
     </html>
   );
 }
