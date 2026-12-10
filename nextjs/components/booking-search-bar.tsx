@@ -144,7 +144,7 @@ export function BookingSearchBar({
           align="start"
           side={popoverSide}
           sideOffset={8}
-          className="w-auto p-2"
+          className="w-auto max-w-[calc(100vw-1rem)] overflow-x-auto p-2"
         >
           <Calendar
             mode="single"
@@ -172,7 +172,7 @@ export function BookingSearchBar({
           align="center"
           side={popoverSide}
           sideOffset={8}
-          className="w-auto p-2"
+          className="w-auto max-w-[calc(100vw-1rem)] overflow-x-auto p-2"
         >
           <Calendar
             mode="single"

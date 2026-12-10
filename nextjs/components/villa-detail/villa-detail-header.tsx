@@ -167,7 +167,7 @@ export function VillaDetailHeader({
                 {checkIn ? format(checkIn, "dd MMM") : tSearch("checkIn")}
               </span>
             </PopoverTrigger>
-            <PopoverContent align="start" side="bottom" sideOffset={6} className="w-auto p-2">
+            <PopoverContent align="start" side="bottom" sideOffset={6} className="w-auto max-w-[calc(100vw-1rem)] overflow-x-auto p-2">
               <Calendar
                 mode="single"
                 selected={checkIn}
@@ -192,7 +192,7 @@ export function VillaDetailHeader({
                 {checkOut ? format(checkOut, "dd MMM") : tSearch("checkOut")}
               </span>
             </PopoverTrigger>
-            <PopoverContent align="center" side="bottom" sideOffset={6} className="w-auto p-2">
+            <PopoverContent align="center" side="bottom" sideOffset={6} className="w-auto max-w-[calc(100vw-1rem)] overflow-x-auto p-2">
               <Calendar
                 mode="single"
                 selected={checkOut}

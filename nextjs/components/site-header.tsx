@@ -80,7 +80,7 @@ export function SiteHeader() {
               render={
                 <Button
                   variant="ghost"
-                  size="icon"
+                  size="icon-lg"
                   aria-label={tNav("openMenuAria")}
                 />
               }
@@ -106,7 +106,7 @@ export function SiteHeader() {
                       href={link.href}
                       onClick={() => setMobileMenuOpen(false)}
                       className={cn(
-                        "text-base transition-colors",
+                        "inline-flex min-h-10 items-center text-base transition-colors",
                         active
                           ? "font-semibold text-foreground underline underline-offset-4"
                           : "text-foreground/75 hover:text-foreground"

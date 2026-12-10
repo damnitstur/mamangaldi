@@ -306,7 +306,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
       {/* Main Content Container */}
       <div className="mx-auto w-full max-w-[1140px] px-4 pt-4 sm:px-10 md:pt-5">
         {/* ── STICKY SECTION NAV + PRICE CTA BAR (sesuai single page.png) ── */}
-        <div className="sticky top-[96px] z-30 mb-4 rounded-xl border border-border bg-white px-4 shadow-[0_1px_2px_rgba(0,0,0,0.03)] md:top-[74px] md:px-5">
+        <div className="sticky top-[109px] z-30 mb-4 rounded-xl border border-border bg-white px-4 shadow-[0_1px_2px_rgba(0,0,0,0.03)] md:top-[74px] md:px-5">
           <div className="flex items-center justify-between gap-4">
             <nav
               aria-label={t("detailNavAria")}
@@ -359,7 +359,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
             {/* 1. TITLE & ADDRESS CARD */}
             <section
               id="informasi-umum"
-              className="scroll-mt-36 rounded-xl border border-border bg-white p-5"
+              className="scroll-mt-44 rounded-xl border border-border bg-white p-5"
             >
               <div className="flex items-start justify-between gap-3">
                 <span className="inline-flex items-center gap-1.5 rounded-md border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-700">
@@ -492,7 +492,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
             {villa.facilities.length > 0 && (
               <section
                 id="fasilitas"
-                className="scroll-mt-36 rounded-xl border border-border bg-white p-5"
+                className="scroll-mt-44 rounded-xl border border-border bg-white p-5"
               >
                 <div className="flex items-center justify-between gap-2">
                   <h2 className="text-base font-bold text-foreground">
@@ -692,7 +692,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
             {villa.rooms.length > 0 && (
               <section
                 id="kamar"
-                className="scroll-mt-36 rounded-xl border border-border bg-white p-5"
+                className="scroll-mt-44 rounded-xl border border-border bg-white p-5"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <h2 className="text-base font-bold text-foreground">
@@ -761,7 +761,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
             {/* 7. HARGA & KETERSEDIAAN (#penawaran) */}
             <section
               id="penawaran"
-              className="scroll-mt-36 rounded-xl border border-border bg-white p-5"
+              className="scroll-mt-44 rounded-xl border border-border bg-white p-5"
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
@@ -921,7 +921,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
             {/* 8. LOKASI & AKSES (#lokasi) */}
             <section
               id="lokasi"
-              className="scroll-mt-36 rounded-xl border border-border bg-white p-5"
+              className="scroll-mt-44 rounded-xl border border-border bg-white p-5"
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-base font-bold text-foreground">
@@ -984,7 +984,7 @@ export function VillaDetailClient({ villa }: VillaDetailClientProps) {
             {villa.faqs.length > 0 && (
               <section
                 id="faq"
-                className="scroll-mt-36 rounded-xl border border-border bg-white p-5"
+                className="scroll-mt-44 rounded-xl border border-border bg-white p-5"
               >
                 <h2 className="text-base font-bold text-foreground">
                   {t("faqTitle")}

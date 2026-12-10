@@ -148,42 +148,59 @@ export function HeroSection({ items, className }: HeroSectionProps) {
                     ? "hidden xl:block xl:size-[52px]"
                     : "hidden sm:block sm:size-28 md:size-32 xl:size-[152px]";
 
+                const imageNode = (
+                  <VillaImage
+                    key={isCenter ? item.id : undefined}
+                    src={item.image}
+                    alt={item.imageAlt}
+                    label={item.label}
+                    seed={item.slug}
+                    compact={!isCenter && !isOuter}
+                    tiny={isOuter}
+                    sizes={
+                      isCenter
+                        ? "(min-width: 1280px) 316px, (min-width: 768px) 288px, (min-width: 640px) 256px, 300px"
+                        : isOuter
+                          ? "52px"
+                          : "152px"
+                    }
+                    priority={isCenter}
+                    className={cn(
+                      "transition-transform duration-300",
+                      isCenter && "animate-in fade-in duration-300"
+                    )}
+                  />
+                );
+
+                if (isCenter) {
+                  return (
+                    <Link
+                      key={`${offset}-${item.id}`}
+                      href={`/villa/${item.slug}`}
+                      aria-label={item.title}
+                      className={cn(
+                        "relative block shrink-0 overflow-hidden bg-muted transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                        sizeClass
+                      )}
+                    >
+                      {imageNode}
+                    </Link>
+                  );
+                }
+
                 return (
                   <button
                     key={`${offset}-${item.id}`}
                     type="button"
                     onClick={() => setActiveIndex(index)}
                     aria-label={tHero("selectItemAria", { label: item.label })}
-                    aria-pressed={isCenter}
+                    aria-pressed={false}
                     className={cn(
-                      "relative shrink-0 overflow-hidden bg-muted transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
-                      sizeClass,
-                      isCenter
-                        ? "cursor-default"
-                        : "cursor-pointer opacity-85 hover:opacity-100"
+                      "relative shrink-0 cursor-pointer overflow-hidden bg-muted opacity-85 transition-all duration-300 hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                      sizeClass
                     )}
                   >
-                    <VillaImage
-                      key={isCenter ? item.id : undefined}
-                      src={item.image}
-                      alt={item.imageAlt}
-                      label={item.label}
-                      seed={item.slug}
-                      compact={!isCenter && !isOuter}
-                      tiny={isOuter}
-                      sizes={
-                        isCenter
-                          ? "(min-width: 1280px) 316px, (min-width: 768px) 288px, (min-width: 640px) 256px, 300px"
-                          : isOuter
-                            ? "52px"
-                            : "152px"
-                      }
-                      priority={isCenter}
-                      className={cn(
-                        "transition-transform duration-300",
-                        isCenter && "animate-in fade-in duration-300"
-                      )}
-                    />
+                    {imageNode}
                   </button>
                 );
               })}
@@ -191,7 +208,7 @@ export function HeroSection({ items, className }: HeroSectionProps) {
 
             {/* Mobile & Tablet Carousel Dots Indicator */}
             {count > 1 && (
-              <div className="mt-4 flex items-center justify-center gap-1.5 lg:hidden">
+              <div className="mt-3 flex items-center justify-center gap-0.5 lg:hidden">
                 {items.map((item, idx) => {
                   const isActive = idx === safeActiveIndex;
                   return (
@@ -201,13 +218,17 @@ export function HeroSection({ items, className }: HeroSectionProps) {
                       onClick={() => setActiveIndex(idx)}
                       aria-label={tHero("selectItemAria", { label: item.label })}
                       aria-current={isActive ? "true" : undefined}
-                      className={cn(
-                        "h-1.5 cursor-pointer rounded-full transition-all duration-300",
-                        isActive
-                          ? "w-6 bg-foreground"
-                          : "w-1.5 bg-foreground/25 hover:bg-foreground/50"
-                      )}
-                    />
+                      className="inline-flex h-8 min-w-7 cursor-pointer items-center justify-center px-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-full"
+                    >
+                      <span
+                        className={cn(
+                          "block h-1.5 rounded-full transition-all duration-300",
+                          isActive
+                            ? "w-6 bg-foreground"
+                            : "w-1.5 bg-foreground/25 hover:bg-foreground/50"
+                        )}
+                      />
+                    </button>
                   );
                 })}
               </div>
